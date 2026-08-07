@@ -1,0 +1,1001 @@
+category,customer__city,customer__country,event_timestamp,id,metrics__value_a,metrics__value_b,products,status,sub_category,tags
+Support,Lahore,Germany,2025-03-20T21:00:00,REC0001,4365,38,"[{""product_id"": ""P503"", ""quantity"": 3}, {""product_id"": ""P329"", ""quantity"": 2}, {""product_id"": ""P982"", ""quantity"": 5}]",Pending,Retail,urgent
+Support,Islamabad,USA,2025-03-06T02:00:00,REC0002,2039,193,"[{""product_id"": ""P661"", ""quantity"": 5}, {""product_id"": ""P536"", ""quantity"": 5}]",Failed,,high_value|urgent|vip
+Support,Karachi,UK,2025-05-01T22:00:00,REC0003,1536,139,"[{""product_id"": ""P992"", ""quantity"": 1}, {""product_id"": ""P174"", ""quantity"": 3}, {""product_id"": ""P617"", ""quantity"": 3}]",Failed,Enterprise,reviewed|new_customer
+Finance,,UK,2025-04-05T08:00:00,REC0004,1004,337,"[{""product_id"": ""P874"", ""quantity"": 4}, {""product_id"": ""P888"", ""quantity"": 5}]",Failed,Retail,vip|reviewed|new_customer
+Sales,Karachi,Germany,2025-04-29T16:00:00,REC0005,1372,408,"[{""product_id"": ""P284"", ""quantity"": 2}]",Pending,Online,high_value|new_customer
+Sales,Lahore,Pakistan,2025-04-28T23:00:00,REC0006,3594,129,"[{""product_id"": ""P221"", ""quantity"": 4}, {""product_id"": ""P525"", ""quantity"": 2}, {""product_id"": ""P256"", ""quantity"": 5}]",Completed,,vip|high_value
+Finance,Karachi,Germany,2025-02-05T17:00:00,REC0007,1848,205,"[{""product_id"": ""P345"", ""quantity"": 3}]",Pending,Enterprise,urgent|new_customer
+Support,Berlin,UK,2025-01-05T18:00:00,REC0008,1611,42,"[{""product_id"": ""P827"", ""quantity"": 3}, {""product_id"": ""P713"", ""quantity"": 4}, {""product_id"": ""P307"", ""quantity"": 5}]",Pending,Enterprise,reviewed
+Support,Islamabad,UK,2025-04-13T08:00:00,REC0009,3759,384,"[{""product_id"": ""P733"", ""quantity"": 1}, {""product_id"": ""P586"", ""quantity"": 3}]",Pending,Retail,vip|reviewed|urgent
+Marketing,Karachi,USA,2025-04-26T08:00:00,REC0010,332,311,"[{""product_id"": ""P522"", ""quantity"": 4}, {""product_id"": ""P657"", ""quantity"": 2}]",Completed,Online,reviewed
+Marketing,London,Pakistan,2025-03-17T14:00:00,REC0011,3122,373,"[{""product_id"": ""P970"", ""quantity"": 4}, {""product_id"": ""P604"", ""quantity"": 3}]",Failed,Retail,reviewed|high_value
+Marketing,London,Germany,2025-04-03T07:00:00,REC0012,2020,379,"[{""product_id"": ""P458"", ""quantity"": 1}, {""product_id"": ""P845"", ""quantity"": 2}]",Pending,Online,vip|high_value|new_customer|urgent
+Support,Berlin,Pakistan,2025-03-23T16:00:00,REC0013,357,346,"[{""product_id"": ""P129"", ""quantity"": 3}, {""product_id"": ""P591"", ""quantity"": 2}, {""product_id"": ""P538"", ""quantity"": 2}]",Completed,Online,urgent|high_value|new_customer
+Marketing,London,USA,2025-03-13T14:00:00,REC0014,3592,39,"[{""product_id"": ""P629"", ""quantity"": 4}, {""product_id"": ""P249"", ""quantity"": 5}, {""product_id"": ""P599"", ""quantity"": 1}]",Pending,Retail,new_customer
+Marketing,Islamabad,USA,2025-01-15T17:00:00,REC0015,1473,106,"[{""product_id"": ""P186"", ""quantity"": 1}, {""product_id"": ""P256"", ""quantity"": 5}]",Pending,,high_value
+Marketing,London,Germany,2025-01-24T14:00:00,REC0016,839,82,"[{""product_id"": ""P915"", ""quantity"": 2}, {""product_id"": ""P917"", ""quantity"": 4}]",Failed,Retail,urgent|vip|high_value|reviewed
+Marketing,,UK,2025-01-06T09:00:00,REC0017,4389,408,"[{""product_id"": ""P527"", ""quantity"": 5}]",Pending,Retail,urgent|high_value|vip|new_customer
+Support,Lahore,UK,2025-02-21T22:00:00,REC0018,140,108,"[{""product_id"": ""P620"", ""quantity"": 5}, {""product_id"": ""P592"", ""quantity"": 1}]",Pending,Online,urgent|new_customer|vip|high_value
+Finance,London,USA,2025-04-04T10:00:00,REC0019,4894,290,"[{""product_id"": ""P717"", ""quantity"": 2}, {""product_id"": ""P286"", ""quantity"": 4}, {""product_id"": ""P563"", ""quantity"": 1}]",Failed,Online,reviewed|new_customer
+Marketing,Berlin,Germany,2025-03-25T06:00:00,REC0020,759,192,"[{""product_id"": ""P498"", ""quantity"": 5}]",Pending,Online,high_value
+Finance,Islamabad,Pakistan,2025-03-28T00:00:00,REC0021,5000,249,"[{""product_id"": ""P131"", ""quantity"": 3}, {""product_id"": ""P330"", ""quantity"": 1}, {""product_id"": ""P650"", ""quantity"": 5}]",Pending,Retail,urgent|reviewed|high_value
+Support,Karachi,USA,2025-03-27T12:00:00,REC0022,4383,234,"[{""product_id"": ""P477"", ""quantity"": 1}, {""product_id"": ""P755"", ""quantity"": 3}, {""product_id"": ""P115"", ""quantity"": 5}]",Failed,Online,urgent|new_customer
+Finance,Lahore,USA,2025-02-20T04:00:00,REC0023,2735,24,"[{""product_id"": ""P205"", ""quantity"": 1}, {""product_id"": ""P627"", ""quantity"": 1}]",Pending,Online,vip|high_value
+Marketing,Berlin,Pakistan,2025-02-04T15:00:00,REC0024,2556,479,"[{""product_id"": ""P934"", ""quantity"": 4}, {""product_id"": ""P462"", ""quantity"": 3}]",Completed,Enterprise,high_value|reviewed|vip|new_customer
+Finance,London,Germany,2025-01-19T09:00:00,REC0025,3602,127,"[{""product_id"": ""P895"", ""quantity"": 4}]",Failed,Retail,vip|high_value|new_customer
+Support,Karachi,Germany,2025-01-15T00:00:00,REC0026,1483,429,"[{""product_id"": ""P917"", ""quantity"": 5}, {""product_id"": ""P535"", ""quantity"": 3}]",Failed,,reviewed|high_value|vip
+Finance,London,USA,2025-01-15T17:00:00,REC0027,1856,166,"[{""product_id"": ""P699"", ""quantity"": 4}, {""product_id"": ""P653"", ""quantity"": 4}, {""product_id"": ""P433"", ""quantity"": 4}]",Pending,Online,vip|reviewed
+Support,London,USA,2025-04-21T01:00:00,REC0028,4552,158,"[{""product_id"": ""P396"", ""quantity"": 3}]",Pending,Retail,urgent|high_value
+Finance,Islamabad,UK,2025-01-26T16:00:00,REC0029,303,58,"[{""product_id"": ""P744"", ""quantity"": 5}]",Completed,Retail,reviewed|vip|urgent
+Finance,London,USA,2025-04-13T04:00:00,REC0030,867,132,"[{""product_id"": ""P696"", ""quantity"": 2}, {""product_id"": ""P425"", ""quantity"": 3}]",Pending,Enterprise,high_value|reviewed
+Support,,UK,2025-01-10T03:00:00,REC0031,1161,303,"[{""product_id"": ""P572"", ""quantity"": 5}, {""product_id"": ""P106"", ""quantity"": 2}, {""product_id"": ""P506"", ""quantity"": 2}]",Completed,Retail,reviewed|new_customer|vip
+Marketing,Karachi,USA,2025-02-27T05:00:00,REC0032,1691,143,"[{""product_id"": ""P111"", ""quantity"": 4}, {""product_id"": ""P221"", ""quantity"": 2}, {""product_id"": ""P629"", ""quantity"": 2}]",Failed,Enterprise,new_customer|reviewed
+Support,London,USA,2025-01-03T15:00:00,REC0033,4978,431,"[{""product_id"": ""P628"", ""quantity"": 3}]",Failed,Online,vip|high_value
+Marketing,Karachi,Germany,2025-02-12T01:00:00,REC0034,2317,18,"[{""product_id"": ""P764"", ""quantity"": 4}, {""product_id"": ""P556"", ""quantity"": 3}]",Failed,Retail,vip|urgent
+Sales,Lahore,UK,2025-01-13T16:00:00,REC0035,868,151,"[{""product_id"": ""P969"", ""quantity"": 1}, {""product_id"": ""P517"", ""quantity"": 4}]",Failed,Retail,vip|new_customer|high_value|reviewed
+Finance,London,USA,2025-03-12T01:00:00,REC0036,457,466,"[{""product_id"": ""P852"", ""quantity"": 2}, {""product_id"": ""P399"", ""quantity"": 2}, {""product_id"": ""P657"", ""quantity"": 4}]",Pending,Retail,reviewed|high_value|new_customer
+Support,London,UK,2025-03-20T01:00:00,REC0037,1258,263,"[{""product_id"": ""P169"", ""quantity"": 4}]",Failed,Enterprise,high_value|new_customer|vip|reviewed
+Finance,Karachi,USA,2025-03-29T14:00:00,REC0038,1621,295,"[{""product_id"": ""P216"", ""quantity"": 5}]",Pending,Retail,vip|high_value|urgent
+Marketing,Karachi,UK,2025-04-27T06:00:00,REC0039,4074,299,"[{""product_id"": ""P400"", ""quantity"": 5}]",Completed,Online,urgent
+Sales,Islamabad,UK,2025-04-21T04:00:00,REC0040,2996,258,"[{""product_id"": ""P563"", ""quantity"": 2}]",Pending,Online,new_customer|high_value
+Finance,Karachi,UK,2025-03-22T21:00:00,REC0041,3327,257,"[{""product_id"": ""P365"", ""quantity"": 3}, {""product_id"": ""P554"", ""quantity"": 4}]",Pending,Enterprise,urgent|high_value|new_customer
+Sales,Berlin,Germany,2025-04-28T00:00:00,REC0042,4293,120,"[{""product_id"": ""P732"", ""quantity"": 3}, {""product_id"": ""P863"", ""quantity"": 3}, {""product_id"": ""P762"", ""quantity"": 4}]",Completed,Online,high_value|urgent|vip|reviewed
+Marketing,Berlin,Pakistan,2025-03-02T12:00:00,REC0043,3462,185,"[{""product_id"": ""P867"", ""quantity"": 4}, {""product_id"": ""P772"", ""quantity"": 4}]",Pending,Enterprise,high_value|reviewed
+Sales,London,Germany,2025-01-24T10:00:00,REC0044,4352,30,"[{""product_id"": ""P860"", ""quantity"": 2}, {""product_id"": ""P615"", ""quantity"": 3}, {""product_id"": ""P758"", ""quantity"": 2}]",Failed,Online,high_value|new_customer|reviewed
+Marketing,Lahore,USA,2025-03-03T09:00:00,REC0045,2891,129,"[{""product_id"": ""P773"", ""quantity"": 5}, {""product_id"": ""P256"", ""quantity"": 3}, {""product_id"": ""P514"", ""quantity"": 1}]",Completed,Enterprise,high_value
+Marketing,Karachi,USA,2025-01-12T02:00:00,REC0046,978,163,"[{""product_id"": ""P421"", ""quantity"": 2}]",Pending,Enterprise,reviewed|high_value
+Support,,Germany,2025-04-06T05:00:00,REC0047,3495,133,"[{""product_id"": ""P180"", ""quantity"": 2}, {""product_id"": ""P304"", ""quantity"": 3}]",Pending,Online,reviewed|high_value|vip|new_customer
+Finance,Lahore,Pakistan,2025-04-23T18:00:00,REC0048,4386,362,"[{""product_id"": ""P374"", ""quantity"": 1}, {""product_id"": ""P287"", ""quantity"": 5}]",Pending,Retail,new_customer|high_value|urgent
+Finance,Islamabad,Germany,2025-03-23T06:00:00,REC0049,2194,224,"[{""product_id"": ""P162"", ""quantity"": 2}, {""product_id"": ""P551"", ""quantity"": 2}, {""product_id"": ""P492"", ""quantity"": 1}]",Completed,Retail,high_value|new_customer
+Finance,Karachi,USA,2025-03-10T20:00:00,REC0050,644,414,"[{""product_id"": ""P100"", ""quantity"": 1}, {""product_id"": ""P323"", ""quantity"": 2}]",Failed,Retail,reviewed|urgent
+Marketing,Islamabad,Pakistan,2025-01-27T22:00:00,REC0051,3989,430,"[{""product_id"": ""P896"", ""quantity"": 3}, {""product_id"": ""P965"", ""quantity"": 1}]",Failed,Retail,vip|new_customer|reviewed
+Sales,London,Pakistan,2025-03-09T21:00:00,REC0052,4423,490,"[{""product_id"": ""P810"", ""quantity"": 3}, {""product_id"": ""P253"", ""quantity"": 2}]",Completed,Enterprise,high_value|new_customer|vip|reviewed
+Marketing,London,Pakistan,2025-02-02T18:00:00,REC0053,4585,184,"[{""product_id"": ""P458"", ""quantity"": 4}, {""product_id"": ""P413"", ""quantity"": 4}, {""product_id"": ""P140"", ""quantity"": 2}]",Completed,,reviewed|new_customer|vip
+Sales,Berlin,Pakistan,2025-04-23T20:00:00,REC0054,4909,215,"[{""product_id"": ""P961"", ""quantity"": 1}, {""product_id"": ""P852"", ""quantity"": 5}, {""product_id"": ""P152"", ""quantity"": 3}]",Pending,Online,reviewed|new_customer|high_value
+Finance,Lahore,Germany,2025-01-01T16:00:00,REC0055,4371,440,"[{""product_id"": ""P285"", ""quantity"": 4}, {""product_id"": ""P257"", ""quantity"": 4}, {""product_id"": ""P478"", ""quantity"": 3}]",Pending,Enterprise,reviewed|vip|new_customer|high_value
+Finance,London,Pakistan,2025-04-10T12:00:00,REC0056,2219,252,"[{""product_id"": ""P224"", ""quantity"": 5}, {""product_id"": ""P976"", ""quantity"": 3}]",Pending,Enterprise,vip|reviewed|high_value|new_customer
+Finance,London,UK,2025-01-31T15:00:00,REC0057,4924,321,"[{""product_id"": ""P818"", ""quantity"": 3}, {""product_id"": ""P151"", ""quantity"": 3}, {""product_id"": ""P210"", ""quantity"": 5}]",Pending,Online,new_customer|reviewed
+Sales,,Pakistan,2025-03-08T19:00:00,REC0058,4986,424,"[{""product_id"": ""P358"", ""quantity"": 5}, {""product_id"": ""P493"", ""quantity"": 1}]",Pending,Online,high_value
+Sales,Islamabad,USA,2025-04-01T00:00:00,REC0059,959,178,"[{""product_id"": ""P971"", ""quantity"": 3}]",Completed,Retail,high_value
+Marketing,Berlin,Pakistan,2025-04-05T03:00:00,REC0060,3097,420,"[{""product_id"": ""P242"", ""quantity"": 3}, {""product_id"": ""P940"", ""quantity"": 4}, {""product_id"": ""P718"", ""quantity"": 4}]",Failed,Enterprise,urgent|new_customer|vip
+Support,London,Pakistan,2025-03-31T03:00:00,REC0061,927,126,"[{""product_id"": ""P290"", ""quantity"": 5}, {""product_id"": ""P192"", ""quantity"": 3}, {""product_id"": ""P477"", ""quantity"": 5}]",Completed,Retail,high_value|reviewed|new_customer
+Support,Berlin,UK,2025-04-25T08:00:00,REC0062,2100,379,"[{""product_id"": ""P999"", ""quantity"": 3}, {""product_id"": ""P583"", ""quantity"": 4}]",Failed,Enterprise,high_value|vip
+Finance,Karachi,Pakistan,2025-03-26T16:00:00,REC0063,757,465,"[{""product_id"": ""P542"", ""quantity"": 4}, {""product_id"": ""P961"", ""quantity"": 4}]",Pending,Retail,vip
+Support,Islamabad,USA,2025-01-11T09:00:00,REC0064,1124,338,"[{""product_id"": ""P659"", ""quantity"": 1}]",Pending,Online,urgent
+Marketing,Karachi,USA,2025-02-18T18:00:00,REC0065,1737,256,"[{""product_id"": ""P430"", ""quantity"": 4}, {""product_id"": ""P864"", ""quantity"": 2}, {""product_id"": ""P810"", ""quantity"": 1}]",Pending,,new_customer|reviewed
+Finance,Islamabad,Pakistan,2025-01-06T20:00:00,REC0066,3448,428,"[{""product_id"": ""P599"", ""quantity"": 3}, {""product_id"": ""P146"", ""quantity"": 1}]",Pending,Online,urgent|reviewed
+Support,Karachi,UK,2025-01-02T00:00:00,REC0067,3417,470,"[{""product_id"": ""P129"", ""quantity"": 2}, {""product_id"": ""P208"", ""quantity"": 2}]",Failed,Online,urgent|reviewed
+Support,Lahore,UK,2025-05-03T08:00:00,REC0068,1079,321,"[{""product_id"": ""P244"", ""quantity"": 4}, {""product_id"": ""P738"", ""quantity"": 2}]",Failed,Retail,reviewed
+Marketing,Karachi,UK,2025-04-24T11:00:00,REC0069,4673,182,"[{""product_id"": ""P619"", ""quantity"": 4}, {""product_id"": ""P520"", ""quantity"": 1}]",Completed,Retail,reviewed|urgent|high_value
+Sales,London,Germany,2025-01-25T15:00:00,REC0070,1403,418,"[{""product_id"": ""P669"", ""quantity"": 4}, {""product_id"": ""P116"", ""quantity"": 3}]",Completed,Enterprise,urgent|new_customer|reviewed|high_value
+Support,London,UK,2025-01-28T08:00:00,REC0071,4087,330,"[{""product_id"": ""P816"", ""quantity"": 4}, {""product_id"": ""P213"", ""quantity"": 4}, {""product_id"": ""P753"", ""quantity"": 1}]",Failed,Retail,reviewed|vip|high_value|new_customer
+Marketing,Berlin,Germany,2025-04-08T04:00:00,REC0072,2387,136,"[{""product_id"": ""P474"", ""quantity"": 5}]",Completed,Enterprise,high_value|reviewed|new_customer
+Support,Lahore,UK,2025-03-18T10:00:00,REC0073,2569,180,"[{""product_id"": ""P657"", ""quantity"": 5}, {""product_id"": ""P473"", ""quantity"": 1}]",Completed,Enterprise,vip
+Finance,Berlin,USA,2025-01-21T10:00:00,REC0074,2185,433,"[{""product_id"": ""P943"", ""quantity"": 2}]",Failed,Enterprise,vip|high_value
+Sales,Karachi,Pakistan,2025-02-01T21:00:00,REC0075,2146,481,"[{""product_id"": ""P696"", ""quantity"": 2}, {""product_id"": ""P456"", ""quantity"": 3}]",Pending,Online,reviewed|vip
+Marketing,Islamabad,UK,2025-03-02T06:00:00,REC0076,1475,25,"[{""product_id"": ""P912"", ""quantity"": 3}]",Completed,Enterprise,vip|urgent|reviewed|new_customer
+Support,Karachi,Germany,2025-04-10T19:00:00,REC0077,1481,13,"[{""product_id"": ""P306"", ""quantity"": 5}, {""product_id"": ""P893"", ""quantity"": 5}]",Failed,Retail,high_value|vip|new_customer|urgent
+Support,,UK,2025-03-27T21:00:00,REC0078,200,67,"[{""product_id"": ""P833"", ""quantity"": 2}, {""product_id"": ""P244"", ""quantity"": 2}]",Failed,Online,reviewed|high_value|vip|new_customer
+Sales,Berlin,Germany,2025-01-09T20:00:00,REC0079,2083,417,"[{""product_id"": ""P692"", ""quantity"": 5}, {""product_id"": ""P302"", ""quantity"": 1}]",Failed,Retail,vip|new_customer
+Marketing,London,Germany,2025-01-06T22:00:00,REC0080,150,499,"[{""product_id"": ""P646"", ""quantity"": 2}, {""product_id"": ""P505"", ""quantity"": 5}]",Failed,Enterprise,vip|urgent|reviewed|new_customer
+Support,Karachi,USA,2025-03-23T23:00:00,REC0081,1303,40,"[{""product_id"": ""P943"", ""quantity"": 1}, {""product_id"": ""P639"", ""quantity"": 5}, {""product_id"": ""P764"", ""quantity"": 2}]",Failed,Retail,high_value|urgent
+Marketing,Lahore,UK,2025-01-25T07:00:00,REC0082,3575,293,"[{""product_id"": ""P126"", ""quantity"": 4}, {""product_id"": ""P410"", ""quantity"": 5}, {""product_id"": ""P806"", ""quantity"": 1}]",Completed,Online,high_value|urgent
+Finance,,USA,2025-01-05T15:00:00,REC0083,2948,84,"[{""product_id"": ""P651"", ""quantity"": 5}, {""product_id"": ""P224"", ""quantity"": 1}, {""product_id"": ""P414"", ""quantity"": 1}]",Completed,Enterprise,new_customer|vip|reviewed|high_value
+Finance,Karachi,USA,2025-02-02T01:00:00,REC0084,3719,375,"[{""product_id"": ""P339"", ""quantity"": 4}, {""product_id"": ""P663"", ""quantity"": 3}, {""product_id"": ""P549"", ""quantity"": 4}]",Pending,Retail,new_customer|urgent|high_value
+Finance,Berlin,Germany,2025-02-01T17:00:00,REC0085,2093,92,"[{""product_id"": ""P410"", ""quantity"": 3}, {""product_id"": ""P802"", ""quantity"": 1}, {""product_id"": ""P866"", ""quantity"": 3}]",Failed,Online,urgent|high_value|new_customer|vip
+Support,Lahore,Germany,2025-01-22T16:00:00,REC0086,1094,24,"[{""product_id"": ""P541"", ""quantity"": 2}, {""product_id"": ""P542"", ""quantity"": 4}]",Failed,,new_customer|vip|reviewed|high_value
+Support,Karachi,UK,2025-03-29T15:00:00,REC0087,2481,314,"[{""product_id"": ""P749"", ""quantity"": 5}, {""product_id"": ""P265"", ""quantity"": 5}]",Failed,Retail,new_customer|vip|high_value
+Marketing,Islamabad,Germany,2025-02-22T17:00:00,REC0088,1655,449,"[{""product_id"": ""P506"", ""quantity"": 1}, {""product_id"": ""P394"", ""quantity"": 4}]",Failed,Online,reviewed|vip
+Sales,Karachi,UK,2025-04-21T08:00:00,REC0089,4776,469,"[{""product_id"": ""P368"", ""quantity"": 4}, {""product_id"": ""P115"", ""quantity"": 1}]",Failed,Online,reviewed|high_value|new_customer|vip
+Marketing,Islamabad,Pakistan,2025-01-08T13:00:00,REC0090,4836,168,"[{""product_id"": ""P508"", ""quantity"": 5}]",Pending,Online,urgent
+Marketing,Lahore,Pakistan,2025-03-27T00:00:00,REC0091,1544,181,"[{""product_id"": ""P887"", ""quantity"": 1}, {""product_id"": ""P557"", ""quantity"": 4}]",Failed,Enterprise,high_value|vip|reviewed|new_customer
+Finance,Karachi,UK,2025-03-03T18:00:00,REC0092,1536,149,"[{""product_id"": ""P705"", ""quantity"": 2}]",Pending,Enterprise,vip|reviewed
+Marketing,,Pakistan,2025-04-11T15:00:00,REC0093,4916,371,"[{""product_id"": ""P255"", ""quantity"": 2}, {""product_id"": ""P382"", ""quantity"": 4}]",Failed,Enterprise,high_value|new_customer|urgent
+Marketing,Islamabad,Germany,2025-03-29T07:00:00,REC0094,1180,473,"[{""product_id"": ""P514"", ""quantity"": 1}, {""product_id"": ""P570"", ""quantity"": 5}, {""product_id"": ""P610"", ""quantity"": 2}]",Completed,Enterprise,urgent|reviewed
+Marketing,London,Germany,2025-05-03T10:00:00,REC0095,486,177,"[{""product_id"": ""P976"", ""quantity"": 3}]",Failed,Retail,vip|high_value|reviewed|urgent
+Sales,Islamabad,Pakistan,2025-04-18T23:00:00,REC0096,264,149,"[{""product_id"": ""P276"", ""quantity"": 1}, {""product_id"": ""P855"", ""quantity"": 2}, {""product_id"": ""P893"", ""quantity"": 5}]",Completed,Enterprise,urgent|vip|reviewed
+Marketing,Islamabad,USA,2025-01-25T03:00:00,REC0097,1095,351,"[{""product_id"": ""P149"", ""quantity"": 3}, {""product_id"": ""P776"", ""quantity"": 1}]",Pending,Enterprise,high_value|new_customer
+Sales,London,Pakistan,2025-02-14T01:00:00,REC0098,1614,160,"[{""product_id"": ""P492"", ""quantity"": 5}]",Pending,Enterprise,new_customer|reviewed|urgent|high_value
+Marketing,London,Germany,2025-04-02T00:00:00,REC0099,2563,61,"[{""product_id"": ""P729"", ""quantity"": 4}]",Pending,Enterprise,urgent
+Support,Berlin,USA,2025-01-10T20:00:00,REC0100,2443,231,"[{""product_id"": ""P415"", ""quantity"": 5}]",Pending,Retail,high_value|urgent|reviewed|vip
+Sales,Lahore,Pakistan,2025-03-09T08:00:00,REC0101,429,392,"[{""product_id"": ""P317"", ""quantity"": 1}, {""product_id"": ""P200"", ""quantity"": 5}]",Completed,Enterprise,vip|high_value|reviewed|urgent
+Sales,Berlin,Germany,2025-04-27T01:00:00,REC0102,4452,223,"[{""product_id"": ""P779"", ""quantity"": 4}, {""product_id"": ""P807"", ""quantity"": 2}, {""product_id"": ""P720"", ""quantity"": 2}]",Failed,Online,new_customer|urgent|vip|high_value
+Support,Berlin,Pakistan,2025-03-03T06:00:00,REC0103,2252,107,"[{""product_id"": ""P145"", ""quantity"": 3}, {""product_id"": ""P622"", ""quantity"": 5}, {""product_id"": ""P333"", ""quantity"": 5}]",Failed,Enterprise,reviewed|high_value|new_customer|urgent
+Finance,Karachi,UK,2025-05-03T17:00:00,REC0104,4247,256,"[{""product_id"": ""P257"", ""quantity"": 1}, {""product_id"": ""P525"", ""quantity"": 5}, {""product_id"": ""P829"", ""quantity"": 5}]",Pending,Online,urgent|reviewed|vip|high_value
+Finance,Berlin,Pakistan,2025-05-05T01:00:00,REC0105,3446,244,"[{""product_id"": ""P603"", ""quantity"": 5}, {""product_id"": ""P721"", ""quantity"": 4}]",Pending,Online,vip|urgent|new_customer
+Sales,Karachi,UK,2025-03-15T08:00:00,REC0106,3525,195,"[{""product_id"": ""P710"", ""quantity"": 4}, {""product_id"": ""P237"", ""quantity"": 4}, {""product_id"": ""P903"", ""quantity"": 2}]",Pending,Online,reviewed|vip|new_customer
+Sales,Berlin,UK,2025-04-28T21:00:00,REC0107,1595,449,"[{""product_id"": ""P976"", ""quantity"": 2}, {""product_id"": ""P993"", ""quantity"": 4}, {""product_id"": ""P463"", ""quantity"": 5}]",Failed,Retail,reviewed|high_value
+Marketing,Berlin,Pakistan,2025-04-25T01:00:00,REC0108,1749,117,"[{""product_id"": ""P163"", ""quantity"": 3}]",Completed,Enterprise,high_value|reviewed|urgent
+Sales,Berlin,USA,2025-01-15T08:00:00,REC0109,4435,420,"[{""product_id"": ""P767"", ""quantity"": 4}, {""product_id"": ""P538"", ""quantity"": 2}]",Completed,Retail,new_customer|reviewed|vip|high_value
+Sales,Lahore,UK,2025-01-29T11:00:00,REC0110,2316,180,"[{""product_id"": ""P287"", ""quantity"": 4}]",Failed,Online,urgent|vip|new_customer
+Support,Berlin,UK,2025-01-25T14:00:00,REC0111,1503,415,"[{""product_id"": ""P390"", ""quantity"": 3}, {""product_id"": ""P348"", ""quantity"": 2}]",Completed,Enterprise,high_value|vip|reviewed
+Support,Karachi,Pakistan,2025-04-12T17:00:00,REC0112,2807,314,"[{""product_id"": ""P994"", ""quantity"": 2}]",Failed,Retail,high_value
+Sales,Berlin,Germany,2025-01-04T00:00:00,REC0113,485,216,"[{""product_id"": ""P187"", ""quantity"": 4}, {""product_id"": ""P911"", ""quantity"": 5}]",Completed,Retail,new_customer|urgent|high_value|vip
+Sales,Karachi,Pakistan,2025-03-06T09:00:00,REC0114,2899,279,"[{""product_id"": ""P826"", ""quantity"": 3}]",Failed,Enterprise,high_value|vip|urgent
+Finance,Islamabad,USA,2025-03-25T15:00:00,REC0115,2950,399,"[{""product_id"": ""P186"", ""quantity"": 1}, {""product_id"": ""P637"", ""quantity"": 1}, {""product_id"": ""P594"", ""quantity"": 5}]",Completed,Retail,vip|high_value|new_customer
+Finance,Berlin,UK,2025-01-23T02:00:00,REC0116,1960,459,"[{""product_id"": ""P618"", ""quantity"": 2}]",Pending,Online,reviewed|vip|urgent
+Marketing,Karachi,UK,2025-02-07T11:00:00,REC0117,1000,479,"[{""product_id"": ""P307"", ""quantity"": 5}, {""product_id"": ""P302"", ""quantity"": 1}, {""product_id"": ""P881"", ""quantity"": 3}]",Completed,Online,vip|urgent
+Sales,Berlin,USA,2025-03-01T22:00:00,REC0118,125,196,"[{""product_id"": ""P719"", ""quantity"": 1}, {""product_id"": ""P259"", ""quantity"": 3}, {""product_id"": ""P643"", ""quantity"": 2}]",Completed,Enterprise,vip|urgent
+Finance,Berlin,Germany,2025-04-14T20:00:00,REC0119,3450,339,"[{""product_id"": ""P398"", ""quantity"": 2}, {""product_id"": ""P631"", ""quantity"": 3}, {""product_id"": ""P184"", ""quantity"": 5}]",Completed,Enterprise,urgent|new_customer|high_value|reviewed
+Sales,Berlin,Germany,2025-04-06T11:00:00,REC0120,4853,296,"[{""product_id"": ""P843"", ""quantity"": 5}, {""product_id"": ""P295"", ""quantity"": 5}, {""product_id"": ""P713"", ""quantity"": 2}]",Failed,,high_value
+Marketing,London,UK,2025-01-09T04:00:00,REC0121,1892,89,"[{""product_id"": ""P776"", ""quantity"": 2}]",Completed,Retail,reviewed|high_value|urgent
+Marketing,Islamabad,USA,2025-03-03T22:00:00,REC0122,3571,299,"[{""product_id"": ""P572"", ""quantity"": 4}, {""product_id"": ""P663"", ""quantity"": 5}, {""product_id"": ""P847"", ""quantity"": 2}]",Failed,Enterprise,vip
+Support,London,Pakistan,2025-01-30T17:00:00,REC0123,1522,371,"[{""product_id"": ""P476"", ""quantity"": 5}]",Completed,Enterprise,urgent|reviewed|new_customer|vip
+Marketing,London,USA,2025-04-28T00:00:00,REC0124,1080,157,"[{""product_id"": ""P552"", ""quantity"": 4}]",Pending,Online,new_customer|reviewed|high_value|vip
+Finance,Karachi,UK,2025-01-27T21:00:00,REC0125,3559,248,"[{""product_id"": ""P293"", ""quantity"": 3}, {""product_id"": ""P115"", ""quantity"": 3}]",Failed,Retail,high_value|reviewed|new_customer
+Support,Islamabad,Pakistan,2025-03-24T23:00:00,REC0126,560,392,"[{""product_id"": ""P303"", ""quantity"": 1}, {""product_id"": ""P949"", ""quantity"": 4}, {""product_id"": ""P321"", ""quantity"": 1}]",Completed,Retail,vip|reviewed|new_customer
+Finance,Lahore,Pakistan,2025-05-01T18:00:00,REC0127,3756,52,"[{""product_id"": ""P631"", ""quantity"": 2}]",Failed,Online,reviewed
+Sales,Lahore,USA,2025-02-04T23:00:00,REC0128,3047,420,"[{""product_id"": ""P900"", ""quantity"": 1}]",Completed,Enterprise,reviewed|vip|high_value|urgent
+Support,Lahore,Germany,2025-02-28T18:00:00,REC0129,2406,442,"[{""product_id"": ""P619"", ""quantity"": 4}, {""product_id"": ""P162"", ""quantity"": 2}, {""product_id"": ""P141"", ""quantity"": 4}]",Pending,Enterprise,new_customer|reviewed|high_value|urgent
+Marketing,Berlin,Pakistan,2025-02-07T09:00:00,REC0130,2688,400,"[{""product_id"": ""P227"", ""quantity"": 5}, {""product_id"": ""P341"", ""quantity"": 5}]",Pending,Enterprise,new_customer|vip|reviewed
+Support,Islamabad,Germany,2025-03-19T21:00:00,REC0131,4343,69,"[{""product_id"": ""P320"", ""quantity"": 3}]",Pending,Online,high_value|new_customer|reviewed
+Marketing,Karachi,USA,2025-04-08T11:00:00,REC0132,3797,169,"[{""product_id"": ""P649"", ""quantity"": 1}]",Completed,Online,high_value|reviewed
+Support,Lahore,UK,2025-04-11T01:00:00,REC0133,2424,345,"[{""product_id"": ""P250"", ""quantity"": 3}, {""product_id"": ""P181"", ""quantity"": 5}]",Pending,Online,vip|reviewed|urgent|new_customer
+Finance,London,USA,2025-03-21T02:00:00,REC0134,1051,74,"[{""product_id"": ""P676"", ""quantity"": 3}, {""product_id"": ""P786"", ""quantity"": 1}]",Completed,Retail,urgent|high_value|new_customer
+Finance,London,Pakistan,2025-01-13T15:00:00,REC0135,3055,112,"[{""product_id"": ""P346"", ""quantity"": 1}]",Failed,Retail,high_value|new_customer|urgent
+Support,Karachi,Pakistan,2025-01-02T04:00:00,REC0136,235,252,"[{""product_id"": ""P622"", ""quantity"": 1}, {""product_id"": ""P985"", ""quantity"": 1}, {""product_id"": ""P169"", ""quantity"": 1}]",Completed,Online,reviewed|urgent|high_value|new_customer
+Sales,London,Pakistan,2025-02-03T02:00:00,REC0137,2653,482,"[{""product_id"": ""P693"", ""quantity"": 5}, {""product_id"": ""P378"", ""quantity"": 3}, {""product_id"": ""P136"", ""quantity"": 1}]",Pending,Online,new_customer
+Sales,Islamabad,Pakistan,2025-01-15T01:00:00,REC0138,1851,102,"[{""product_id"": ""P625"", ""quantity"": 1}]",Failed,Retail,reviewed|high_value|vip
+Sales,Berlin,USA,2025-01-09T19:00:00,REC0139,1082,119,"[{""product_id"": ""P574"", ""quantity"": 3}, {""product_id"": ""P251"", ""quantity"": 3}, {""product_id"": ""P889"", ""quantity"": 4}]",Completed,Enterprise,urgent
+Support,London,Germany,2025-01-12T10:00:00,REC0140,4611,495,"[{""product_id"": ""P325"", ""quantity"": 5}, {""product_id"": ""P733"", ""quantity"": 1}]",Completed,Online,vip|reviewed|new_customer|urgent
+Marketing,London,UK,2025-02-13T23:00:00,REC0141,2064,180,"[{""product_id"": ""P200"", ""quantity"": 1}]",Pending,Online,reviewed|new_customer|urgent|vip
+Support,Islamabad,UK,2025-04-24T20:00:00,REC0142,198,486,"[{""product_id"": ""P358"", ""quantity"": 5}, {""product_id"": ""P286"", ""quantity"": 4}, {""product_id"": ""P772"", ""quantity"": 5}]",Completed,Enterprise,urgent|vip|high_value
+Support,Islamabad,USA,2025-03-14T19:00:00,REC0143,1293,454,"[{""product_id"": ""P359"", ""quantity"": 4}, {""product_id"": ""P186"", ""quantity"": 5}, {""product_id"": ""P173"", ""quantity"": 5}]",Completed,Enterprise,vip|new_customer|high_value
+Marketing,London,Pakistan,2025-02-06T00:00:00,REC0144,4730,130,"[{""product_id"": ""P509"", ""quantity"": 4}, {""product_id"": ""P244"", ""quantity"": 2}]",Completed,,new_customer
+Finance,Karachi,UK,2025-03-18T17:00:00,REC0145,4866,361,"[{""product_id"": ""P716"", ""quantity"": 1}, {""product_id"": ""P849"", ""quantity"": 3}]",Pending,Enterprise,new_customer
+Finance,Karachi,Germany,2025-04-06T18:00:00,REC0146,3293,400,"[{""product_id"": ""P742"", ""quantity"": 1}, {""product_id"": ""P428"", ""quantity"": 1}]",Pending,Online,high_value|reviewed
+Finance,Berlin,UK,2025-03-25T08:00:00,REC0147,1694,246,"[{""product_id"": ""P362"", ""quantity"": 3}]",Failed,Online,high_value|new_customer|vip|reviewed
+Marketing,Islamabad,Pakistan,2025-03-16T13:00:00,REC0148,595,482,"[{""product_id"": ""P403"", ""quantity"": 3}]",Failed,Retail,urgent|high_value|vip|reviewed
+Finance,,UK,2025-02-18T18:00:00,REC0149,4027,276,"[{""product_id"": ""P676"", ""quantity"": 2}, {""product_id"": ""P485"", ""quantity"": 5}, {""product_id"": ""P789"", ""quantity"": 5}]",Failed,Retail,vip|new_customer|high_value|reviewed
+Sales,Berlin,USA,2025-03-14T11:00:00,REC0150,2654,283,"[{""product_id"": ""P515"", ""quantity"": 4}]",Completed,Online,reviewed|urgent|new_customer|vip
+Marketing,London,Germany,2025-01-18T00:00:00,REC0151,872,235,"[{""product_id"": ""P832"", ""quantity"": 1}]",Failed,Enterprise,urgent|high_value|reviewed
+Marketing,London,USA,2025-04-27T20:00:00,REC0152,634,445,"[{""product_id"": ""P648"", ""quantity"": 4}, {""product_id"": ""P613"", ""quantity"": 3}]",Completed,Enterprise,vip|new_customer|urgent|high_value
+Finance,Islamabad,Pakistan,2025-01-21T12:00:00,REC0153,547,434,"[{""product_id"": ""P323"", ""quantity"": 3}]",Completed,Online,urgent
+Sales,Karachi,Germany,2025-04-20T13:00:00,REC0154,199,323,"[{""product_id"": ""P693"", ""quantity"": 1}]",Completed,Retail,high_value|new_customer|reviewed
+Marketing,Karachi,Pakistan,2025-02-17T11:00:00,REC0155,1882,48,"[{""product_id"": ""P825"", ""quantity"": 4}, {""product_id"": ""P151"", ""quantity"": 1}, {""product_id"": ""P693"", ""quantity"": 5}]",Pending,Enterprise,vip|urgent|high_value|new_customer
+Marketing,Lahore,Pakistan,2025-04-24T01:00:00,REC0156,2276,384,"[{""product_id"": ""P538"", ""quantity"": 1}]",Failed,Retail,high_value|vip
+Finance,,USA,2025-02-11T06:00:00,REC0157,1564,371,"[{""product_id"": ""P833"", ""quantity"": 5}]",Pending,Online,reviewed|vip|urgent
+Finance,Karachi,Pakistan,2025-01-07T07:00:00,REC0158,3577,15,"[{""product_id"": ""P559"", ""quantity"": 4}, {""product_id"": ""P378"", ""quantity"": 1}]",Failed,Enterprise,urgent|reviewed|new_customer
+Sales,,UK,2025-03-22T12:00:00,REC0159,3992,446,"[{""product_id"": ""P376"", ""quantity"": 1}]",Pending,Retail,reviewed
+Marketing,,USA,2025-04-30T19:00:00,REC0160,2698,216,"[{""product_id"": ""P544"", ""quantity"": 5}]",Failed,Online,new_customer|high_value
+Finance,London,Pakistan,2025-03-01T11:00:00,REC0161,4291,65,"[{""product_id"": ""P644"", ""quantity"": 3}]",Pending,Enterprise,urgent|vip|high_value
+Marketing,London,Germany,2025-02-11T23:00:00,REC0162,3530,404,"[{""product_id"": ""P376"", ""quantity"": 1}, {""product_id"": ""P109"", ""quantity"": 2}]",Pending,Retail,urgent
+Support,Islamabad,Germany,2025-04-22T04:00:00,REC0163,4453,94,"[{""product_id"": ""P804"", ""quantity"": 1}, {""product_id"": ""P631"", ""quantity"": 5}]",Completed,Online,vip
+Support,,UK,2025-02-10T11:00:00,REC0164,423,63,"[{""product_id"": ""P308"", ""quantity"": 3}, {""product_id"": ""P277"", ""quantity"": 4}, {""product_id"": ""P846"", ""quantity"": 4}]",Completed,Online,high_value|reviewed|new_customer|vip
+Marketing,Karachi,USA,2025-03-31T02:00:00,REC0165,2755,220,"[{""product_id"": ""P120"", ""quantity"": 1}, {""product_id"": ""P925"", ""quantity"": 5}]",Failed,Online,vip|high_value|urgent
+Marketing,Karachi,UK,2025-01-20T03:00:00,REC0166,1144,123,"[{""product_id"": ""P741"", ""quantity"": 2}, {""product_id"": ""P430"", ""quantity"": 4}, {""product_id"": ""P308"", ""quantity"": 4}]",Pending,Retail,new_customer|urgent|high_value
+Marketing,Berlin,Pakistan,2025-02-09T21:00:00,REC0167,1916,61,"[{""product_id"": ""P818"", ""quantity"": 2}, {""product_id"": ""P186"", ""quantity"": 2}, {""product_id"": ""P528"", ""quantity"": 5}]",Failed,Enterprise,high_value|new_customer|vip|reviewed
+Sales,Karachi,Pakistan,2025-03-17T17:00:00,REC0168,2810,500,"[{""product_id"": ""P970"", ""quantity"": 1}]",Completed,Retail,new_customer|urgent
+Finance,Islamabad,USA,2025-03-07T10:00:00,REC0169,1271,163,"[{""product_id"": ""P123"", ""quantity"": 3}]",Pending,Online,vip|reviewed|high_value|new_customer
+Finance,London,UK,2025-02-27T12:00:00,REC0170,2251,404,"[{""product_id"": ""P767"", ""quantity"": 4}]",Completed,Enterprise,vip|high_value|new_customer|reviewed
+Finance,London,USA,2025-02-20T17:00:00,REC0171,659,95,"[{""product_id"": ""P920"", ""quantity"": 1}]",Completed,Enterprise,vip|new_customer|reviewed|high_value
+Sales,Berlin,Germany,2025-01-26T12:00:00,REC0172,1083,261,"[{""product_id"": ""P675"", ""quantity"": 2}]",Completed,Online,vip|reviewed
+Finance,Berlin,UK,2025-03-11T02:00:00,REC0173,1788,451,"[{""product_id"": ""P336"", ""quantity"": 1}]",Completed,Retail,high_value|new_customer|vip
+Finance,London,Germany,2025-03-26T15:00:00,REC0174,4073,481,"[{""product_id"": ""P996"", ""quantity"": 3}, {""product_id"": ""P226"", ""quantity"": 2}]",Failed,Enterprise,reviewed|high_value|new_customer|vip
+Sales,London,Pakistan,2025-03-31T15:00:00,REC0175,4423,396,"[{""product_id"": ""P128"", ""quantity"": 2}, {""product_id"": ""P436"", ""quantity"": 3}, {""product_id"": ""P695"", ""quantity"": 3}]",Pending,Enterprise,high_value|urgent|vip|reviewed
+Sales,Karachi,UK,2025-01-24T06:00:00,REC0176,1159,353,"[{""product_id"": ""P653"", ""quantity"": 3}, {""product_id"": ""P800"", ""quantity"": 4}, {""product_id"": ""P523"", ""quantity"": 3}]",Failed,Retail,urgent|reviewed|new_customer|vip
+Sales,London,Pakistan,2025-01-09T16:00:00,REC0177,608,48,"[{""product_id"": ""P501"", ""quantity"": 1}]",Pending,Retail,new_customer|reviewed|urgent
+Sales,Islamabad,USA,2025-01-15T18:00:00,REC0178,4328,31,"[{""product_id"": ""P459"", ""quantity"": 4}]",Completed,Online,high_value|reviewed|new_customer|urgent
+Finance,Berlin,USA,2025-05-05T02:00:00,REC0179,816,481,"[{""product_id"": ""P430"", ""quantity"": 2}]",Pending,Enterprise,high_value|vip
+Support,London,Pakistan,2025-03-09T00:00:00,REC0180,449,96,"[{""product_id"": ""P389"", ""quantity"": 5}, {""product_id"": ""P159"", ""quantity"": 3}, {""product_id"": ""P453"", ""quantity"": 4}]",Failed,Online,vip|urgent|high_value|reviewed
+Support,Islamabad,Germany,2025-02-14T04:00:00,REC0181,4685,337,"[{""product_id"": ""P963"", ""quantity"": 1}]",Failed,Online,vip
+Support,Berlin,Pakistan,2025-05-01T15:00:00,REC0182,2213,153,"[{""product_id"": ""P126"", ""quantity"": 2}]",Failed,Enterprise,high_value
+Sales,Karachi,UK,2025-02-12T19:00:00,REC0183,3137,48,"[{""product_id"": ""P375"", ""quantity"": 1}, {""product_id"": ""P439"", ""quantity"": 3}]",Completed,Online,new_customer|high_value|vip
+Sales,London,UK,2025-03-04T07:00:00,REC0184,2766,72,"[{""product_id"": ""P187"", ""quantity"": 1}, {""product_id"": ""P226"", ""quantity"": 5}]",Failed,Retail,new_customer|vip|urgent|high_value
+Marketing,Berlin,USA,2025-03-30T22:00:00,REC0185,1036,313,"[{""product_id"": ""P233"", ""quantity"": 4}, {""product_id"": ""P409"", ""quantity"": 5}, {""product_id"": ""P749"", ""quantity"": 1}]",Failed,Enterprise,urgent|high_value|new_customer|reviewed
+Finance,London,Germany,2025-01-07T15:00:00,REC0186,4748,240,"[{""product_id"": ""P184"", ""quantity"": 1}, {""product_id"": ""P757"", ""quantity"": 3}, {""product_id"": ""P849"", ""quantity"": 4}]",Failed,Online,new_customer|urgent
+Finance,Lahore,USA,2025-01-15T00:00:00,REC0187,2253,73,"[{""product_id"": ""P811"", ""quantity"": 5}, {""product_id"": ""P455"", ""quantity"": 3}, {""product_id"": ""P164"", ""quantity"": 2}]",Completed,Enterprise,urgent|high_value|vip|new_customer
+Sales,Berlin,Pakistan,2025-03-22T19:00:00,REC0188,2514,443,"[{""product_id"": ""P489"", ""quantity"": 1}]",Failed,Retail,reviewed
+Finance,Karachi,UK,2025-03-11T12:00:00,REC0189,1364,129,"[{""product_id"": ""P810"", ""quantity"": 2}]",Pending,Online,vip|high_value|new_customer|urgent
+Finance,Berlin,Germany,2025-03-01T19:00:00,REC0190,1098,322,"[{""product_id"": ""P184"", ""quantity"": 1}, {""product_id"": ""P104"", ""quantity"": 5}, {""product_id"": ""P757"", ""quantity"": 3}]",Pending,Online,reviewed|urgent
+Finance,Islamabad,Germany,2025-01-20T11:00:00,REC0191,2497,316,"[{""product_id"": ""P203"", ""quantity"": 4}, {""product_id"": ""P950"", ""quantity"": 5}, {""product_id"": ""P264"", ""quantity"": 4}]",Failed,Online,vip|new_customer
+Finance,London,USA,2025-01-01T12:00:00,REC0192,591,55,"[{""product_id"": ""P430"", ""quantity"": 5}]",Failed,Enterprise,urgent|new_customer|high_value
+Sales,Lahore,USA,2025-01-13T14:00:00,REC0193,3175,212,"[{""product_id"": ""P266"", ""quantity"": 2}, {""product_id"": ""P113"", ""quantity"": 1}]",Pending,Enterprise,high_value|reviewed|urgent|new_customer
+Support,London,UK,2025-04-14T01:00:00,REC0194,3270,319,"[{""product_id"": ""P279"", ""quantity"": 3}]",Pending,Retail,vip|reviewed|urgent|high_value
+Sales,Berlin,Germany,2025-03-11T01:00:00,REC0195,3179,455,"[{""product_id"": ""P863"", ""quantity"": 4}, {""product_id"": ""P739"", ""quantity"": 2}, {""product_id"": ""P196"", ""quantity"": 2}]",Failed,Online,reviewed
+Marketing,Lahore,Germany,2025-04-06T11:00:00,REC0196,4052,433,"[{""product_id"": ""P190"", ""quantity"": 5}, {""product_id"": ""P868"", ""quantity"": 3}]",Pending,,new_customer
+Marketing,Karachi,Pakistan,2025-03-30T07:00:00,REC0197,1539,161,"[{""product_id"": ""P910"", ""quantity"": 3}, {""product_id"": ""P131"", ""quantity"": 2}, {""product_id"": ""P715"", ""quantity"": 1}]",Pending,Retail,vip|urgent|new_customer|high_value
+Support,Karachi,Pakistan,2025-04-16T04:00:00,REC0198,2991,24,"[{""product_id"": ""P883"", ""quantity"": 4}, {""product_id"": ""P746"", ""quantity"": 3}, {""product_id"": ""P811"", ""quantity"": 3}]",Failed,Retail,new_customer|high_value
+Finance,London,UK,2025-03-26T13:00:00,REC0199,3246,88,"[{""product_id"": ""P375"", ""quantity"": 2}]",Failed,Retail,high_value
+Support,London,UK,2025-01-10T10:00:00,REC0200,3656,31,"[{""product_id"": ""P681"", ""quantity"": 1}]",Failed,Retail,urgent|reviewed|vip|high_value
+Finance,Karachi,USA,2025-01-01T19:00:00,REC0201,3987,303,"[{""product_id"": ""P670"", ""quantity"": 5}]",Failed,Online,vip|new_customer|high_value
+Sales,London,UK,2025-03-23T11:00:00,REC0202,3802,208,"[{""product_id"": ""P600"", ""quantity"": 3}, {""product_id"": ""P838"", ""quantity"": 4}, {""product_id"": ""P643"", ""quantity"": 5}]",Completed,Retail,urgent|vip
+Support,Karachi,USA,2025-03-10T21:00:00,REC0203,1457,115,"[{""product_id"": ""P601"", ""quantity"": 4}, {""product_id"": ""P986"", ""quantity"": 5}, {""product_id"": ""P475"", ""quantity"": 4}]",Pending,Online,urgent|high_value
+Marketing,Lahore,USA,2025-01-29T13:00:00,REC0204,4137,422,"[{""product_id"": ""P963"", ""quantity"": 5}, {""product_id"": ""P939"", ""quantity"": 4}]",Completed,Enterprise,new_customer|vip
+Support,Karachi,Pakistan,2025-01-31T20:00:00,REC0205,296,88,"[{""product_id"": ""P226"", ""quantity"": 4}, {""product_id"": ""P360"", ""quantity"": 5}, {""product_id"": ""P192"", ""quantity"": 2}]",Failed,Online,high_value|reviewed|urgent
+Sales,Karachi,Pakistan,2025-02-24T14:00:00,REC0206,2123,472,"[{""product_id"": ""P505"", ""quantity"": 1}, {""product_id"": ""P917"", ""quantity"": 1}, {""product_id"": ""P536"", ""quantity"": 3}]",Pending,,high_value|new_customer|vip|urgent
+Marketing,Lahore,Germany,2025-01-07T14:00:00,REC0207,1657,286,"[{""product_id"": ""P617"", ""quantity"": 1}, {""product_id"": ""P114"", ""quantity"": 4}, {""product_id"": ""P660"", ""quantity"": 5}]",Completed,Online,urgent|new_customer|vip
+Sales,Lahore,UK,2025-03-22T11:00:00,REC0208,2794,118,"[{""product_id"": ""P279"", ""quantity"": 3}]",Failed,Enterprise,new_customer|reviewed|vip
+Marketing,Karachi,Pakistan,2025-04-04T04:00:00,REC0209,3626,423,"[{""product_id"": ""P623"", ""quantity"": 1}, {""product_id"": ""P949"", ""quantity"": 5}, {""product_id"": ""P729"", ""quantity"": 3}]",Failed,Retail,reviewed|new_customer
+Sales,Islamabad,Germany,2025-02-18T16:00:00,REC0210,3704,358,"[{""product_id"": ""P945"", ""quantity"": 1}, {""product_id"": ""P253"", ""quantity"": 5}, {""product_id"": ""P797"", ""quantity"": 5}]",Completed,Enterprise,urgent|reviewed|high_value|new_customer
+Marketing,,Pakistan,2025-02-05T14:00:00,REC0211,2202,76,"[{""product_id"": ""P942"", ""quantity"": 2}]",Completed,Enterprise,urgent
+Support,Berlin,Germany,2025-04-23T02:00:00,REC0212,3477,44,"[{""product_id"": ""P259"", ""quantity"": 2}, {""product_id"": ""P988"", ""quantity"": 1}]",Failed,Enterprise,vip
+Marketing,London,Pakistan,2025-01-26T15:00:00,REC0213,1443,119,"[{""product_id"": ""P779"", ""quantity"": 1}, {""product_id"": ""P306"", ""quantity"": 2}]",Pending,Retail,urgent
+Finance,London,Pakistan,2025-01-13T04:00:00,REC0214,3841,68,"[{""product_id"": ""P961"", ""quantity"": 3}, {""product_id"": ""P672"", ""quantity"": 3}, {""product_id"": ""P164"", ""quantity"": 3}]",Failed,Enterprise,high_value
+Finance,Karachi,USA,2025-02-21T07:00:00,REC0215,4541,179,"[{""product_id"": ""P770"", ""quantity"": 3}]",Pending,Enterprise,urgent|high_value|reviewed|vip
+Finance,Islamabad,Pakistan,2025-01-05T16:00:00,REC0216,4553,381,"[{""product_id"": ""P423"", ""quantity"": 1}, {""product_id"": ""P712"", ""quantity"": 2}, {""product_id"": ""P766"", ""quantity"": 5}]",Completed,Online,reviewed|urgent
+Marketing,Lahore,UK,2025-04-10T10:00:00,REC0217,4425,316,"[{""product_id"": ""P164"", ""quantity"": 4}]",Failed,Retail,urgent|new_customer|reviewed
+Finance,Karachi,Germany,2025-03-04T03:00:00,REC0218,953,102,"[{""product_id"": ""P748"", ""quantity"": 2}]",Failed,Enterprise,new_customer|reviewed|urgent
+Marketing,Karachi,USA,2025-03-28T10:00:00,REC0219,199,390,"[{""product_id"": ""P166"", ""quantity"": 3}]",Completed,Enterprise,new_customer|high_value|reviewed
+Sales,Islamabad,UK,2025-04-01T10:00:00,REC0220,586,155,"[{""product_id"": ""P338"", ""quantity"": 1}, {""product_id"": ""P272"", ""quantity"": 4}]",Failed,Enterprise,high_value|urgent|vip
+Finance,London,UK,2025-01-10T05:00:00,REC0221,3344,324,"[{""product_id"": ""P728"", ""quantity"": 4}, {""product_id"": ""P602"", ""quantity"": 5}, {""product_id"": ""P614"", ""quantity"": 4}]",Pending,Online,high_value|vip
+Finance,Islamabad,UK,2025-04-27T02:00:00,REC0222,2801,210,"[{""product_id"": ""P589"", ""quantity"": 2}, {""product_id"": ""P200"", ""quantity"": 2}, {""product_id"": ""P414"", ""quantity"": 3}]",Failed,Retail,vip|high_value|new_customer
+Support,,Pakistan,2025-03-27T15:00:00,REC0223,635,55,"[{""product_id"": ""P137"", ""quantity"": 2}, {""product_id"": ""P967"", ""quantity"": 1}, {""product_id"": ""P589"", ""quantity"": 3}]",Failed,Online,reviewed|new_customer|high_value
+Support,Berlin,Pakistan,2025-02-09T22:00:00,REC0224,2725,50,"[{""product_id"": ""P746"", ""quantity"": 3}, {""product_id"": ""P411"", ""quantity"": 2}, {""product_id"": ""P268"", ""quantity"": 5}]",Completed,Online,urgent
+Finance,Islamabad,USA,2025-03-29T02:00:00,REC0225,1462,129,"[{""product_id"": ""P197"", ""quantity"": 2}, {""product_id"": ""P584"", ""quantity"": 2}]",Failed,Retail,reviewed|urgent
+Support,Karachi,Germany,2025-04-01T10:00:00,REC0226,4219,216,"[{""product_id"": ""P834"", ""quantity"": 2}, {""product_id"": ""P906"", ""quantity"": 2}, {""product_id"": ""P657"", ""quantity"": 1}]",Pending,,high_value|reviewed|new_customer
+Support,Islamabad,UK,2025-04-07T11:00:00,REC0227,324,231,"[{""product_id"": ""P398"", ""quantity"": 1}]",Completed,Enterprise,new_customer|urgent|reviewed
+Support,London,UK,2025-04-28T20:00:00,REC0228,911,279,"[{""product_id"": ""P100"", ""quantity"": 3}, {""product_id"": ""P470"", ""quantity"": 3}]",Pending,Online,urgent|high_value|vip|new_customer
+Support,Karachi,UK,2025-01-28T18:00:00,REC0229,789,467,"[{""product_id"": ""P604"", ""quantity"": 3}]",Failed,Enterprise,vip|new_customer|reviewed|high_value
+Sales,London,UK,2025-04-21T11:00:00,REC0230,221,450,"[{""product_id"": ""P832"", ""quantity"": 3}]",Completed,Retail,new_customer|urgent|high_value
+Finance,London,USA,2025-01-04T10:00:00,REC0231,2915,240,"[{""product_id"": ""P389"", ""quantity"": 2}]",Pending,Retail,new_customer|reviewed|high_value|urgent
+Sales,Lahore,USA,2025-04-20T14:00:00,REC0232,3561,185,"[{""product_id"": ""P572"", ""quantity"": 2}]",Pending,Online,high_value|vip
+Support,London,Germany,2025-05-02T06:00:00,REC0233,1574,260,"[{""product_id"": ""P740"", ""quantity"": 1}, {""product_id"": ""P866"", ""quantity"": 1}, {""product_id"": ""P244"", ""quantity"": 1}]",Pending,,vip
+Finance,London,UK,2025-01-30T22:00:00,REC0234,210,265,"[{""product_id"": ""P336"", ""quantity"": 1}, {""product_id"": ""P736"", ""quantity"": 5}, {""product_id"": ""P166"", ""quantity"": 1}]",Failed,Retail,urgent|vip|new_customer|reviewed
+Support,Berlin,UK,2025-03-22T11:00:00,REC0235,701,327,"[{""product_id"": ""P199"", ""quantity"": 1}, {""product_id"": ""P262"", ""quantity"": 5}, {""product_id"": ""P683"", ""quantity"": 2}]",Failed,Enterprise,high_value|urgent
+Marketing,London,Germany,2025-04-06T01:00:00,REC0236,4199,151,"[{""product_id"": ""P652"", ""quantity"": 5}]",Failed,Enterprise,new_customer|reviewed|urgent|high_value
+Sales,Lahore,UK,2025-02-11T23:00:00,REC0237,3334,117,"[{""product_id"": ""P568"", ""quantity"": 1}, {""product_id"": ""P267"", ""quantity"": 5}, {""product_id"": ""P829"", ""quantity"": 5}]",Completed,Enterprise,vip|new_customer
+Sales,Islamabad,UK,2025-01-17T16:00:00,REC0238,4566,246,"[{""product_id"": ""P337"", ""quantity"": 2}]",Failed,Online,urgent
+Marketing,London,UK,2025-02-26T01:00:00,REC0239,2085,248,"[{""product_id"": ""P970"", ""quantity"": 1}]",Failed,Online,vip|high_value|reviewed
+Finance,Lahore,Pakistan,2025-03-19T08:00:00,REC0240,522,168,"[{""product_id"": ""P545"", ""quantity"": 2}, {""product_id"": ""P920"", ""quantity"": 2}]",Failed,Enterprise,vip|new_customer|urgent|reviewed
+Sales,London,Germany,2025-02-04T19:00:00,REC0241,2911,386,"[{""product_id"": ""P996"", ""quantity"": 4}]",Failed,Retail,urgent|vip|reviewed|high_value
+Finance,Islamabad,UK,2025-01-07T05:00:00,REC0242,1158,101,"[{""product_id"": ""P148"", ""quantity"": 1}, {""product_id"": ""P247"", ""quantity"": 1}]",Completed,Online,new_customer|urgent|reviewed
+Marketing,Islamabad,Pakistan,2025-02-20T17:00:00,REC0243,3331,289,"[{""product_id"": ""P325"", ""quantity"": 1}, {""product_id"": ""P752"", ""quantity"": 3}, {""product_id"": ""P271"", ""quantity"": 4}]",Failed,Enterprise,urgent
+Marketing,Karachi,UK,2025-02-17T05:00:00,REC0244,3842,180,"[{""product_id"": ""P851"", ""quantity"": 1}, {""product_id"": ""P643"", ""quantity"": 4}, {""product_id"": ""P161"", ""quantity"": 4}]",Completed,Online,reviewed|high_value
+Finance,Berlin,Germany,2025-01-20T02:00:00,REC0245,4705,77,"[{""product_id"": ""P478"", ""quantity"": 4}, {""product_id"": ""P491"", ""quantity"": 3}, {""product_id"": ""P331"", ""quantity"": 5}]",Completed,Enterprise,reviewed
+Support,Berlin,Germany,2025-01-15T09:00:00,REC0246,2134,422,"[{""product_id"": ""P148"", ""quantity"": 5}]",Pending,Enterprise,new_customer|high_value
+Sales,Karachi,Pakistan,2025-02-11T03:00:00,REC0247,2440,116,"[{""product_id"": ""P415"", ""quantity"": 3}, {""product_id"": ""P712"", ""quantity"": 1}]",Pending,Retail,reviewed|new_customer|vip
+Marketing,Berlin,UK,2025-01-02T14:00:00,REC0248,3915,184,"[{""product_id"": ""P541"", ""quantity"": 1}]",Failed,Online,urgent|new_customer|high_value|vip
+Support,Lahore,USA,2025-03-06T20:00:00,REC0249,3102,100,"[{""product_id"": ""P145"", ""quantity"": 4}, {""product_id"": ""P812"", ""quantity"": 5}, {""product_id"": ""P702"", ""quantity"": 2}]",Completed,Retail,urgent|high_value|reviewed|vip
+Support,London,Pakistan,2025-03-21T22:00:00,REC0250,4048,428,"[{""product_id"": ""P905"", ""quantity"": 3}]",Completed,Retail,new_customer|reviewed|vip
+Support,Islamabad,Pakistan,2025-03-28T20:00:00,REC0251,4914,47,"[{""product_id"": ""P135"", ""quantity"": 1}]",Pending,Online,new_customer
+Marketing,Islamabad,USA,2025-04-18T13:00:00,REC0252,4281,191,"[{""product_id"": ""P490"", ""quantity"": 4}, {""product_id"": ""P565"", ""quantity"": 3}, {""product_id"": ""P232"", ""quantity"": 5}]",Pending,Enterprise,new_customer|urgent|reviewed|vip
+Support,Karachi,UK,2025-02-27T19:00:00,REC0253,1274,428,"[{""product_id"": ""P208"", ""quantity"": 5}, {""product_id"": ""P719"", ""quantity"": 5}]",Completed,Online,new_customer
+Finance,,Pakistan,2025-02-08T04:00:00,REC0254,3210,462,"[{""product_id"": ""P468"", ""quantity"": 4}, {""product_id"": ""P807"", ""quantity"": 5}, {""product_id"": ""P284"", ""quantity"": 4}]",Failed,Online,high_value|new_customer
+Support,Berlin,Germany,2025-01-11T19:00:00,REC0255,4686,354,"[{""product_id"": ""P860"", ""quantity"": 2}, {""product_id"": ""P145"", ""quantity"": 3}, {""product_id"": ""P953"", ""quantity"": 4}]",Completed,Enterprise,high_value|urgent
+Marketing,Islamabad,Pakistan,2025-03-23T16:00:00,REC0256,266,195,"[{""product_id"": ""P785"", ""quantity"": 5}, {""product_id"": ""P857"", ""quantity"": 2}, {""product_id"": ""P305"", ""quantity"": 2}]",Pending,Retail,high_value
+Support,London,UK,2025-03-08T08:00:00,REC0257,1798,18,"[{""product_id"": ""P335"", ""quantity"": 4}, {""product_id"": ""P350"", ""quantity"": 5}, {""product_id"": ""P624"", ""quantity"": 2}]",Completed,Retail,reviewed|vip
+Sales,Berlin,Germany,2025-04-03T21:00:00,REC0258,4735,178,"[{""product_id"": ""P347"", ""quantity"": 5}, {""product_id"": ""P299"", ""quantity"": 4}, {""product_id"": ""P782"", ""quantity"": 5}]",Failed,Enterprise,reviewed|high_value|new_customer
+Sales,London,USA,2025-05-03T15:00:00,REC0259,299,456,"[{""product_id"": ""P975"", ""quantity"": 2}, {""product_id"": ""P826"", ""quantity"": 1}, {""product_id"": ""P559"", ""quantity"": 3}]",Failed,Retail,vip|new_customer
+Sales,Berlin,Pakistan,2025-05-03T20:00:00,REC0260,2677,322,"[{""product_id"": ""P201"", ""quantity"": 2}, {""product_id"": ""P880"", ""quantity"": 4}, {""product_id"": ""P511"", ""quantity"": 5}]",Completed,Online,new_customer
+Sales,Islamabad,Germany,2025-01-08T22:00:00,REC0261,2093,275,"[{""product_id"": ""P793"", ""quantity"": 4}]",Failed,Online,urgent|new_customer
+Marketing,London,USA,2025-03-04T19:00:00,REC0262,283,195,"[{""product_id"": ""P680"", ""quantity"": 5}, {""product_id"": ""P734"", ""quantity"": 4}]",Pending,Retail,urgent|vip|reviewed
+Marketing,Karachi,UK,2025-03-17T03:00:00,REC0263,230,261,"[{""product_id"": ""P234"", ""quantity"": 1}, {""product_id"": ""P104"", ""quantity"": 2}, {""product_id"": ""P129"", ""quantity"": 3}]",Completed,Online,urgent|new_customer|reviewed|vip
+Support,Karachi,USA,2025-04-28T11:00:00,REC0264,795,356,"[{""product_id"": ""P215"", ""quantity"": 1}, {""product_id"": ""P331"", ""quantity"": 5}, {""product_id"": ""P416"", ""quantity"": 2}]",Completed,Online,urgent
+Support,Karachi,UK,2025-02-16T02:00:00,REC0265,237,248,"[{""product_id"": ""P910"", ""quantity"": 1}]",Failed,Retail,new_customer|reviewed
+Marketing,Lahore,Pakistan,2025-04-01T18:00:00,REC0266,2369,185,"[{""product_id"": ""P674"", ""quantity"": 3}]",Failed,Online,high_value|urgent|new_customer
+Marketing,Karachi,Pakistan,2025-02-03T15:00:00,REC0267,1445,303,"[{""product_id"": ""P566"", ""quantity"": 5}, {""product_id"": ""P528"", ""quantity"": 1}, {""product_id"": ""P415"", ""quantity"": 4}]",Completed,Enterprise,high_value|new_customer|vip
+Marketing,London,Germany,2025-02-04T03:00:00,REC0268,3356,203,"[{""product_id"": ""P252"", ""quantity"": 1}]",Completed,Online,reviewed|high_value|new_customer
+Marketing,Berlin,UK,2025-02-16T20:00:00,REC0269,4238,29,"[{""product_id"": ""P461"", ""quantity"": 5}, {""product_id"": ""P974"", ""quantity"": 4}, {""product_id"": ""P664"", ""quantity"": 4}]",Completed,Retail,vip|high_value|new_customer|reviewed
+Sales,Karachi,Pakistan,2025-02-16T14:00:00,REC0270,4236,33,"[{""product_id"": ""P816"", ""quantity"": 3}, {""product_id"": ""P306"", ""quantity"": 3}]",Pending,Online,vip|new_customer|reviewed|urgent
+Support,London,Pakistan,2025-02-24T11:00:00,REC0271,1116,72,"[{""product_id"": ""P675"", ""quantity"": 2}, {""product_id"": ""P864"", ""quantity"": 2}, {""product_id"": ""P425"", ""quantity"": 5}]",Completed,Online,high_value|urgent
+Support,Islamabad,UK,2025-03-11T01:00:00,REC0272,2243,116,"[{""product_id"": ""P609"", ""quantity"": 4}, {""product_id"": ""P236"", ""quantity"": 1}]",Completed,Retail,new_customer|urgent|vip
+Support,London,Pakistan,2025-02-17T14:00:00,REC0273,1779,320,"[{""product_id"": ""P595"", ""quantity"": 1}, {""product_id"": ""P745"", ""quantity"": 4}]",Failed,Enterprise,high_value|new_customer
+Support,London,USA,2025-04-18T15:00:00,REC0274,1251,120,"[{""product_id"": ""P289"", ""quantity"": 4}]",Pending,Retail,urgent|high_value|new_customer|reviewed
+Finance,Lahore,UK,2025-03-01T06:00:00,REC0275,140,105,"[{""product_id"": ""P322"", ""quantity"": 4}]",Failed,Enterprise,high_value|reviewed|new_customer|vip
+Support,Lahore,Pakistan,2025-04-27T01:00:00,REC0276,1439,471,"[{""product_id"": ""P274"", ""quantity"": 2}]",Pending,Enterprise,new_customer|reviewed|vip
+Marketing,Berlin,UK,2025-02-17T14:00:00,REC0277,4166,95,"[{""product_id"": ""P889"", ""quantity"": 5}, {""product_id"": ""P647"", ""quantity"": 2}]",Completed,Retail,urgent|vip|new_customer
+Sales,Berlin,Germany,2025-04-09T10:00:00,REC0278,898,57,"[{""product_id"": ""P971"", ""quantity"": 4}, {""product_id"": ""P257"", ""quantity"": 5}]",Pending,Online,high_value|new_customer|reviewed
+Sales,Lahore,UK,2025-03-28T07:00:00,REC0279,2232,159,"[{""product_id"": ""P978"", ""quantity"": 4}, {""product_id"": ""P903"", ""quantity"": 1}, {""product_id"": ""P428"", ""quantity"": 4}]",Pending,Enterprise,reviewed|new_customer|high_value|vip
+Marketing,Berlin,Pakistan,2025-01-19T20:00:00,REC0280,3506,130,"[{""product_id"": ""P720"", ""quantity"": 2}]",Completed,Enterprise,urgent
+Marketing,Lahore,USA,2025-02-02T01:00:00,REC0281,4835,366,"[{""product_id"": ""P747"", ""quantity"": 2}, {""product_id"": ""P943"", ""quantity"": 1}]",Pending,Enterprise,vip|reviewed
+Marketing,Islamabad,Pakistan,2025-05-01T01:00:00,REC0282,2989,135,"[{""product_id"": ""P758"", ""quantity"": 5}, {""product_id"": ""P266"", ""quantity"": 1}, {""product_id"": ""P926"", ""quantity"": 2}]",Completed,Retail,high_value|vip
+Finance,Islamabad,Pakistan,2025-04-13T23:00:00,REC0283,4905,123,"[{""product_id"": ""P396"", ""quantity"": 5}]",Pending,Online,reviewed
+Support,Berlin,Pakistan,2025-03-20T11:00:00,REC0284,274,322,"[{""product_id"": ""P997"", ""quantity"": 1}]",Failed,,high_value
+Finance,Islamabad,Pakistan,2025-01-20T04:00:00,REC0285,4522,380,"[{""product_id"": ""P824"", ""quantity"": 5}, {""product_id"": ""P623"", ""quantity"": 3}, {""product_id"": ""P108"", ""quantity"": 4}]",Pending,,urgent|vip
+Finance,Karachi,Germany,2025-04-09T22:00:00,REC0286,829,215,"[{""product_id"": ""P898"", ""quantity"": 3}, {""product_id"": ""P383"", ""quantity"": 3}, {""product_id"": ""P631"", ""quantity"": 2}]",Pending,Enterprise,vip|high_value|reviewed
+Sales,Islamabad,Pakistan,2025-01-22T10:00:00,REC0287,4255,413,"[{""product_id"": ""P256"", ""quantity"": 1}, {""product_id"": ""P122"", ""quantity"": 3}, {""product_id"": ""P233"", ""quantity"": 4}]",Failed,Retail,reviewed
+Finance,Lahore,Germany,2025-03-12T19:00:00,REC0288,1212,229,"[{""product_id"": ""P322"", ""quantity"": 1}, {""product_id"": ""P219"", ""quantity"": 1}, {""product_id"": ""P950"", ""quantity"": 5}]",Pending,Online,reviewed|new_customer|vip
+Marketing,Berlin,UK,2025-01-14T08:00:00,REC0289,4888,414,"[{""product_id"": ""P567"", ""quantity"": 4}]",Failed,Retail,urgent|reviewed
+Finance,London,Pakistan,2025-03-20T12:00:00,REC0290,2097,105,"[{""product_id"": ""P299"", ""quantity"": 2}, {""product_id"": ""P570"", ""quantity"": 2}, {""product_id"": ""P259"", ""quantity"": 5}]",Failed,Retail,high_value|reviewed
+Support,Lahore,Germany,2025-04-24T15:00:00,REC0291,1217,18,"[{""product_id"": ""P988"", ""quantity"": 4}, {""product_id"": ""P812"", ""quantity"": 3}]",Completed,Online,new_customer|urgent|vip
+Sales,Islamabad,USA,2025-05-02T08:00:00,REC0292,2553,174,"[{""product_id"": ""P822"", ""quantity"": 2}]",Failed,Online,vip|reviewed|new_customer|urgent
+Finance,Islamabad,UK,2025-03-05T11:00:00,REC0293,1819,365,"[{""product_id"": ""P840"", ""quantity"": 5}, {""product_id"": ""P212"", ""quantity"": 2}, {""product_id"": ""P520"", ""quantity"": 3}]",Failed,Enterprise,urgent|vip|reviewed|high_value
+Sales,Karachi,Pakistan,2025-04-15T06:00:00,REC0294,4330,170,"[{""product_id"": ""P390"", ""quantity"": 5}, {""product_id"": ""P299"", ""quantity"": 1}]",Completed,Enterprise,vip|high_value|urgent|reviewed
+Marketing,Islamabad,USA,2025-02-06T05:00:00,REC0295,4201,279,"[{""product_id"": ""P321"", ""quantity"": 2}]",Pending,Retail,urgent|high_value
+Sales,Berlin,Pakistan,2025-04-20T20:00:00,REC0296,1494,175,"[{""product_id"": ""P375"", ""quantity"": 3}]",Failed,Online,high_value|urgent
+Sales,Karachi,Pakistan,2025-03-18T09:00:00,REC0297,1431,123,"[{""product_id"": ""P205"", ""quantity"": 3}, {""product_id"": ""P681"", ""quantity"": 4}, {""product_id"": ""P108"", ""quantity"": 2}]",Failed,Enterprise,reviewed|high_value|new_customer
+Sales,Lahore,Germany,2025-01-26T02:00:00,REC0298,2097,136,"[{""product_id"": ""P644"", ""quantity"": 4}, {""product_id"": ""P458"", ""quantity"": 5}]",Pending,Online,new_customer|vip|reviewed
+Support,Lahore,UK,2025-03-28T15:00:00,REC0299,2199,365,"[{""product_id"": ""P116"", ""quantity"": 5}, {""product_id"": ""P525"", ""quantity"": 4}, {""product_id"": ""P341"", ""quantity"": 2}]",Completed,Online,urgent|vip|new_customer
+Support,Lahore,UK,2025-04-24T17:00:00,REC0300,4176,61,"[{""product_id"": ""P103"", ""quantity"": 4}, {""product_id"": ""P231"", ""quantity"": 2}, {""product_id"": ""P458"", ""quantity"": 5}]",Pending,Enterprise,new_customer|reviewed
+Support,Islamabad,Pakistan,2025-04-09T22:00:00,REC0301,3376,203,"[{""product_id"": ""P977"", ""quantity"": 1}, {""product_id"": ""P158"", ""quantity"": 5}]",Pending,Retail,new_customer
+Support,Islamabad,Germany,2025-02-27T16:00:00,REC0302,2900,323,"[{""product_id"": ""P902"", ""quantity"": 3}, {""product_id"": ""P737"", ""quantity"": 3}, {""product_id"": ""P266"", ""quantity"": 1}]",Pending,Online,reviewed|high_value|vip
+Support,Lahore,Germany,2025-03-06T00:00:00,REC0303,4851,220,"[{""product_id"": ""P553"", ""quantity"": 3}, {""product_id"": ""P477"", ""quantity"": 2}]",Completed,Online,high_value|new_customer|reviewed|vip
+Marketing,Berlin,USA,2025-03-20T00:00:00,REC0304,3035,188,"[{""product_id"": ""P999"", ""quantity"": 4}, {""product_id"": ""P863"", ""quantity"": 3}]",Failed,Retail,urgent|reviewed|high_value|new_customer
+Sales,,Germany,2025-03-29T01:00:00,REC0305,1558,213,"[{""product_id"": ""P499"", ""quantity"": 2}]",Completed,Enterprise,urgent|new_customer|reviewed
+Sales,Karachi,UK,2025-03-22T02:00:00,REC0306,1080,416,"[{""product_id"": ""P419"", ""quantity"": 5}]",Pending,Enterprise,new_customer|high_value|vip|urgent
+Support,London,UK,2025-01-17T09:00:00,REC0307,910,146,"[{""product_id"": ""P272"", ""quantity"": 5}, {""product_id"": ""P294"", ""quantity"": 2}]",Failed,Enterprise,new_customer|urgent
+Finance,,UK,2025-02-10T22:00:00,REC0308,2524,445,"[{""product_id"": ""P949"", ""quantity"": 1}, {""product_id"": ""P248"", ""quantity"": 3}]",Completed,Enterprise,vip|high_value
+Sales,Karachi,Pakistan,2025-02-08T18:00:00,REC0309,160,390,"[{""product_id"": ""P428"", ""quantity"": 5}]",Completed,Online,reviewed
+Finance,Berlin,Germany,2025-01-02T08:00:00,REC0310,410,428,"[{""product_id"": ""P438"", ""quantity"": 3}, {""product_id"": ""P918"", ""quantity"": 5}]",Completed,Retail,urgent|reviewed
+Marketing,Karachi,Pakistan,2025-03-14T14:00:00,REC0311,4554,347,"[{""product_id"": ""P690"", ""quantity"": 2}, {""product_id"": ""P297"", ""quantity"": 2}]",Pending,Retail,new_customer
+Finance,Lahore,USA,2025-01-27T22:00:00,REC0312,3319,208,"[{""product_id"": ""P114"", ""quantity"": 1}, {""product_id"": ""P109"", ""quantity"": 5}, {""product_id"": ""P364"", ""quantity"": 5}]",Completed,Enterprise,vip|new_customer|reviewed
+Marketing,Berlin,Pakistan,2025-04-24T22:00:00,REC0313,4257,338,"[{""product_id"": ""P642"", ""quantity"": 1}, {""product_id"": ""P912"", ""quantity"": 2}]",Failed,Retail,high_value|vip|reviewed|new_customer
+Support,Lahore,UK,2025-01-01T22:00:00,REC0314,158,170,"[{""product_id"": ""P206"", ""quantity"": 4}, {""product_id"": ""P280"", ""quantity"": 4}]",Pending,Enterprise,high_value|new_customer|urgent|vip
+Finance,Berlin,USA,2025-04-17T10:00:00,REC0315,1768,21,"[{""product_id"": ""P575"", ""quantity"": 1}]",Pending,Enterprise,urgent|reviewed|vip|high_value
+Support,Karachi,Pakistan,2025-01-14T05:00:00,REC0316,3555,156,"[{""product_id"": ""P277"", ""quantity"": 1}, {""product_id"": ""P901"", ""quantity"": 4}]",Pending,Online,high_value
+Marketing,Islamabad,USA,2025-02-10T20:00:00,REC0317,1329,386,"[{""product_id"": ""P559"", ""quantity"": 4}]",Completed,Retail,reviewed|vip
+Sales,London,USA,2025-05-02T07:00:00,REC0318,1294,44,"[{""product_id"": ""P338"", ""quantity"": 1}, {""product_id"": ""P509"", ""quantity"": 2}, {""product_id"": ""P684"", ""quantity"": 3}]",Failed,Online,reviewed|urgent
+Finance,Karachi,UK,2025-01-08T09:00:00,REC0319,1566,470,"[{""product_id"": ""P887"", ""quantity"": 4}]",Failed,Enterprise,high_value|new_customer|vip
+Finance,London,USA,2025-04-26T00:00:00,REC0320,513,155,"[{""product_id"": ""P458"", ""quantity"": 5}, {""product_id"": ""P700"", ""quantity"": 1}, {""product_id"": ""P117"", ""quantity"": 2}]",Pending,Enterprise,vip|reviewed
+Sales,Lahore,UK,2025-01-17T12:00:00,REC0321,3388,173,"[{""product_id"": ""P847"", ""quantity"": 1}, {""product_id"": ""P501"", ""quantity"": 5}]",Failed,Online,reviewed
+Marketing,Islamabad,Pakistan,2025-04-17T16:00:00,REC0322,1736,71,"[{""product_id"": ""P960"", ""quantity"": 5}]",Failed,Retail,new_customer|high_value|vip
+Support,Karachi,Pakistan,2025-01-01T05:00:00,REC0323,1873,289,"[{""product_id"": ""P577"", ""quantity"": 2}, {""product_id"": ""P535"", ""quantity"": 4}]",Pending,Enterprise,high_value|new_customer
+Marketing,London,USA,2025-04-20T15:00:00,REC0324,3629,18,"[{""product_id"": ""P754"", ""quantity"": 1}, {""product_id"": ""P777"", ""quantity"": 5}]",Failed,Retail,high_value|urgent|reviewed|vip
+Finance,London,Pakistan,2025-04-24T09:00:00,REC0325,3843,62,"[{""product_id"": ""P196"", ""quantity"": 3}]",Completed,Enterprise,vip
+Marketing,Karachi,Pakistan,2025-03-31T05:00:00,REC0326,979,114,"[{""product_id"": ""P528"", ""quantity"": 1}, {""product_id"": ""P299"", ""quantity"": 2}, {""product_id"": ""P812"", ""quantity"": 5}]",Completed,Online,urgent|reviewed|new_customer|high_value
+Finance,Islamabad,Pakistan,2025-04-28T03:00:00,REC0327,2709,77,"[{""product_id"": ""P554"", ""quantity"": 1}]",Failed,Online,vip|reviewed|urgent|new_customer
+Finance,Lahore,UK,2025-05-03T12:00:00,REC0328,2251,186,"[{""product_id"": ""P101"", ""quantity"": 2}]",Failed,Enterprise,vip|urgent
+Marketing,Islamabad,USA,2025-04-16T00:00:00,REC0329,2596,492,"[{""product_id"": ""P954"", ""quantity"": 1}, {""product_id"": ""P752"", ""quantity"": 1}]",Completed,Retail,urgent|vip
+Marketing,Berlin,USA,2025-02-15T13:00:00,REC0330,2727,419,"[{""product_id"": ""P469"", ""quantity"": 1}, {""product_id"": ""P936"", ""quantity"": 4}, {""product_id"": ""P487"", ""quantity"": 1}]",Completed,Enterprise,vip|new_customer|high_value
+Support,London,Germany,2025-02-03T20:00:00,REC0331,972,156,"[{""product_id"": ""P426"", ""quantity"": 4}]",Pending,Online,new_customer|high_value
+Support,,UK,2025-02-05T01:00:00,REC0332,3943,479,"[{""product_id"": ""P147"", ""quantity"": 5}, {""product_id"": ""P389"", ""quantity"": 2}, {""product_id"": ""P202"", ""quantity"": 4}]",Pending,Enterprise,new_customer|urgent
+Support,Lahore,Pakistan,2025-04-24T15:00:00,REC0333,2116,31,"[{""product_id"": ""P614"", ""quantity"": 3}, {""product_id"": ""P683"", ""quantity"": 5}, {""product_id"": ""P376"", ""quantity"": 4}]",Failed,,vip|new_customer
+Finance,London,Pakistan,2025-01-30T11:00:00,REC0334,4394,478,"[{""product_id"": ""P355"", ""quantity"": 5}, {""product_id"": ""P336"", ""quantity"": 5}]",Failed,Enterprise,vip
+Sales,London,Pakistan,2025-02-19T20:00:00,REC0335,777,259,"[{""product_id"": ""P762"", ""quantity"": 2}]",Completed,Retail,reviewed
+Sales,Lahore,USA,2025-03-05T23:00:00,REC0336,1266,367,"[{""product_id"": ""P490"", ""quantity"": 3}]",Failed,Online,high_value|vip
+Marketing,Islamabad,USA,2025-01-02T22:00:00,REC0337,4537,150,"[{""product_id"": ""P201"", ""quantity"": 2}, {""product_id"": ""P195"", ""quantity"": 3}, {""product_id"": ""P495"", ""quantity"": 2}]",Failed,Online,vip
+Sales,Berlin,Pakistan,2025-04-28T23:00:00,REC0338,1877,167,"[{""product_id"": ""P751"", ""quantity"": 4}, {""product_id"": ""P524"", ""quantity"": 4}]",Failed,Retail,vip|high_value
+Marketing,London,Pakistan,2025-05-01T22:00:00,REC0339,3647,473,"[{""product_id"": ""P848"", ""quantity"": 2}, {""product_id"": ""P980"", ""quantity"": 4}, {""product_id"": ""P809"", ""quantity"": 3}]",Completed,Retail,new_customer
+Marketing,London,USA,2025-04-25T01:00:00,REC0340,2491,484,"[{""product_id"": ""P555"", ""quantity"": 1}, {""product_id"": ""P198"", ""quantity"": 5}, {""product_id"": ""P526"", ""quantity"": 1}]",Pending,Enterprise,urgent
+Marketing,Berlin,USA,2025-04-05T23:00:00,REC0341,4540,21,"[{""product_id"": ""P264"", ""quantity"": 4}]",Failed,Retail,vip|urgent|reviewed|new_customer
+Finance,Lahore,Pakistan,2025-03-08T02:00:00,REC0342,696,94,"[{""product_id"": ""P842"", ""quantity"": 3}, {""product_id"": ""P171"", ""quantity"": 1}, {""product_id"": ""P434"", ""quantity"": 1}]",Failed,Enterprise,new_customer|reviewed
+Sales,Karachi,USA,2025-03-21T00:00:00,REC0343,2797,33,"[{""product_id"": ""P725"", ""quantity"": 4}, {""product_id"": ""P169"", ""quantity"": 2}]",Pending,Enterprise,reviewed|urgent
+Support,Berlin,Germany,2025-02-06T14:00:00,REC0344,2371,239,"[{""product_id"": ""P492"", ""quantity"": 5}, {""product_id"": ""P935"", ""quantity"": 2}, {""product_id"": ""P682"", ""quantity"": 2}]",Pending,Enterprise,vip
+Sales,,USA,2025-02-18T17:00:00,REC0345,4831,309,"[{""product_id"": ""P240"", ""quantity"": 3}]",Completed,Enterprise,new_customer|high_value|vip|urgent
+Support,London,Germany,2025-01-25T00:00:00,REC0346,736,136,"[{""product_id"": ""P474"", ""quantity"": 1}]",Pending,Enterprise,reviewed|vip|urgent|high_value
+Sales,Berlin,UK,2025-02-08T00:00:00,REC0347,4189,273,"[{""product_id"": ""P303"", ""quantity"": 3}, {""product_id"": ""P906"", ""quantity"": 4}, {""product_id"": ""P169"", ""quantity"": 2}]",Failed,Retail,vip
+Finance,Islamabad,UK,2025-03-22T17:00:00,REC0348,3015,264,"[{""product_id"": ""P428"", ""quantity"": 5}, {""product_id"": ""P130"", ""quantity"": 1}]",Completed,Retail,new_customer|high_value
+Support,Lahore,Pakistan,2025-05-01T09:00:00,REC0349,3953,348,"[{""product_id"": ""P913"", ""quantity"": 2}, {""product_id"": ""P801"", ""quantity"": 4}, {""product_id"": ""P812"", ""quantity"": 5}]",Failed,Online,new_customer|vip|urgent
+Support,Islamabad,Germany,2025-04-17T18:00:00,REC0350,4612,254,"[{""product_id"": ""P551"", ""quantity"": 4}, {""product_id"": ""P324"", ""quantity"": 2}]",Completed,Online,urgent|vip|new_customer
+Finance,Islamabad,Germany,2025-04-06T11:00:00,REC0351,3511,40,"[{""product_id"": ""P783"", ""quantity"": 4}]",Pending,Enterprise,high_value|vip|new_customer|urgent
+Finance,London,Germany,2025-01-08T05:00:00,REC0352,291,487,"[{""product_id"": ""P216"", ""quantity"": 1}, {""product_id"": ""P245"", ""quantity"": 4}, {""product_id"": ""P133"", ""quantity"": 4}]",Pending,Enterprise,vip
+Support,Berlin,USA,2025-04-18T21:00:00,REC0353,4350,358,"[{""product_id"": ""P722"", ""quantity"": 5}, {""product_id"": ""P453"", ""quantity"": 2}, {""product_id"": ""P882"", ""quantity"": 5}]",Failed,Online,vip|new_customer|urgent
+Sales,Berlin,Pakistan,2025-02-08T04:00:00,REC0354,3706,45,"[{""product_id"": ""P454"", ""quantity"": 5}, {""product_id"": ""P561"", ""quantity"": 2}]",Pending,Retail,reviewed|high_value|vip|urgent
+Marketing,Berlin,USA,2025-04-04T05:00:00,REC0355,523,282,"[{""product_id"": ""P579"", ""quantity"": 5}]",Failed,Online,reviewed|vip
+Sales,London,Germany,2025-04-08T00:00:00,REC0356,2837,169,"[{""product_id"": ""P926"", ""quantity"": 1}, {""product_id"": ""P582"", ""quantity"": 2}]",Completed,Online,urgent|vip|new_customer|high_value
+Finance,Karachi,Germany,2025-01-19T10:00:00,REC0357,1479,326,"[{""product_id"": ""P479"", ""quantity"": 1}, {""product_id"": ""P151"", ""quantity"": 5}]",Pending,Online,high_value|reviewed
+Finance,Karachi,Germany,2025-04-26T23:00:00,REC0358,340,71,"[{""product_id"": ""P867"", ""quantity"": 4}, {""product_id"": ""P304"", ""quantity"": 1}, {""product_id"": ""P668"", ""quantity"": 3}]",Completed,Online,reviewed|urgent|high_value
+Sales,Berlin,UK,2025-04-22T13:00:00,REC0359,1502,437,"[{""product_id"": ""P837"", ""quantity"": 4}]",Pending,Online,high_value
+Sales,Karachi,Pakistan,2025-03-02T04:00:00,REC0360,4479,312,"[{""product_id"": ""P941"", ""quantity"": 2}]",Failed,Online,new_customer|reviewed|vip
+Sales,Berlin,Pakistan,2025-04-24T23:00:00,REC0361,4684,75,"[{""product_id"": ""P415"", ""quantity"": 1}, {""product_id"": ""P342"", ""quantity"": 2}]",Failed,Online,new_customer
+Marketing,,Pakistan,2025-04-01T23:00:00,REC0362,2510,61,"[{""product_id"": ""P303"", ""quantity"": 4}, {""product_id"": ""P711"", ""quantity"": 3}]",Failed,Online,new_customer|high_value|vip|urgent
+Finance,Islamabad,Germany,2025-04-09T19:00:00,REC0363,990,427,"[{""product_id"": ""P654"", ""quantity"": 3}]",Completed,Enterprise,reviewed|high_value|vip|new_customer
+Finance,Karachi,USA,2025-03-09T03:00:00,REC0364,3415,93,"[{""product_id"": ""P177"", ""quantity"": 4}, {""product_id"": ""P961"", ""quantity"": 4}, {""product_id"": ""P964"", ""quantity"": 4}]",Completed,Retail,urgent|reviewed|high_value|new_customer
+Marketing,Lahore,Germany,2025-02-27T14:00:00,REC0365,2044,408,"[{""product_id"": ""P684"", ""quantity"": 3}]",Completed,Enterprise,new_customer|urgent
+Support,Lahore,Germany,2025-02-18T17:00:00,REC0366,2115,38,"[{""product_id"": ""P776"", ""quantity"": 1}, {""product_id"": ""P789"", ""quantity"": 1}, {""product_id"": ""P776"", ""quantity"": 5}]",Failed,Retail,urgent|reviewed|high_value
+Support,London,Germany,2025-04-06T14:00:00,REC0367,169,230,"[{""product_id"": ""P813"", ""quantity"": 4}]",Pending,Enterprise,vip|high_value|new_customer|urgent
+Finance,Karachi,Pakistan,2025-01-31T07:00:00,REC0368,3111,119,"[{""product_id"": ""P823"", ""quantity"": 2}, {""product_id"": ""P504"", ""quantity"": 5}, {""product_id"": ""P720"", ""quantity"": 5}]",Completed,Enterprise,high_value|vip|urgent|reviewed
+Marketing,Lahore,UK,2025-01-21T22:00:00,REC0369,2046,179,"[{""product_id"": ""P140"", ""quantity"": 4}, {""product_id"": ""P653"", ""quantity"": 1}, {""product_id"": ""P295"", ""quantity"": 4}]",Failed,Retail,reviewed
+Marketing,London,UK,2025-02-08T13:00:00,REC0370,685,472,"[{""product_id"": ""P670"", ""quantity"": 1}, {""product_id"": ""P671"", ""quantity"": 4}]",Pending,Retail,urgent
+Finance,Lahore,USA,2025-05-01T07:00:00,REC0371,1949,275,"[{""product_id"": ""P393"", ""quantity"": 3}, {""product_id"": ""P374"", ""quantity"": 2}, {""product_id"": ""P462"", ""quantity"": 4}]",Failed,Enterprise,vip|new_customer|high_value|reviewed
+Support,London,UK,2025-01-17T09:00:00,REC0372,4797,99,"[{""product_id"": ""P326"", ""quantity"": 1}, {""product_id"": ""P257"", ""quantity"": 2}, {""product_id"": ""P728"", ""quantity"": 4}]",Completed,Enterprise,new_customer|urgent
+Support,Karachi,UK,2025-04-10T16:00:00,REC0373,4465,113,"[{""product_id"": ""P803"", ""quantity"": 3}, {""product_id"": ""P125"", ""quantity"": 4}, {""product_id"": ""P630"", ""quantity"": 5}]",Pending,Online,new_customer|high_value
+Finance,London,Pakistan,2025-02-16T23:00:00,REC0374,200,188,"[{""product_id"": ""P167"", ""quantity"": 5}, {""product_id"": ""P335"", ""quantity"": 3}]",Failed,Retail,new_customer|urgent
+Finance,Berlin,UK,2025-01-15T01:00:00,REC0375,4668,500,"[{""product_id"": ""P947"", ""quantity"": 4}, {""product_id"": ""P567"", ""quantity"": 2}, {""product_id"": ""P264"", ""quantity"": 4}]",Failed,Enterprise,new_customer|high_value|reviewed
+Marketing,London,Pakistan,2025-02-18T05:00:00,REC0376,3961,286,"[{""product_id"": ""P565"", ""quantity"": 4}]",Completed,Online,reviewed|high_value
+Marketing,Islamabad,Pakistan,2025-01-30T15:00:00,REC0377,2814,347,"[{""product_id"": ""P733"", ""quantity"": 2}]",Failed,Online,new_customer|vip|reviewed|urgent
+Finance,Lahore,Germany,2025-04-13T23:00:00,REC0378,494,248,"[{""product_id"": ""P214"", ""quantity"": 4}, {""product_id"": ""P973"", ""quantity"": 1}]",Pending,Online,new_customer|high_value|urgent
+Support,London,Germany,2025-01-07T21:00:00,REC0379,2525,90,"[{""product_id"": ""P781"", ""quantity"": 5}, {""product_id"": ""P166"", ""quantity"": 1}, {""product_id"": ""P680"", ""quantity"": 3}]",Failed,Retail,urgent
+Support,Lahore,USA,2025-03-05T10:00:00,REC0380,1542,142,"[{""product_id"": ""P347"", ""quantity"": 3}, {""product_id"": ""P638"", ""quantity"": 5}]",Pending,Online,high_value|vip|urgent
+Finance,Lahore,Pakistan,2025-02-12T00:00:00,REC0381,2891,85,"[{""product_id"": ""P776"", ""quantity"": 4}, {""product_id"": ""P584"", ""quantity"": 2}]",Failed,,high_value
+Support,Berlin,Germany,2025-02-02T06:00:00,REC0382,4134,434,"[{""product_id"": ""P563"", ""quantity"": 5}, {""product_id"": ""P240"", ""quantity"": 5}, {""product_id"": ""P235"", ""quantity"": 4}]",Failed,Enterprise,reviewed|urgent
+Support,Lahore,USA,2025-03-23T04:00:00,REC0383,3109,354,"[{""product_id"": ""P838"", ""quantity"": 3}, {""product_id"": ""P354"", ""quantity"": 2}, {""product_id"": ""P705"", ""quantity"": 2}]",Completed,Retail,high_value
+Support,Islamabad,Germany,2025-02-18T10:00:00,REC0384,3300,70,"[{""product_id"": ""P772"", ""quantity"": 5}]",Pending,,vip
+Support,Lahore,USA,2025-03-24T03:00:00,REC0385,3707,497,"[{""product_id"": ""P119"", ""quantity"": 4}, {""product_id"": ""P501"", ""quantity"": 5}]",Completed,Online,vip|high_value
+Support,Karachi,UK,2025-04-25T13:00:00,REC0386,1624,51,"[{""product_id"": ""P598"", ""quantity"": 3}]",Failed,Retail,vip|high_value|new_customer|urgent
+Finance,London,USA,2025-02-14T20:00:00,REC0387,1270,153,"[{""product_id"": ""P921"", ""quantity"": 5}, {""product_id"": ""P659"", ""quantity"": 4}, {""product_id"": ""P613"", ""quantity"": 1}]",Completed,Retail,new_customer|high_value|reviewed|urgent
+Sales,Karachi,Pakistan,2025-01-17T23:00:00,REC0388,1321,96,"[{""product_id"": ""P925"", ""quantity"": 1}, {""product_id"": ""P878"", ""quantity"": 1}, {""product_id"": ""P908"", ""quantity"": 3}]",Completed,Enterprise,vip|urgent|reviewed|high_value
+Marketing,Lahore,Germany,2025-01-30T14:00:00,REC0389,3451,453,"[{""product_id"": ""P985"", ""quantity"": 2}]",Completed,Retail,reviewed|vip|new_customer
+Marketing,Lahore,USA,2025-01-08T17:00:00,REC0390,3954,195,"[{""product_id"": ""P532"", ""quantity"": 4}, {""product_id"": ""P416"", ""quantity"": 4}]",Completed,Online,high_value|new_customer|vip
+Marketing,Berlin,UK,2025-01-25T20:00:00,REC0391,3794,453,"[{""product_id"": ""P110"", ""quantity"": 2}]",Failed,Online,reviewed|vip|high_value
+Finance,Lahore,Pakistan,2025-04-22T19:00:00,REC0392,1670,74,"[{""product_id"": ""P940"", ""quantity"": 2}, {""product_id"": ""P962"", ""quantity"": 4}]",Completed,Online,high_value
+Support,London,UK,2025-01-11T03:00:00,REC0393,2880,183,"[{""product_id"": ""P333"", ""quantity"": 2}, {""product_id"": ""P637"", ""quantity"": 3}, {""product_id"": ""P944"", ""quantity"": 4}]",Failed,Retail,urgent|vip|new_customer|reviewed
+Sales,London,Germany,2025-04-01T04:00:00,REC0394,4214,75,"[{""product_id"": ""P809"", ""quantity"": 5}, {""product_id"": ""P996"", ""quantity"": 1}]",Completed,Enterprise,high_value
+Finance,Karachi,UK,2025-03-10T13:00:00,REC0395,3089,263,"[{""product_id"": ""P484"", ""quantity"": 3}]",Failed,Retail,urgent|reviewed
+Support,,USA,2025-01-18T18:00:00,REC0396,1106,193,"[{""product_id"": ""P838"", ""quantity"": 3}, {""product_id"": ""P793"", ""quantity"": 3}]",Failed,Retail,high_value|reviewed|new_customer
+Marketing,Islamabad,USA,2025-05-01T15:00:00,REC0397,1123,50,"[{""product_id"": ""P611"", ""quantity"": 3}, {""product_id"": ""P950"", ""quantity"": 2}, {""product_id"": ""P856"", ""quantity"": 2}]",Completed,Retail,new_customer|vip|high_value
+Support,Karachi,UK,2025-01-06T06:00:00,REC0398,3007,285,"[{""product_id"": ""P363"", ""quantity"": 3}, {""product_id"": ""P487"", ""quantity"": 2}]",Failed,Retail,reviewed|new_customer|vip
+Finance,Berlin,USA,2025-01-22T01:00:00,REC0399,673,403,"[{""product_id"": ""P665"", ""quantity"": 3}]",Completed,Retail,new_customer|high_value|vip
+Sales,Islamabad,Pakistan,2025-03-25T23:00:00,REC0400,3976,60,"[{""product_id"": ""P812"", ""quantity"": 3}, {""product_id"": ""P123"", ""quantity"": 5}, {""product_id"": ""P914"", ""quantity"": 5}]",Failed,Online,reviewed|new_customer|urgent|high_value
+Finance,Islamabad,USA,2025-04-04T15:00:00,REC0401,867,232,"[{""product_id"": ""P244"", ""quantity"": 5}]",Completed,Enterprise,new_customer|reviewed|vip|urgent
+Sales,Lahore,UK,2025-04-06T20:00:00,REC0402,3856,327,"[{""product_id"": ""P789"", ""quantity"": 3}]",Pending,Enterprise,new_customer|urgent|vip|high_value
+Sales,Lahore,UK,2025-03-06T05:00:00,REC0403,3434,320,"[{""product_id"": ""P410"", ""quantity"": 3}]",Failed,Online,reviewed|high_value
+Support,London,Germany,2025-01-17T08:00:00,REC0404,2281,433,"[{""product_id"": ""P188"", ""quantity"": 2}, {""product_id"": ""P970"", ""quantity"": 3}]",Failed,Enterprise,high_value|urgent|new_customer
+Support,Islamabad,UK,2025-03-24T19:00:00,REC0405,4206,73,"[{""product_id"": ""P336"", ""quantity"": 1}]",Failed,Online,high_value|new_customer|vip|reviewed
+Marketing,Islamabad,USA,2025-01-15T06:00:00,REC0406,3375,338,"[{""product_id"": ""P294"", ""quantity"": 5}, {""product_id"": ""P999"", ""quantity"": 3}]",Failed,Retail,high_value
+Support,Berlin,USA,2025-04-18T18:00:00,REC0407,4943,401,"[{""product_id"": ""P587"", ""quantity"": 2}]",Failed,Retail,new_customer
+Marketing,Karachi,Germany,2025-04-14T11:00:00,REC0408,3658,390,"[{""product_id"": ""P991"", ""quantity"": 4}]",Completed,Enterprise,high_value|reviewed
+Marketing,Islamabad,Pakistan,2025-04-18T08:00:00,REC0409,4692,28,"[{""product_id"": ""P861"", ""quantity"": 1}, {""product_id"": ""P718"", ""quantity"": 4}, {""product_id"": ""P283"", ""quantity"": 4}]",Completed,Online,reviewed
+Support,Berlin,Germany,2025-01-01T10:00:00,REC0410,1153,435,"[{""product_id"": ""P810"", ""quantity"": 3}]",Pending,Retail,urgent
+Support,Islamabad,UK,2025-02-05T10:00:00,REC0411,3473,343,"[{""product_id"": ""P925"", ""quantity"": 2}, {""product_id"": ""P540"", ""quantity"": 1}]",Completed,Online,urgent|reviewed|vip
+Marketing,Lahore,USA,2025-03-10T10:00:00,REC0412,1658,81,"[{""product_id"": ""P724"", ""quantity"": 2}, {""product_id"": ""P858"", ""quantity"": 3}]",Completed,Online,vip|reviewed|new_customer|urgent
+Marketing,Karachi,Pakistan,2025-01-16T11:00:00,REC0413,3500,101,"[{""product_id"": ""P168"", ""quantity"": 5}]",Failed,Online,high_value|vip|new_customer
+Support,Berlin,Germany,2025-04-27T21:00:00,REC0414,3534,345,"[{""product_id"": ""P183"", ""quantity"": 5}]",Failed,Enterprise,high_value|new_customer|reviewed
+Finance,Karachi,Pakistan,2025-01-29T06:00:00,REC0415,2835,435,"[{""product_id"": ""P611"", ""quantity"": 2}, {""product_id"": ""P228"", ""quantity"": 2}]",Pending,Retail,new_customer|reviewed|vip
+Support,Berlin,Germany,2025-03-30T20:00:00,REC0416,4550,105,"[{""product_id"": ""P424"", ""quantity"": 2}, {""product_id"": ""P359"", ""quantity"": 3}, {""product_id"": ""P286"", ""quantity"": 2}]",Failed,Online,new_customer|reviewed|high_value|urgent
+Marketing,Islamabad,USA,2025-03-03T11:00:00,REC0417,3697,182,"[{""product_id"": ""P444"", ""quantity"": 1}, {""product_id"": ""P462"", ""quantity"": 5}]",Pending,Retail,vip|new_customer|reviewed|urgent
+Sales,Lahore,USA,2025-02-19T02:00:00,REC0418,511,374,"[{""product_id"": ""P449"", ""quantity"": 4}]",Failed,Retail,reviewed|urgent|high_value
+Marketing,Berlin,Pakistan,2025-03-23T02:00:00,REC0419,4107,190,"[{""product_id"": ""P339"", ""quantity"": 5}, {""product_id"": ""P464"", ""quantity"": 3}]",Completed,Online,high_value|reviewed|vip
+Sales,Islamabad,UK,2025-01-13T23:00:00,REC0420,204,414,"[{""product_id"": ""P224"", ""quantity"": 4}, {""product_id"": ""P283"", ""quantity"": 1}, {""product_id"": ""P623"", ""quantity"": 1}]",Pending,Online,new_customer
+Support,Karachi,Pakistan,2025-03-07T22:00:00,REC0421,2262,427,"[{""product_id"": ""P629"", ""quantity"": 3}]",Completed,Retail,reviewed
+Support,Karachi,Pakistan,2025-05-01T21:00:00,REC0422,1906,81,"[{""product_id"": ""P228"", ""quantity"": 1}]",Pending,Enterprise,vip
+Sales,Karachi,Pakistan,2025-04-06T04:00:00,REC0423,3157,118,"[{""product_id"": ""P228"", ""quantity"": 1}, {""product_id"": ""P389"", ""quantity"": 4}]",Completed,Retail,urgent
+Marketing,London,Germany,2025-01-22T15:00:00,REC0424,3354,479,"[{""product_id"": ""P280"", ""quantity"": 1}, {""product_id"": ""P291"", ""quantity"": 1}, {""product_id"": ""P798"", ""quantity"": 2}]",Completed,Online,reviewed
+Marketing,Berlin,Germany,2025-04-20T10:00:00,REC0425,299,105,"[{""product_id"": ""P201"", ""quantity"": 4}, {""product_id"": ""P606"", ""quantity"": 4}]",Pending,Enterprise,reviewed|new_customer|vip
+Support,Berlin,Germany,2025-01-25T22:00:00,REC0426,4888,14,"[{""product_id"": ""P812"", ""quantity"": 3}]",Pending,Enterprise,high_value|urgent|vip
+Finance,Lahore,UK,2025-01-31T18:00:00,REC0427,889,364,"[{""product_id"": ""P374"", ""quantity"": 2}]",Failed,Enterprise,high_value
+Marketing,London,USA,2025-04-22T01:00:00,REC0428,1514,446,"[{""product_id"": ""P465"", ""quantity"": 1}, {""product_id"": ""P795"", ""quantity"": 4}, {""product_id"": ""P740"", ""quantity"": 5}]",Pending,Retail,high_value
+Support,Karachi,Germany,2025-04-15T00:00:00,REC0429,3577,232,"[{""product_id"": ""P509"", ""quantity"": 2}, {""product_id"": ""P597"", ""quantity"": 2}, {""product_id"": ""P264"", ""quantity"": 5}]",Completed,Enterprise,urgent|high_value
+Sales,London,USA,2025-02-24T01:00:00,REC0430,797,348,"[{""product_id"": ""P462"", ""quantity"": 2}]",Completed,Enterprise,vip|reviewed|high_value
+Marketing,Islamabad,USA,2025-03-23T21:00:00,REC0431,475,362,"[{""product_id"": ""P399"", ""quantity"": 1}, {""product_id"": ""P882"", ""quantity"": 2}]",Completed,Enterprise,high_value|urgent|reviewed|vip
+Sales,Islamabad,Germany,2025-01-08T17:00:00,REC0432,3288,200,"[{""product_id"": ""P853"", ""quantity"": 5}]",Failed,Retail,vip|urgent
+Support,Karachi,Pakistan,2025-04-29T14:00:00,REC0433,4728,266,"[{""product_id"": ""P572"", ""quantity"": 4}, {""product_id"": ""P656"", ""quantity"": 2}]",Completed,Enterprise,high_value
+Marketing,Islamabad,Germany,2025-03-09T08:00:00,REC0434,2880,340,"[{""product_id"": ""P631"", ""quantity"": 5}]",Pending,Retail,urgent
+Sales,London,Pakistan,2025-03-31T08:00:00,REC0435,1221,291,"[{""product_id"": ""P565"", ""quantity"": 2}]",Failed,Online,new_customer
+Finance,Lahore,Germany,2025-05-03T10:00:00,REC0436,2507,208,"[{""product_id"": ""P489"", ""quantity"": 3}, {""product_id"": ""P895"", ""quantity"": 1}, {""product_id"": ""P514"", ""quantity"": 3}]",Pending,Enterprise,reviewed|high_value|vip|urgent
+Sales,Lahore,UK,2025-04-19T17:00:00,REC0437,718,401,"[{""product_id"": ""P531"", ""quantity"": 1}]",Completed,Retail,high_value|new_customer|reviewed|urgent
+Finance,Islamabad,Germany,2025-04-15T09:00:00,REC0438,2034,358,"[{""product_id"": ""P258"", ""quantity"": 1}, {""product_id"": ""P310"", ""quantity"": 5}]",Completed,Online,reviewed|high_value|new_customer|vip
+Marketing,Lahore,USA,2025-01-17T06:00:00,REC0439,2632,138,"[{""product_id"": ""P674"", ""quantity"": 1}, {""product_id"": ""P937"", ""quantity"": 1}]",Pending,Retail,high_value|urgent|new_customer|reviewed
+Finance,London,Germany,2025-04-04T09:00:00,REC0440,3341,404,"[{""product_id"": ""P890"", ""quantity"": 4}]",Completed,Online,urgent|vip
+Marketing,Islamabad,UK,2025-03-18T04:00:00,REC0441,257,394,"[{""product_id"": ""P503"", ""quantity"": 5}, {""product_id"": ""P335"", ""quantity"": 2}, {""product_id"": ""P408"", ""quantity"": 3}]",Pending,Online,high_value|vip
+Support,Islamabad,USA,2025-01-09T03:00:00,REC0442,4132,423,"[{""product_id"": ""P157"", ""quantity"": 2}, {""product_id"": ""P328"", ""quantity"": 2}]",Pending,Retail,new_customer|urgent
+Sales,Karachi,Pakistan,2025-04-08T15:00:00,REC0443,4016,112,"[{""product_id"": ""P282"", ""quantity"": 5}, {""product_id"": ""P817"", ""quantity"": 1}, {""product_id"": ""P322"", ""quantity"": 2}]",Completed,Retail,urgent|new_customer|vip
+Marketing,Berlin,Germany,2025-04-15T18:00:00,REC0444,2018,284,"[{""product_id"": ""P508"", ""quantity"": 3}, {""product_id"": ""P380"", ""quantity"": 2}, {""product_id"": ""P554"", ""quantity"": 3}]",Failed,Enterprise,vip|urgent|new_customer
+Finance,London,UK,2025-04-15T03:00:00,REC0445,3360,203,"[{""product_id"": ""P822"", ""quantity"": 4}]",Failed,Online,urgent
+Support,Lahore,Pakistan,2025-04-04T13:00:00,REC0446,221,16,"[{""product_id"": ""P222"", ""quantity"": 2}, {""product_id"": ""P549"", ""quantity"": 1}, {""product_id"": ""P523"", ""quantity"": 1}]",Completed,Retail,reviewed|new_customer|vip|urgent
+Sales,Berlin,UK,2025-03-23T20:00:00,REC0447,348,85,"[{""product_id"": ""P458"", ""quantity"": 4}, {""product_id"": ""P432"", ""quantity"": 5}]",Failed,Enterprise,new_customer|vip|urgent
+Support,London,UK,2025-04-01T09:00:00,REC0448,3059,34,"[{""product_id"": ""P168"", ""quantity"": 5}, {""product_id"": ""P419"", ""quantity"": 2}, {""product_id"": ""P709"", ""quantity"": 3}]",Failed,Enterprise,vip|high_value|new_customer|reviewed
+Marketing,Berlin,UK,2025-03-01T08:00:00,REC0449,4976,336,"[{""product_id"": ""P754"", ""quantity"": 2}]",Pending,Enterprise,reviewed|high_value|urgent
+Sales,Lahore,Pakistan,2025-04-29T15:00:00,REC0450,4433,93,"[{""product_id"": ""P937"", ""quantity"": 5}, {""product_id"": ""P598"", ""quantity"": 1}, {""product_id"": ""P647"", ""quantity"": 3}]",Completed,Online,high_value|new_customer|urgent
+Finance,Lahore,Germany,2025-04-24T23:00:00,REC0451,4759,119,"[{""product_id"": ""P637"", ""quantity"": 3}, {""product_id"": ""P258"", ""quantity"": 2}, {""product_id"": ""P125"", ""quantity"": 4}]",Completed,Online,vip|new_customer|high_value
+Finance,Islamabad,USA,2025-01-20T14:00:00,REC0452,2845,316,"[{""product_id"": ""P342"", ""quantity"": 2}, {""product_id"": ""P814"", ""quantity"": 2}]",Pending,Online,new_customer
+Support,London,Pakistan,2025-04-10T20:00:00,REC0453,4708,302,"[{""product_id"": ""P197"", ""quantity"": 2}, {""product_id"": ""P546"", ""quantity"": 2}]",Failed,Enterprise,high_value|urgent|vip|reviewed
+Support,London,Pakistan,2025-04-07T17:00:00,REC0454,4549,18,"[{""product_id"": ""P335"", ""quantity"": 1}, {""product_id"": ""P425"", ""quantity"": 2}]",Failed,,new_customer
+Support,Islamabad,UK,2025-03-16T01:00:00,REC0455,412,302,"[{""product_id"": ""P618"", ""quantity"": 1}]",Pending,Enterprise,high_value
+Sales,Islamabad,UK,2025-03-03T16:00:00,REC0456,3531,452,"[{""product_id"": ""P322"", ""quantity"": 3}, {""product_id"": ""P139"", ""quantity"": 4}, {""product_id"": ""P936"", ""quantity"": 1}]",Failed,Retail,vip|urgent|reviewed|high_value
+Marketing,London,Pakistan,2025-04-02T17:00:00,REC0457,1501,480,"[{""product_id"": ""P419"", ""quantity"": 3}, {""product_id"": ""P828"", ""quantity"": 1}]",Completed,Online,new_customer|high_value|vip
+Marketing,Berlin,Germany,2025-04-20T12:00:00,REC0458,4809,67,"[{""product_id"": ""P170"", ""quantity"": 4}]",Pending,Enterprise,high_value|reviewed|new_customer
+Support,London,UK,2025-02-01T17:00:00,REC0459,2681,288,"[{""product_id"": ""P591"", ""quantity"": 5}]",Failed,Retail,vip|new_customer
+Support,Karachi,USA,2025-01-30T05:00:00,REC0460,4421,424,"[{""product_id"": ""P105"", ""quantity"": 1}]",Completed,Online,urgent|new_customer|vip|high_value
+Finance,Berlin,Germany,2025-02-19T18:00:00,REC0461,3946,196,"[{""product_id"": ""P668"", ""quantity"": 1}, {""product_id"": ""P149"", ""quantity"": 3}, {""product_id"": ""P958"", ""quantity"": 2}]",Pending,Enterprise,urgent|new_customer|high_value
+Marketing,Lahore,UK,2025-03-30T19:00:00,REC0462,2371,100,"[{""product_id"": ""P809"", ""quantity"": 3}, {""product_id"": ""P364"", ""quantity"": 2}]",Completed,Online,vip
+Support,Lahore,Germany,2025-03-12T21:00:00,REC0463,3757,99,"[{""product_id"": ""P833"", ""quantity"": 1}]",Failed,Online,vip|high_value
+Finance,,UK,2025-04-07T17:00:00,REC0464,4525,357,"[{""product_id"": ""P272"", ""quantity"": 4}, {""product_id"": ""P442"", ""quantity"": 4}]",Completed,Online,high_value|new_customer
+Sales,Berlin,USA,2025-04-04T17:00:00,REC0465,4285,10,"[{""product_id"": ""P312"", ""quantity"": 4}]",Failed,Retail,reviewed
+Support,Berlin,USA,2025-03-03T11:00:00,REC0466,931,494,"[{""product_id"": ""P741"", ""quantity"": 5}, {""product_id"": ""P984"", ""quantity"": 5}]",Pending,Enterprise,urgent|high_value|new_customer
+Sales,London,UK,2025-03-22T02:00:00,REC0467,4258,489,"[{""product_id"": ""P586"", ""quantity"": 1}, {""product_id"": ""P606"", ""quantity"": 1}]",Pending,Retail,high_value
+Finance,Karachi,USA,2025-02-20T18:00:00,REC0468,1295,456,"[{""product_id"": ""P550"", ""quantity"": 4}, {""product_id"": ""P529"", ""quantity"": 2}, {""product_id"": ""P149"", ""quantity"": 1}]",Pending,Online,new_customer|urgent|high_value
+Support,Lahore,Pakistan,2025-01-07T05:00:00,REC0469,4891,195,"[{""product_id"": ""P230"", ""quantity"": 4}, {""product_id"": ""P220"", ""quantity"": 2}, {""product_id"": ""P313"", ""quantity"": 4}]",Completed,,reviewed|urgent|vip|new_customer
+Support,London,Germany,2025-04-27T07:00:00,REC0470,2214,23,"[{""product_id"": ""P388"", ""quantity"": 4}, {""product_id"": ""P123"", ""quantity"": 3}, {""product_id"": ""P906"", ""quantity"": 4}]",Pending,Retail,reviewed|high_value|vip|new_customer
+Finance,Karachi,UK,2025-04-02T00:00:00,REC0471,3650,114,"[{""product_id"": ""P276"", ""quantity"": 5}, {""product_id"": ""P265"", ""quantity"": 5}]",Pending,Enterprise,vip|reviewed|urgent
+Marketing,Karachi,Pakistan,2025-02-25T03:00:00,REC0472,2135,232,"[{""product_id"": ""P321"", ""quantity"": 5}, {""product_id"": ""P740"", ""quantity"": 1}, {""product_id"": ""P414"", ""quantity"": 4}]",Pending,Enterprise,vip|urgent|high_value|reviewed
+Sales,Berlin,UK,2025-04-19T00:00:00,REC0473,3753,134,"[{""product_id"": ""P971"", ""quantity"": 3}, {""product_id"": ""P259"", ""quantity"": 4}, {""product_id"": ""P147"", ""quantity"": 4}]",Completed,Retail,high_value|reviewed|vip|urgent
+Sales,Islamabad,Germany,2025-02-09T03:00:00,REC0474,2707,279,"[{""product_id"": ""P160"", ""quantity"": 3}]",Pending,Retail,reviewed
+Marketing,Karachi,Germany,2025-02-13T05:00:00,REC0475,1020,391,"[{""product_id"": ""P222"", ""quantity"": 4}]",Pending,Enterprise,new_customer|vip|high_value
+Support,Berlin,USA,2025-02-13T22:00:00,REC0476,2029,122,"[{""product_id"": ""P819"", ""quantity"": 4}]",Completed,Retail,new_customer
+Support,Berlin,Germany,2025-05-01T07:00:00,REC0477,372,472,"[{""product_id"": ""P744"", ""quantity"": 1}, {""product_id"": ""P993"", ""quantity"": 3}, {""product_id"": ""P598"", ""quantity"": 1}]",Pending,Enterprise,urgent
+Marketing,Lahore,Germany,2025-01-02T17:00:00,REC0478,2749,42,"[{""product_id"": ""P644"", ""quantity"": 2}, {""product_id"": ""P784"", ""quantity"": 1}, {""product_id"": ""P506"", ""quantity"": 5}]",Pending,Online,high_value|reviewed|new_customer|vip
+Marketing,Lahore,Pakistan,2025-03-03T13:00:00,REC0479,1566,298,"[{""product_id"": ""P584"", ""quantity"": 5}, {""product_id"": ""P100"", ""quantity"": 3}]",Failed,Retail,high_value|urgent
+Finance,Islamabad,Pakistan,2025-04-21T12:00:00,REC0480,168,83,"[{""product_id"": ""P417"", ""quantity"": 2}]",Pending,Retail,new_customer|reviewed|vip|urgent
+Support,Berlin,Pakistan,2025-03-28T18:00:00,REC0481,4792,266,"[{""product_id"": ""P383"", ""quantity"": 4}]",Failed,Retail,high_value
+Sales,Lahore,Germany,2025-02-18T04:00:00,REC0482,3733,118,"[{""product_id"": ""P149"", ""quantity"": 1}]",Failed,Enterprise,reviewed|vip|high_value
+Support,Berlin,UK,2025-02-26T12:00:00,REC0483,4495,99,"[{""product_id"": ""P136"", ""quantity"": 2}]",Completed,Retail,high_value|new_customer|reviewed|vip
+Support,Berlin,Germany,2025-02-28T05:00:00,REC0484,2592,407,"[{""product_id"": ""P629"", ""quantity"": 1}, {""product_id"": ""P493"", ""quantity"": 4}]",Failed,Retail,urgent
+Marketing,Islamabad,UK,2025-04-02T23:00:00,REC0485,640,307,"[{""product_id"": ""P792"", ""quantity"": 2}]",Failed,Retail,reviewed|new_customer|vip
+Finance,Lahore,UK,2025-02-25T13:00:00,REC0486,3878,73,"[{""product_id"": ""P572"", ""quantity"": 5}, {""product_id"": ""P161"", ""quantity"": 4}]",Completed,Online,vip|urgent
+Marketing,Lahore,Pakistan,2025-03-14T05:00:00,REC0487,4389,129,"[{""product_id"": ""P230"", ""quantity"": 5}]",Completed,Online,urgent|vip|high_value|reviewed
+Sales,London,USA,2025-01-13T06:00:00,REC0488,4365,209,"[{""product_id"": ""P391"", ""quantity"": 3}]",Completed,Retail,urgent|high_value
+Sales,,Pakistan,2025-03-10T05:00:00,REC0489,792,100,"[{""product_id"": ""P736"", ""quantity"": 1}, {""product_id"": ""P348"", ""quantity"": 3}, {""product_id"": ""P617"", ""quantity"": 2}]",Failed,Enterprise,new_customer
+Support,Lahore,Germany,2025-03-19T16:00:00,REC0490,1372,348,"[{""product_id"": ""P909"", ""quantity"": 5}]",Pending,Online,vip|urgent
+Marketing,Lahore,Pakistan,2025-03-31T20:00:00,REC0491,3452,188,"[{""product_id"": ""P321"", ""quantity"": 2}, {""product_id"": ""P490"", ""quantity"": 5}]",Pending,Online,new_customer
+Sales,Islamabad,Germany,2025-05-02T13:00:00,REC0492,4774,180,"[{""product_id"": ""P131"", ""quantity"": 2}, {""product_id"": ""P344"", ""quantity"": 1}]",Failed,Enterprise,urgent|vip|new_customer
+Sales,Karachi,UK,2025-01-21T11:00:00,REC0493,640,103,"[{""product_id"": ""P360"", ""quantity"": 1}]",Failed,Online,high_value
+Marketing,Islamabad,UK,2025-02-27T00:00:00,REC0494,2355,299,"[{""product_id"": ""P430"", ""quantity"": 2}, {""product_id"": ""P981"", ""quantity"": 3}]",Pending,Online,vip|high_value|reviewed|new_customer
+Support,London,Pakistan,2025-04-11T04:00:00,REC0495,1409,144,"[{""product_id"": ""P857"", ""quantity"": 5}]",Pending,Enterprise,reviewed|new_customer
+Finance,Karachi,UK,2025-04-14T10:00:00,REC0496,299,316,"[{""product_id"": ""P340"", ""quantity"": 3}, {""product_id"": ""P700"", ""quantity"": 5}, {""product_id"": ""P612"", ""quantity"": 2}]",Pending,Retail,high_value|urgent
+Sales,London,UK,2025-01-11T18:00:00,REC0497,4327,185,"[{""product_id"": ""P204"", ""quantity"": 3}, {""product_id"": ""P150"", ""quantity"": 3}]",Failed,,reviewed|urgent|high_value|vip
+Sales,Karachi,UK,2025-02-13T10:00:00,REC0498,4066,159,"[{""product_id"": ""P909"", ""quantity"": 3}, {""product_id"": ""P302"", ""quantity"": 5}, {""product_id"": ""P642"", ""quantity"": 2}]",Completed,Online,vip
+Support,Islamabad,UK,2025-02-20T22:00:00,REC0499,2994,266,"[{""product_id"": ""P294"", ""quantity"": 3}]",Pending,Enterprise,high_value|vip
+Finance,London,Germany,2025-04-11T01:00:00,REC0500,3381,78,"[{""product_id"": ""P300"", ""quantity"": 5}, {""product_id"": ""P165"", ""quantity"": 1}, {""product_id"": ""P447"", ""quantity"": 3}]",Completed,Retail,vip
+Sales,London,Pakistan,2025-01-09T17:00:00,REC0501,4017,292,"[{""product_id"": ""P361"", ""quantity"": 5}, {""product_id"": ""P544"", ""quantity"": 2}, {""product_id"": ""P939"", ""quantity"": 1}]",Failed,Online,vip|urgent|high_value|new_customer
+Marketing,Berlin,USA,2025-02-08T22:00:00,REC0502,1482,165,"[{""product_id"": ""P440"", ""quantity"": 4}]",Pending,Retail,vip|high_value
+Finance,London,Pakistan,2025-03-21T10:00:00,REC0503,1717,412,"[{""product_id"": ""P333"", ""quantity"": 3}, {""product_id"": ""P830"", ""quantity"": 2}, {""product_id"": ""P709"", ""quantity"": 2}]",Failed,Enterprise,vip|new_customer|urgent
+Marketing,Berlin,UK,2025-01-30T12:00:00,REC0504,1006,60,"[{""product_id"": ""P153"", ""quantity"": 5}]",Failed,Online,new_customer
+Support,Berlin,USA,2025-01-20T03:00:00,REC0505,2677,482,"[{""product_id"": ""P407"", ""quantity"": 5}, {""product_id"": ""P666"", ""quantity"": 2}]",Failed,Retail,new_customer|urgent
+Finance,Islamabad,USA,2025-03-12T01:00:00,REC0506,4068,389,"[{""product_id"": ""P826"", ""quantity"": 1}, {""product_id"": ""P758"", ""quantity"": 2}]",Failed,Enterprise,new_customer|urgent
+Support,Islamabad,Pakistan,2025-02-24T02:00:00,REC0507,2173,391,"[{""product_id"": ""P240"", ""quantity"": 3}, {""product_id"": ""P697"", ""quantity"": 4}]",Pending,Enterprise,urgent|new_customer|reviewed|high_value
+Support,Islamabad,USA,2025-04-10T06:00:00,REC0508,1795,66,"[{""product_id"": ""P850"", ""quantity"": 3}, {""product_id"": ""P657"", ""quantity"": 2}]",Pending,,new_customer|vip|urgent|reviewed
+Sales,Karachi,UK,2025-03-02T19:00:00,REC0509,2848,318,"[{""product_id"": ""P447"", ""quantity"": 5}, {""product_id"": ""P259"", ""quantity"": 5}]",Failed,Retail,urgent
+Finance,Islamabad,Pakistan,2025-04-30T03:00:00,REC0510,577,48,"[{""product_id"": ""P833"", ""quantity"": 2}, {""product_id"": ""P163"", ""quantity"": 3}, {""product_id"": ""P848"", ""quantity"": 2}]",Failed,Retail,reviewed|vip|urgent|new_customer
+Marketing,,UK,2025-01-04T15:00:00,REC0511,750,368,"[{""product_id"": ""P528"", ""quantity"": 1}, {""product_id"": ""P561"", ""quantity"": 2}, {""product_id"": ""P950"", ""quantity"": 4}]",Completed,Online,urgent
+Finance,Islamabad,UK,2025-03-04T02:00:00,REC0512,1649,117,"[{""product_id"": ""P323"", ""quantity"": 2}]",Failed,Online,reviewed|vip|urgent|new_customer
+Marketing,Berlin,UK,2025-02-05T08:00:00,REC0513,1938,73,"[{""product_id"": ""P574"", ""quantity"": 1}, {""product_id"": ""P495"", ""quantity"": 1}, {""product_id"": ""P631"", ""quantity"": 3}]",Pending,Retail,urgent|high_value|vip|new_customer
+Sales,Berlin,UK,2025-04-27T07:00:00,REC0514,1441,213,"[{""product_id"": ""P339"", ""quantity"": 4}, {""product_id"": ""P655"", ""quantity"": 4}, {""product_id"": ""P131"", ""quantity"": 5}]",Pending,Enterprise,urgent
+Finance,Berlin,Pakistan,2025-02-11T22:00:00,REC0515,4092,374,"[{""product_id"": ""P845"", ""quantity"": 1}, {""product_id"": ""P344"", ""quantity"": 5}]",Failed,Online,reviewed|new_customer|high_value|urgent
+Sales,Berlin,USA,2025-03-04T05:00:00,REC0516,1200,290,"[{""product_id"": ""P991"", ""quantity"": 2}, {""product_id"": ""P231"", ""quantity"": 5}, {""product_id"": ""P300"", ""quantity"": 2}]",Completed,Online,vip|reviewed
+Sales,Karachi,Germany,2025-03-17T01:00:00,REC0517,4363,99,"[{""product_id"": ""P262"", ""quantity"": 3}, {""product_id"": ""P388"", ""quantity"": 3}, {""product_id"": ""P283"", ""quantity"": 1}]",Completed,Retail,reviewed
+Support,London,USA,2025-04-02T08:00:00,REC0518,1832,395,"[{""product_id"": ""P820"", ""quantity"": 2}, {""product_id"": ""P692"", ""quantity"": 2}, {""product_id"": ""P901"", ""quantity"": 4}]",Pending,Enterprise,high_value|urgent|new_customer|vip
+Finance,Karachi,Pakistan,2025-04-07T07:00:00,REC0519,988,414,"[{""product_id"": ""P422"", ""quantity"": 4}, {""product_id"": ""P202"", ""quantity"": 4}]",Completed,Enterprise,reviewed|urgent|new_customer
+Marketing,London,Germany,2025-01-29T09:00:00,REC0520,781,321,"[{""product_id"": ""P506"", ""quantity"": 2}, {""product_id"": ""P445"", ""quantity"": 4}, {""product_id"": ""P426"", ""quantity"": 3}]",Failed,Retail,reviewed|urgent|high_value
+Support,Islamabad,UK,2025-05-03T11:00:00,REC0521,3995,152,"[{""product_id"": ""P312"", ""quantity"": 5}]",Pending,Online,new_customer|urgent|high_value|vip
+Sales,London,Pakistan,2025-04-09T10:00:00,REC0522,3522,154,"[{""product_id"": ""P963"", ""quantity"": 2}]",Pending,Enterprise,new_customer|high_value
+Support,Berlin,UK,2025-02-25T10:00:00,REC0523,1116,311,"[{""product_id"": ""P202"", ""quantity"": 3}, {""product_id"": ""P878"", ""quantity"": 5}, {""product_id"": ""P914"", ""quantity"": 3}]",Failed,Retail,new_customer
+Sales,Berlin,UK,2025-02-09T06:00:00,REC0524,827,443,"[{""product_id"": ""P148"", ""quantity"": 1}, {""product_id"": ""P549"", ""quantity"": 4}]",Failed,Retail,new_customer|reviewed
+Marketing,Lahore,Pakistan,2025-02-15T11:00:00,REC0525,3951,303,"[{""product_id"": ""P136"", ""quantity"": 2}, {""product_id"": ""P840"", ""quantity"": 3}]",Pending,Enterprise,new_customer
+Sales,Karachi,USA,2025-02-06T13:00:00,REC0526,2313,96,"[{""product_id"": ""P272"", ""quantity"": 5}, {""product_id"": ""P166"", ""quantity"": 3}]",Completed,Retail,high_value|new_customer
+Support,,Germany,2025-02-19T07:00:00,REC0527,358,39,"[{""product_id"": ""P349"", ""quantity"": 4}]",Pending,Enterprise,urgent
+Finance,Berlin,USA,2025-02-28T15:00:00,REC0528,3588,480,"[{""product_id"": ""P464"", ""quantity"": 2}, {""product_id"": ""P760"", ""quantity"": 4}, {""product_id"": ""P931"", ""quantity"": 5}]",Pending,Enterprise,urgent|new_customer|reviewed
+Finance,London,USA,2025-04-23T15:00:00,REC0529,4438,270,"[{""product_id"": ""P828"", ""quantity"": 3}]",Completed,Retail,new_customer|reviewed
+Support,Islamabad,UK,2025-02-20T12:00:00,REC0530,1091,414,"[{""product_id"": ""P279"", ""quantity"": 1}, {""product_id"": ""P537"", ""quantity"": 5}, {""product_id"": ""P687"", ""quantity"": 3}]",Pending,Retail,reviewed|new_customer|high_value|urgent
+Finance,London,Germany,2025-02-26T07:00:00,REC0531,1930,139,"[{""product_id"": ""P443"", ""quantity"": 1}]",Completed,Retail,urgent
+Marketing,,UK,2025-01-28T07:00:00,REC0532,3621,230,"[{""product_id"": ""P526"", ""quantity"": 2}, {""product_id"": ""P589"", ""quantity"": 1}, {""product_id"": ""P799"", ""quantity"": 2}]",Pending,Retail,new_customer
+Support,London,USA,2025-04-16T07:00:00,REC0533,4771,125,"[{""product_id"": ""P387"", ""quantity"": 5}]",Completed,,urgent
+Support,London,USA,2025-03-11T10:00:00,REC0534,2696,49,"[{""product_id"": ""P852"", ""quantity"": 3}]",Failed,Retail,urgent|reviewed|vip|high_value
+Finance,Islamabad,UK,2025-01-19T09:00:00,REC0535,452,215,"[{""product_id"": ""P218"", ""quantity"": 5}, {""product_id"": ""P668"", ""quantity"": 5}, {""product_id"": ""P608"", ""quantity"": 1}]",Completed,Enterprise,reviewed|urgent|vip|high_value
+Finance,Berlin,UK,2025-04-04T23:00:00,REC0536,1358,166,"[{""product_id"": ""P821"", ""quantity"": 1}, {""product_id"": ""P908"", ""quantity"": 3}]",Pending,Retail,high_value|vip|reviewed|urgent
+Marketing,London,Germany,2025-03-08T12:00:00,REC0537,1874,314,"[{""product_id"": ""P621"", ""quantity"": 4}, {""product_id"": ""P262"", ""quantity"": 1}, {""product_id"": ""P643"", ""quantity"": 2}]",Completed,Retail,reviewed|urgent
+Support,,UK,2025-04-06T23:00:00,REC0538,524,92,"[{""product_id"": ""P781"", ""quantity"": 5}]",Pending,Retail,high_value
+Support,Lahore,Pakistan,2025-04-12T00:00:00,REC0539,2169,384,"[{""product_id"": ""P983"", ""quantity"": 5}]",Completed,Retail,urgent|reviewed
+Marketing,Berlin,Germany,2025-01-09T05:00:00,REC0540,1037,281,"[{""product_id"": ""P432"", ""quantity"": 5}, {""product_id"": ""P923"", ""quantity"": 1}]",Failed,Retail,high_value|vip|reviewed|new_customer
+Finance,Islamabad,Germany,2025-03-08T20:00:00,REC0541,685,40,"[{""product_id"": ""P970"", ""quantity"": 4}, {""product_id"": ""P728"", ""quantity"": 4}]",Pending,Enterprise,urgent
+Finance,Karachi,Pakistan,2025-04-15T20:00:00,REC0542,3208,117,"[{""product_id"": ""P674"", ""quantity"": 5}, {""product_id"": ""P667"", ""quantity"": 1}, {""product_id"": ""P672"", ""quantity"": 4}]",Completed,Enterprise,reviewed|new_customer|vip
+Finance,Karachi,USA,2025-04-08T11:00:00,REC0543,541,306,"[{""product_id"": ""P910"", ""quantity"": 2}, {""product_id"": ""P519"", ""quantity"": 1}]",Pending,Retail,new_customer|vip|reviewed
+Support,London,Germany,2025-02-28T17:00:00,REC0544,1782,148,"[{""product_id"": ""P185"", ""quantity"": 5}]",Pending,Retail,high_value|urgent|vip
+Support,Islamabad,Germany,2025-05-01T00:00:00,REC0545,1489,319,"[{""product_id"": ""P557"", ""quantity"": 5}]",Pending,Enterprise,reviewed|new_customer|vip|urgent
+Marketing,Islamabad,Pakistan,2025-04-22T01:00:00,REC0546,138,420,"[{""product_id"": ""P413"", ""quantity"": 5}, {""product_id"": ""P529"", ""quantity"": 5}]",Failed,Retail,new_customer|high_value|urgent|vip
+Finance,Islamabad,Germany,2025-03-01T12:00:00,REC0547,4577,44,"[{""product_id"": ""P828"", ""quantity"": 3}, {""product_id"": ""P323"", ""quantity"": 1}, {""product_id"": ""P152"", ""quantity"": 2}]",Completed,Enterprise,high_value
+Sales,Berlin,UK,2025-02-19T19:00:00,REC0548,3876,437,"[{""product_id"": ""P803"", ""quantity"": 5}]",Completed,,reviewed|high_value
+Finance,Lahore,UK,2025-01-05T09:00:00,REC0549,163,177,"[{""product_id"": ""P425"", ""quantity"": 3}]",Completed,Enterprise,high_value|new_customer|urgent
+Finance,Lahore,USA,2025-04-13T07:00:00,REC0550,3610,286,"[{""product_id"": ""P491"", ""quantity"": 2}]",Failed,Enterprise,vip|urgent
+Sales,Karachi,USA,2025-02-24T23:00:00,REC0551,2092,89,"[{""product_id"": ""P225"", ""quantity"": 3}, {""product_id"": ""P724"", ""quantity"": 2}]",Completed,,urgent
+Sales,London,USA,2025-02-05T19:00:00,REC0552,3767,316,"[{""product_id"": ""P865"", ""quantity"": 3}, {""product_id"": ""P125"", ""quantity"": 2}]",Pending,Enterprise,vip|urgent|reviewed
+Marketing,Lahore,UK,2025-02-23T13:00:00,REC0553,1909,357,"[{""product_id"": ""P562"", ""quantity"": 2}, {""product_id"": ""P934"", ""quantity"": 1}, {""product_id"": ""P783"", ""quantity"": 5}]",Failed,Enterprise,new_customer|urgent|high_value|reviewed
+Marketing,Islamabad,Germany,2025-01-19T09:00:00,REC0554,4103,308,"[{""product_id"": ""P789"", ""quantity"": 1}, {""product_id"": ""P793"", ""quantity"": 3}, {""product_id"": ""P981"", ""quantity"": 2}]",Completed,Enterprise,reviewed|urgent|high_value|vip
+Marketing,Islamabad,USA,2025-02-06T03:00:00,REC0555,385,308,"[{""product_id"": ""P733"", ""quantity"": 1}, {""product_id"": ""P819"", ""quantity"": 5}, {""product_id"": ""P150"", ""quantity"": 1}]",Failed,Online,high_value|urgent|new_customer
+Marketing,Lahore,Germany,2025-01-28T04:00:00,REC0556,4610,100,"[{""product_id"": ""P539"", ""quantity"": 2}, {""product_id"": ""P356"", ""quantity"": 5}, {""product_id"": ""P736"", ""quantity"": 3}]",Completed,Enterprise,urgent
+Sales,London,Germany,2025-04-10T11:00:00,REC0557,1037,441,"[{""product_id"": ""P635"", ""quantity"": 4}]",Pending,,high_value|reviewed|vip
+Support,Karachi,UK,2025-03-29T22:00:00,REC0558,374,207,"[{""product_id"": ""P300"", ""quantity"": 3}, {""product_id"": ""P407"", ""quantity"": 3}, {""product_id"": ""P347"", ""quantity"": 5}]",Failed,Enterprise,urgent|vip|high_value
+Marketing,Islamabad,USA,2025-03-22T17:00:00,REC0559,4598,334,"[{""product_id"": ""P874"", ""quantity"": 4}]",Failed,Retail,vip|new_customer|urgent
+Sales,Karachi,UK,2025-01-21T05:00:00,REC0560,2747,142,"[{""product_id"": ""P789"", ""quantity"": 3}, {""product_id"": ""P324"", ""quantity"": 3}, {""product_id"": ""P516"", ""quantity"": 5}]",Pending,Enterprise,high_value|urgent
+Marketing,Lahore,USA,2025-02-14T07:00:00,REC0561,1306,238,"[{""product_id"": ""P474"", ""quantity"": 3}, {""product_id"": ""P908"", ""quantity"": 1}]",Completed,Enterprise,vip
+Sales,Islamabad,Pakistan,2025-03-25T07:00:00,REC0562,491,26,"[{""product_id"": ""P648"", ""quantity"": 2}]",Failed,Enterprise,urgent|vip|reviewed|high_value
+Marketing,,USA,2025-02-21T10:00:00,REC0563,2374,398,"[{""product_id"": ""P322"", ""quantity"": 5}, {""product_id"": ""P913"", ""quantity"": 5}]",Failed,Online,urgent|high_value|new_customer
+Finance,Lahore,Pakistan,2025-04-23T21:00:00,REC0564,4326,273,"[{""product_id"": ""P328"", ""quantity"": 3}]",Completed,Online,vip
+Finance,Islamabad,UK,2025-03-07T13:00:00,REC0565,4058,67,"[{""product_id"": ""P469"", ""quantity"": 4}]",Completed,Enterprise,urgent|reviewed|high_value|vip
+Sales,Islamabad,Germany,2025-01-19T07:00:00,REC0566,3237,47,"[{""product_id"": ""P594"", ""quantity"": 2}]",Pending,Online,vip|new_customer|high_value|urgent
+Sales,Berlin,UK,2025-03-17T14:00:00,REC0567,1669,408,"[{""product_id"": ""P172"", ""quantity"": 1}, {""product_id"": ""P148"", ""quantity"": 3}, {""product_id"": ""P322"", ""quantity"": 5}]",Failed,Enterprise,reviewed|vip|urgent|high_value
+Sales,Berlin,Germany,2025-05-05T15:00:00,REC0568,643,97,"[{""product_id"": ""P102"", ""quantity"": 3}, {""product_id"": ""P605"", ""quantity"": 4}, {""product_id"": ""P682"", ""quantity"": 4}]",Failed,Online,urgent|new_customer|high_value|vip
+Sales,Islamabad,Germany,2025-04-24T14:00:00,REC0569,3970,187,"[{""product_id"": ""P948"", ""quantity"": 4}, {""product_id"": ""P781"", ""quantity"": 3}, {""product_id"": ""P165"", ""quantity"": 4}]",Pending,Online,reviewed|high_value|new_customer
+Sales,London,USA,2025-02-25T14:00:00,REC0570,3033,155,"[{""product_id"": ""P415"", ""quantity"": 5}, {""product_id"": ""P164"", ""quantity"": 5}, {""product_id"": ""P243"", ""quantity"": 1}]",Completed,Enterprise,urgent|vip|reviewed|new_customer
+Sales,Berlin,USA,2025-02-04T19:00:00,REC0571,1124,242,"[{""product_id"": ""P371"", ""quantity"": 1}, {""product_id"": ""P113"", ""quantity"": 4}]",Failed,Enterprise,new_customer|vip
+Marketing,Islamabad,UK,2025-03-13T23:00:00,REC0572,1088,258,"[{""product_id"": ""P728"", ""quantity"": 4}]",Failed,,high_value|new_customer
+Marketing,Berlin,Germany,2025-03-28T17:00:00,REC0573,4526,281,"[{""product_id"": ""P580"", ""quantity"": 3}]",Failed,Online,vip|urgent|reviewed
+Finance,,USA,2025-02-27T01:00:00,REC0574,3305,46,"[{""product_id"": ""P681"", ""quantity"": 1}, {""product_id"": ""P170"", ""quantity"": 3}, {""product_id"": ""P893"", ""quantity"": 3}]",Completed,Retail,high_value|vip|urgent
+Support,Lahore,UK,2025-02-04T22:00:00,REC0575,2359,235,"[{""product_id"": ""P575"", ""quantity"": 1}, {""product_id"": ""P976"", ""quantity"": 4}, {""product_id"": ""P454"", ""quantity"": 1}]",Pending,Enterprise,high_value|reviewed
+Finance,Lahore,UK,2025-01-14T02:00:00,REC0576,2453,161,"[{""product_id"": ""P652"", ""quantity"": 5}, {""product_id"": ""P847"", ""quantity"": 3}, {""product_id"": ""P915"", ""quantity"": 4}]",Pending,Enterprise,high_value|urgent|new_customer|reviewed
+Finance,Berlin,Pakistan,2025-01-16T10:00:00,REC0577,2606,132,"[{""product_id"": ""P531"", ""quantity"": 1}, {""product_id"": ""P374"", ""quantity"": 1}]",Completed,Online,new_customer|reviewed|vip|high_value
+Sales,Lahore,USA,2025-02-20T23:00:00,REC0578,1179,345,"[{""product_id"": ""P475"", ""quantity"": 5}]",Pending,Retail,urgent
+Support,Lahore,Pakistan,2025-04-20T17:00:00,REC0579,312,120,"[{""product_id"": ""P154"", ""quantity"": 3}, {""product_id"": ""P116"", ""quantity"": 2}]",Completed,Online,high_value|new_customer|reviewed|urgent
+Marketing,Berlin,USA,2025-03-19T06:00:00,REC0580,4869,415,"[{""product_id"": ""P308"", ""quantity"": 4}]",Failed,Retail,high_value|urgent|vip|new_customer
+Finance,,UK,2025-02-21T23:00:00,REC0581,3241,158,"[{""product_id"": ""P299"", ""quantity"": 1}, {""product_id"": ""P528"", ""quantity"": 4}, {""product_id"": ""P309"", ""quantity"": 2}]",Completed,Online,reviewed|urgent|new_customer|high_value
+Sales,,UK,2025-04-03T19:00:00,REC0582,2057,288,"[{""product_id"": ""P952"", ""quantity"": 3}, {""product_id"": ""P630"", ""quantity"": 3}, {""product_id"": ""P550"", ""quantity"": 5}]",Pending,Online,vip|urgent|new_customer
+Marketing,Islamabad,Pakistan,2025-03-06T22:00:00,REC0583,2525,294,"[{""product_id"": ""P240"", ""quantity"": 2}, {""product_id"": ""P793"", ""quantity"": 3}]",Failed,Online,reviewed|urgent|vip|high_value
+Finance,Berlin,USA,2025-01-18T11:00:00,REC0584,4900,166,"[{""product_id"": ""P543"", ""quantity"": 3}, {""product_id"": ""P654"", ""quantity"": 3}, {""product_id"": ""P122"", ""quantity"": 5}]",Pending,Enterprise,new_customer
+Support,Islamabad,USA,2025-04-13T05:00:00,REC0585,4148,74,"[{""product_id"": ""P643"", ""quantity"": 3}, {""product_id"": ""P558"", ""quantity"": 1}, {""product_id"": ""P156"", ""quantity"": 5}]",Completed,Online,high_value
+Support,Lahore,Pakistan,2025-05-04T10:00:00,REC0586,3526,165,"[{""product_id"": ""P425"", ""quantity"": 3}, {""product_id"": ""P492"", ""quantity"": 1}, {""product_id"": ""P195"", ""quantity"": 2}]",Pending,Retail,high_value
+Support,Lahore,UK,2025-01-09T02:00:00,REC0587,4760,313,"[{""product_id"": ""P967"", ""quantity"": 4}, {""product_id"": ""P861"", ""quantity"": 5}]",Pending,Enterprise,high_value|vip|reviewed
+Marketing,Lahore,USA,2025-03-07T15:00:00,REC0588,4984,188,"[{""product_id"": ""P719"", ""quantity"": 5}]",Failed,,urgent|high_value|vip|reviewed
+Sales,Berlin,USA,2025-02-23T07:00:00,REC0589,1773,60,"[{""product_id"": ""P178"", ""quantity"": 1}, {""product_id"": ""P259"", ""quantity"": 5}, {""product_id"": ""P609"", ""quantity"": 2}]",Completed,Enterprise,urgent|vip
+Marketing,London,USA,2025-01-19T19:00:00,REC0590,1739,201,"[{""product_id"": ""P257"", ""quantity"": 3}, {""product_id"": ""P920"", ""quantity"": 1}]",Failed,Enterprise,urgent
+Sales,Lahore,Pakistan,2025-04-21T12:00:00,REC0591,2885,200,"[{""product_id"": ""P470"", ""quantity"": 4}, {""product_id"": ""P602"", ""quantity"": 4}]",Pending,Online,reviewed|new_customer|vip|high_value
+Sales,Lahore,Pakistan,2025-01-09T02:00:00,REC0592,2322,404,"[{""product_id"": ""P880"", ""quantity"": 4}]",Failed,Online,reviewed
+Finance,Lahore,UK,2025-04-23T18:00:00,REC0593,2649,319,"[{""product_id"": ""P296"", ""quantity"": 1}]",Failed,Online,vip
+Marketing,,UK,2025-03-03T01:00:00,REC0594,1077,62,"[{""product_id"": ""P931"", ""quantity"": 5}, {""product_id"": ""P774"", ""quantity"": 5}, {""product_id"": ""P238"", ""quantity"": 2}]",Pending,,urgent|vip|new_customer
+Marketing,Berlin,Germany,2025-02-27T06:00:00,REC0595,3167,498,"[{""product_id"": ""P150"", ""quantity"": 3}, {""product_id"": ""P387"", ""quantity"": 3}, {""product_id"": ""P918"", ""quantity"": 5}]",Failed,Retail,reviewed|urgent
+Support,Islamabad,UK,2025-03-24T08:00:00,REC0596,4084,45,"[{""product_id"": ""P824"", ""quantity"": 5}, {""product_id"": ""P115"", ""quantity"": 2}]",Completed,Enterprise,high_value
+Marketing,Lahore,Pakistan,2025-04-05T06:00:00,REC0597,4446,339,"[{""product_id"": ""P394"", ""quantity"": 3}, {""product_id"": ""P134"", ""quantity"": 2}]",Failed,Retail,vip
+Marketing,,Pakistan,2025-03-20T21:00:00,REC0598,2302,126,"[{""product_id"": ""P687"", ""quantity"": 3}, {""product_id"": ""P310"", ""quantity"": 4}]",Completed,Retail,new_customer
+Support,Lahore,UK,2025-02-20T09:00:00,REC0599,3712,354,"[{""product_id"": ""P989"", ""quantity"": 2}, {""product_id"": ""P571"", ""quantity"": 2}, {""product_id"": ""P205"", ""quantity"": 3}]",Pending,Online,new_customer
+Support,Berlin,Germany,2025-01-15T02:00:00,REC0600,1587,20,"[{""product_id"": ""P875"", ""quantity"": 4}, {""product_id"": ""P833"", ""quantity"": 4}, {""product_id"": ""P240"", ""quantity"": 2}]",Pending,Online,reviewed|new_customer
+Sales,Karachi,Germany,2025-03-19T18:00:00,REC0601,4765,191,"[{""product_id"": ""P441"", ""quantity"": 1}]",Pending,Enterprise,reviewed
+Support,,UK,2025-02-24T21:00:00,REC0602,2488,499,"[{""product_id"": ""P223"", ""quantity"": 1}, {""product_id"": ""P913"", ""quantity"": 5}]",Failed,Enterprise,high_value
+Finance,Islamabad,Germany,2025-03-15T22:00:00,REC0603,1668,182,"[{""product_id"": ""P100"", ""quantity"": 4}, {""product_id"": ""P955"", ""quantity"": 4}]",Failed,Online,urgent|high_value|vip
+Support,London,UK,2025-01-14T16:00:00,REC0604,1164,478,"[{""product_id"": ""P738"", ""quantity"": 2}]",Completed,Retail,reviewed|urgent|vip|high_value
+Support,London,Germany,2025-01-07T23:00:00,REC0605,827,414,"[{""product_id"": ""P283"", ""quantity"": 3}, {""product_id"": ""P856"", ""quantity"": 4}]",Failed,Enterprise,vip|high_value|urgent
+Support,Berlin,USA,2025-04-06T07:00:00,REC0606,4021,235,"[{""product_id"": ""P452"", ""quantity"": 4}]",Pending,Enterprise,urgent
+Finance,Islamabad,UK,2025-05-04T04:00:00,REC0607,2318,446,"[{""product_id"": ""P216"", ""quantity"": 5}, {""product_id"": ""P932"", ""quantity"": 4}]",Pending,Online,reviewed|vip
+Sales,Islamabad,Germany,2025-01-22T05:00:00,REC0608,1964,445,"[{""product_id"": ""P254"", ""quantity"": 5}]",Pending,Online,high_value|new_customer|vip
+Finance,Berlin,USA,2025-04-02T10:00:00,REC0609,4930,436,"[{""product_id"": ""P766"", ""quantity"": 3}, {""product_id"": ""P294"", ""quantity"": 1}, {""product_id"": ""P897"", ""quantity"": 4}]",Completed,Retail,urgent
+Marketing,Karachi,Pakistan,2025-05-04T14:00:00,REC0610,3890,478,"[{""product_id"": ""P268"", ""quantity"": 1}, {""product_id"": ""P805"", ""quantity"": 1}, {""product_id"": ""P908"", ""quantity"": 1}]",Pending,Enterprise,high_value|vip|reviewed|new_customer
+Sales,Islamabad,USA,2025-01-21T06:00:00,REC0611,441,406,"[{""product_id"": ""P668"", ""quantity"": 4}, {""product_id"": ""P768"", ""quantity"": 1}, {""product_id"": ""P947"", ""quantity"": 3}]",Completed,Online,new_customer|high_value|urgent
+Sales,Islamabad,USA,2025-01-11T14:00:00,REC0612,2723,131,"[{""product_id"": ""P936"", ""quantity"": 5}, {""product_id"": ""P570"", ""quantity"": 4}, {""product_id"": ""P195"", ""quantity"": 2}]",Pending,Retail,reviewed|vip|new_customer|high_value
+Sales,London,USA,2025-03-09T02:00:00,REC0613,1837,233,"[{""product_id"": ""P984"", ""quantity"": 1}, {""product_id"": ""P369"", ""quantity"": 3}]",Pending,Online,reviewed|high_value
+Sales,Karachi,USA,2025-02-13T12:00:00,REC0614,4140,312,"[{""product_id"": ""P256"", ""quantity"": 5}, {""product_id"": ""P864"", ""quantity"": 1}, {""product_id"": ""P378"", ""quantity"": 1}]",Completed,Retail,high_value|reviewed|urgent
+Marketing,,USA,2025-02-22T19:00:00,REC0615,240,385,"[{""product_id"": ""P950"", ""quantity"": 2}, {""product_id"": ""P757"", ""quantity"": 3}]",Completed,,new_customer|reviewed|vip
+Marketing,Lahore,Germany,2025-03-11T10:00:00,REC0616,920,98,"[{""product_id"": ""P206"", ""quantity"": 5}, {""product_id"": ""P618"", ""quantity"": 4}]",Failed,Retail,new_customer|high_value
+Finance,Berlin,Germany,2025-02-04T10:00:00,REC0617,4290,343,"[{""product_id"": ""P933"", ""quantity"": 4}]",Failed,Retail,vip|new_customer|high_value|reviewed
+Sales,Karachi,Pakistan,2025-03-02T04:00:00,REC0618,1943,392,"[{""product_id"": ""P593"", ""quantity"": 2}, {""product_id"": ""P699"", ""quantity"": 4}]",Pending,Online,urgent|new_customer
+Sales,Lahore,Pakistan,2025-02-12T16:00:00,REC0619,614,475,"[{""product_id"": ""P922"", ""quantity"": 5}, {""product_id"": ""P403"", ""quantity"": 4}, {""product_id"": ""P366"", ""quantity"": 4}]",Completed,Online,reviewed|vip|new_customer
+Support,,UK,2025-01-06T08:00:00,REC0620,1570,314,"[{""product_id"": ""P496"", ""quantity"": 2}, {""product_id"": ""P899"", ""quantity"": 4}, {""product_id"": ""P594"", ""quantity"": 3}]",Completed,Online,vip|urgent|reviewed
+Finance,Karachi,Pakistan,2025-01-12T22:00:00,REC0621,2085,179,"[{""product_id"": ""P763"", ""quantity"": 4}, {""product_id"": ""P946"", ""quantity"": 1}, {""product_id"": ""P848"", ""quantity"": 2}]",Pending,Retail,high_value
+Support,Lahore,USA,2025-05-01T20:00:00,REC0622,4781,261,"[{""product_id"": ""P117"", ""quantity"": 1}]",Completed,,urgent|high_value
+Finance,Berlin,USA,2025-02-02T16:00:00,REC0623,2060,159,"[{""product_id"": ""P137"", ""quantity"": 1}, {""product_id"": ""P613"", ""quantity"": 4}]",Completed,Retail,high_value|reviewed|vip
+Support,Karachi,Germany,2025-03-10T23:00:00,REC0624,862,363,"[{""product_id"": ""P383"", ""quantity"": 3}, {""product_id"": ""P653"", ""quantity"": 5}, {""product_id"": ""P164"", ""quantity"": 5}]",Failed,Enterprise,high_value|urgent
+Marketing,,Germany,2025-04-08T15:00:00,REC0625,1346,403,"[{""product_id"": ""P410"", ""quantity"": 5}, {""product_id"": ""P929"", ""quantity"": 4}, {""product_id"": ""P206"", ""quantity"": 3}]",Pending,Retail,high_value|vip
+Marketing,Islamabad,UK,2025-04-25T20:00:00,REC0626,2341,278,"[{""product_id"": ""P262"", ""quantity"": 5}]",Pending,Enterprise,reviewed|new_customer|urgent
+Sales,Lahore,USA,2025-03-03T11:00:00,REC0627,2435,136,"[{""product_id"": ""P364"", ""quantity"": 5}]",Pending,Retail,urgent|new_customer|high_value
+Marketing,London,UK,2025-01-17T06:00:00,REC0628,4438,487,"[{""product_id"": ""P798"", ""quantity"": 1}]",Pending,Retail,high_value|vip|urgent
+Finance,London,UK,2025-03-02T19:00:00,REC0629,4906,49,"[{""product_id"": ""P742"", ""quantity"": 2}]",Completed,Retail,urgent
+Marketing,Berlin,UK,2025-04-14T13:00:00,REC0630,4760,411,"[{""product_id"": ""P676"", ""quantity"": 5}]",Completed,Online,vip
+Sales,Berlin,Germany,2025-01-08T04:00:00,REC0631,4637,303,"[{""product_id"": ""P833"", ""quantity"": 4}, {""product_id"": ""P332"", ""quantity"": 3}]",Failed,Online,high_value
+Marketing,Islamabad,USA,2025-02-18T06:00:00,REC0632,2982,438,"[{""product_id"": ""P569"", ""quantity"": 3}, {""product_id"": ""P545"", ""quantity"": 1}]",Failed,Enterprise,high_value
+Sales,London,UK,2025-03-07T12:00:00,REC0633,3005,40,"[{""product_id"": ""P755"", ""quantity"": 2}]",Pending,Enterprise,new_customer|vip
+Sales,Islamabad,USA,2025-01-07T14:00:00,REC0634,3919,491,"[{""product_id"": ""P983"", ""quantity"": 1}, {""product_id"": ""P282"", ""quantity"": 5}]",Completed,Enterprise,high_value|reviewed|urgent
+Support,Islamabad,Pakistan,2025-04-21T23:00:00,REC0635,2018,118,"[{""product_id"": ""P624"", ""quantity"": 4}]",Failed,Online,high_value|reviewed
+Sales,London,UK,2025-02-11T19:00:00,REC0636,3732,192,"[{""product_id"": ""P773"", ""quantity"": 1}]",Pending,,vip|high_value
+Sales,Islamabad,UK,2025-02-04T05:00:00,REC0637,1909,420,"[{""product_id"": ""P206"", ""quantity"": 5}, {""product_id"": ""P412"", ""quantity"": 1}]",Pending,Enterprise,vip
+Sales,Karachi,Germany,2025-01-06T00:00:00,REC0638,1215,148,"[{""product_id"": ""P152"", ""quantity"": 4}, {""product_id"": ""P878"", ""quantity"": 5}, {""product_id"": ""P643"", ""quantity"": 2}]",Pending,Enterprise,high_value|new_customer
+Finance,London,USA,2025-01-11T14:00:00,REC0639,1114,372,"[{""product_id"": ""P723"", ""quantity"": 4}]",Completed,Retail,high_value|urgent
+Sales,Lahore,Germany,2025-01-28T02:00:00,REC0640,3223,282,"[{""product_id"": ""P169"", ""quantity"": 3}, {""product_id"": ""P243"", ""quantity"": 5}]",Completed,Online,urgent|new_customer
+Support,Karachi,USA,2025-04-23T23:00:00,REC0641,4040,172,"[{""product_id"": ""P573"", ""quantity"": 3}]",Failed,Enterprise,new_customer|vip|urgent|high_value
+Finance,Berlin,UK,2025-01-16T23:00:00,REC0642,903,196,"[{""product_id"": ""P908"", ""quantity"": 4}, {""product_id"": ""P568"", ""quantity"": 5}]",Completed,Retail,vip|new_customer
+Finance,Islamabad,Pakistan,2025-02-16T01:00:00,REC0643,4957,363,"[{""product_id"": ""P167"", ""quantity"": 2}, {""product_id"": ""P865"", ""quantity"": 3}]",Pending,Enterprise,reviewed|new_customer|urgent|high_value
+Marketing,Berlin,USA,2025-02-24T07:00:00,REC0644,2343,489,"[{""product_id"": ""P989"", ""quantity"": 1}]",Completed,Enterprise,new_customer
+Support,Islamabad,Germany,2025-03-22T20:00:00,REC0645,2909,494,"[{""product_id"": ""P267"", ""quantity"": 2}, {""product_id"": ""P719"", ""quantity"": 2}, {""product_id"": ""P570"", ""quantity"": 3}]",Failed,Online,urgent|new_customer
+Support,Lahore,UK,2025-04-10T01:00:00,REC0646,3428,372,"[{""product_id"": ""P310"", ""quantity"": 2}]",Pending,Retail,vip|urgent
+Marketing,London,Pakistan,2025-03-24T04:00:00,REC0647,1104,207,"[{""product_id"": ""P514"", ""quantity"": 1}, {""product_id"": ""P652"", ""quantity"": 5}, {""product_id"": ""P549"", ""quantity"": 2}]",Failed,Online,urgent|vip|high_value|reviewed
+Sales,Islamabad,UK,2025-03-23T06:00:00,REC0648,2745,115,"[{""product_id"": ""P557"", ""quantity"": 2}, {""product_id"": ""P453"", ""quantity"": 2}]",Failed,Online,vip|new_customer
+Sales,Berlin,USA,2025-03-23T01:00:00,REC0649,399,76,"[{""product_id"": ""P694"", ""quantity"": 4}, {""product_id"": ""P102"", ""quantity"": 1}, {""product_id"": ""P811"", ""quantity"": 3}]",Failed,Online,high_value
+Marketing,Karachi,Pakistan,2025-04-16T05:00:00,REC0650,1876,438,"[{""product_id"": ""P961"", ""quantity"": 1}, {""product_id"": ""P523"", ""quantity"": 5}, {""product_id"": ""P998"", ""quantity"": 1}]",Failed,Online,vip
+Finance,London,Pakistan,2025-01-31T11:00:00,REC0651,1011,270,"[{""product_id"": ""P237"", ""quantity"": 4}, {""product_id"": ""P946"", ""quantity"": 5}]",Pending,Enterprise,reviewed|new_customer|vip
+Sales,Berlin,UK,2025-02-11T19:00:00,REC0652,3165,234,"[{""product_id"": ""P372"", ""quantity"": 3}, {""product_id"": ""P853"", ""quantity"": 3}]",Completed,Online,urgent
+Finance,Islamabad,Pakistan,2025-03-19T07:00:00,REC0653,1624,135,"[{""product_id"": ""P950"", ""quantity"": 3}]",Pending,Retail,urgent|reviewed|vip|high_value
+Support,Islamabad,UK,2025-01-06T13:00:00,REC0654,4628,483,"[{""product_id"": ""P691"", ""quantity"": 4}, {""product_id"": ""P642"", ""quantity"": 1}]",Failed,Retail,vip|urgent|high_value|new_customer
+Finance,Berlin,Pakistan,2025-03-14T04:00:00,REC0655,3530,190,"[{""product_id"": ""P730"", ""quantity"": 3}]",Pending,,high_value
+Sales,London,UK,2025-01-21T16:00:00,REC0656,2657,151,"[{""product_id"": ""P454"", ""quantity"": 4}]",Completed,Enterprise,vip|urgent
+Support,Islamabad,Germany,2025-04-26T13:00:00,REC0657,781,65,"[{""product_id"": ""P129"", ""quantity"": 2}]",Completed,Enterprise,new_customer|high_value|urgent|reviewed
+Marketing,Karachi,USA,2025-03-22T00:00:00,REC0658,758,132,"[{""product_id"": ""P243"", ""quantity"": 2}, {""product_id"": ""P393"", ""quantity"": 4}]",Failed,Online,high_value|new_customer|reviewed
+Support,Islamabad,UK,2025-01-22T07:00:00,REC0659,1150,320,"[{""product_id"": ""P106"", ""quantity"": 3}, {""product_id"": ""P516"", ""quantity"": 5}]",Failed,Online,high_value|reviewed
+Finance,Lahore,Germany,2025-03-26T23:00:00,REC0660,1828,18,"[{""product_id"": ""P911"", ""quantity"": 5}, {""product_id"": ""P764"", ""quantity"": 5}, {""product_id"": ""P886"", ""quantity"": 4}]",Failed,Enterprise,high_value
+Marketing,Islamabad,Germany,2025-04-27T11:00:00,REC0661,2351,112,"[{""product_id"": ""P512"", ""quantity"": 1}]",Completed,Retail,urgent
+Marketing,Islamabad,Germany,2025-01-29T07:00:00,REC0662,2214,173,"[{""product_id"": ""P756"", ""quantity"": 1}]",Failed,Online,urgent
+Finance,Berlin,UK,2025-02-21T14:00:00,REC0663,4283,346,"[{""product_id"": ""P296"", ""quantity"": 1}, {""product_id"": ""P267"", ""quantity"": 2}]",Completed,Retail,vip
+Support,,Pakistan,2025-04-04T17:00:00,REC0664,1207,222,"[{""product_id"": ""P239"", ""quantity"": 4}, {""product_id"": ""P295"", ""quantity"": 1}, {""product_id"": ""P799"", ""quantity"": 4}]",Pending,Enterprise,reviewed|vip|high_value
+Finance,Lahore,Germany,2025-03-07T23:00:00,REC0665,1393,231,"[{""product_id"": ""P177"", ""quantity"": 1}, {""product_id"": ""P815"", ""quantity"": 4}, {""product_id"": ""P931"", ""quantity"": 3}]",Failed,Enterprise,high_value|new_customer|urgent|reviewed
+Marketing,Islamabad,Pakistan,2025-04-08T17:00:00,REC0666,2692,109,"[{""product_id"": ""P846"", ""quantity"": 2}]",Pending,Online,urgent|vip|reviewed
+Marketing,Islamabad,Pakistan,2025-03-22T11:00:00,REC0667,2351,368,"[{""product_id"": ""P921"", ""quantity"": 1}, {""product_id"": ""P166"", ""quantity"": 2}, {""product_id"": ""P897"", ""quantity"": 2}]",Pending,Retail,high_value|reviewed
+Finance,London,USA,2025-02-02T16:00:00,REC0668,2671,48,"[{""product_id"": ""P987"", ""quantity"": 2}, {""product_id"": ""P976"", ""quantity"": 2}, {""product_id"": ""P161"", ""quantity"": 4}]",Completed,Enterprise,new_customer|reviewed
+Finance,Islamabad,USA,2025-04-09T22:00:00,REC0669,122,416,"[{""product_id"": ""P144"", ""quantity"": 3}, {""product_id"": ""P906"", ""quantity"": 2}]",Pending,Enterprise,vip|reviewed
+Support,Karachi,Pakistan,2025-03-01T20:00:00,REC0670,3195,273,"[{""product_id"": ""P320"", ""quantity"": 3}]",Completed,Retail,reviewed|new_customer|high_value
+Finance,Lahore,Pakistan,2025-01-21T23:00:00,REC0671,4533,158,"[{""product_id"": ""P379"", ""quantity"": 4}]",Failed,Enterprise,urgent|new_customer|vip
+Finance,Berlin,USA,2025-04-26T02:00:00,REC0672,1756,330,"[{""product_id"": ""P225"", ""quantity"": 1}, {""product_id"": ""P194"", ""quantity"": 2}]",Completed,Enterprise,urgent|new_customer|reviewed|vip
+Sales,Karachi,USA,2025-04-17T00:00:00,REC0673,3527,369,"[{""product_id"": ""P970"", ""quantity"": 1}, {""product_id"": ""P170"", ""quantity"": 4}, {""product_id"": ""P681"", ""quantity"": 5}]",Failed,Retail,reviewed|new_customer
+Finance,London,USA,2025-02-11T10:00:00,REC0674,3317,448,"[{""product_id"": ""P651"", ""quantity"": 1}, {""product_id"": ""P904"", ""quantity"": 4}]",Pending,Online,vip|high_value|urgent|new_customer
+Finance,Karachi,Germany,2025-01-17T12:00:00,REC0675,3606,211,"[{""product_id"": ""P535"", ""quantity"": 5}, {""product_id"": ""P182"", ""quantity"": 5}]",Pending,Enterprise,high_value|vip
+Support,Lahore,USA,2025-01-10T02:00:00,REC0676,2112,258,"[{""product_id"": ""P729"", ""quantity"": 5}, {""product_id"": ""P891"", ""quantity"": 2}]",Failed,Online,vip|high_value|urgent|new_customer
+Support,Lahore,Germany,2025-02-09T11:00:00,REC0677,1619,243,"[{""product_id"": ""P950"", ""quantity"": 5}, {""product_id"": ""P981"", ""quantity"": 3}, {""product_id"": ""P356"", ""quantity"": 5}]",Completed,Online,urgent|high_value|new_customer|vip
+Finance,Lahore,Pakistan,2025-01-10T13:00:00,REC0678,1736,424,"[{""product_id"": ""P725"", ""quantity"": 3}]",Pending,Enterprise,high_value|urgent|new_customer|reviewed
+Finance,Lahore,UK,2025-03-06T16:00:00,REC0679,4764,167,"[{""product_id"": ""P173"", ""quantity"": 3}, {""product_id"": ""P242"", ""quantity"": 4}, {""product_id"": ""P410"", ""quantity"": 3}]",Failed,Enterprise,new_customer|vip|urgent
+Sales,Islamabad,USA,2025-02-14T13:00:00,REC0680,2631,307,"[{""product_id"": ""P260"", ""quantity"": 5}]",Pending,Retail,new_customer|high_value|vip
+Sales,Karachi,USA,2025-04-01T19:00:00,REC0681,1893,177,"[{""product_id"": ""P327"", ""quantity"": 4}, {""product_id"": ""P273"", ""quantity"": 3}, {""product_id"": ""P952"", ""quantity"": 1}]",Completed,Retail,reviewed|urgent
+Support,,Pakistan,2025-02-10T04:00:00,REC0682,554,40,"[{""product_id"": ""P845"", ""quantity"": 3}]",Pending,Enterprise,reviewed|new_customer
+Marketing,Islamabad,USA,2025-03-12T12:00:00,REC0683,4426,481,"[{""product_id"": ""P392"", ""quantity"": 3}]",Completed,Enterprise,urgent|high_value|new_customer|vip
+Sales,Lahore,Pakistan,2025-01-12T19:00:00,REC0684,3145,397,"[{""product_id"": ""P391"", ""quantity"": 5}, {""product_id"": ""P108"", ""quantity"": 2}, {""product_id"": ""P469"", ""quantity"": 5}]",Failed,Online,new_customer|vip|reviewed
+Sales,Karachi,Germany,2025-03-03T15:00:00,REC0685,1154,115,"[{""product_id"": ""P793"", ""quantity"": 2}, {""product_id"": ""P738"", ""quantity"": 3}, {""product_id"": ""P994"", ""quantity"": 4}]",Pending,Enterprise,high_value|new_customer|reviewed
+Finance,Islamabad,Pakistan,2025-03-10T06:00:00,REC0686,1628,208,"[{""product_id"": ""P393"", ""quantity"": 3}, {""product_id"": ""P759"", ""quantity"": 2}, {""product_id"": ""P215"", ""quantity"": 4}]",Failed,Retail,reviewed|high_value|vip
+Support,London,USA,2025-05-01T20:00:00,REC0687,2803,392,"[{""product_id"": ""P670"", ""quantity"": 2}, {""product_id"": ""P157"", ""quantity"": 5}, {""product_id"": ""P543"", ""quantity"": 2}]",Failed,Online,urgent
+Finance,Berlin,Germany,2025-04-29T18:00:00,REC0688,1898,462,"[{""product_id"": ""P239"", ""quantity"": 5}, {""product_id"": ""P882"", ""quantity"": 2}, {""product_id"": ""P498"", ""quantity"": 2}]",Pending,Enterprise,new_customer|high_value|reviewed|vip
+Marketing,Islamabad,Germany,2025-02-26T05:00:00,REC0689,4217,199,"[{""product_id"": ""P342"", ""quantity"": 1}, {""product_id"": ""P797"", ""quantity"": 2}, {""product_id"": ""P814"", ""quantity"": 3}]",Failed,Retail,new_customer|vip
+Sales,Lahore,Pakistan,2025-02-26T22:00:00,REC0690,1719,494,"[{""product_id"": ""P386"", ""quantity"": 3}]",Failed,Enterprise,urgent|new_customer
+Support,London,Germany,2025-04-30T15:00:00,REC0691,1561,192,"[{""product_id"": ""P770"", ""quantity"": 3}, {""product_id"": ""P242"", ""quantity"": 3}, {""product_id"": ""P660"", ""quantity"": 2}]",Completed,Enterprise,reviewed|vip|high_value|urgent
+Marketing,Islamabad,Pakistan,2025-03-08T02:00:00,REC0692,1258,241,"[{""product_id"": ""P774"", ""quantity"": 5}, {""product_id"": ""P283"", ""quantity"": 3}, {""product_id"": ""P456"", ""quantity"": 3}]",Failed,Retail,urgent|vip|new_customer|high_value
+Marketing,Berlin,USA,2025-03-28T01:00:00,REC0693,4749,52,"[{""product_id"": ""P254"", ""quantity"": 4}, {""product_id"": ""P955"", ""quantity"": 2}]",Failed,Online,high_value
+Sales,Lahore,Germany,2025-03-26T23:00:00,REC0694,4318,487,"[{""product_id"": ""P826"", ""quantity"": 4}, {""product_id"": ""P510"", ""quantity"": 3}, {""product_id"": ""P920"", ""quantity"": 1}]",Pending,Online,vip|urgent
+Marketing,Islamabad,USA,2025-03-07T11:00:00,REC0695,2929,15,"[{""product_id"": ""P675"", ""quantity"": 5}, {""product_id"": ""P556"", ""quantity"": 4}]",Failed,Online,high_value|urgent|new_customer
+Marketing,Islamabad,Germany,2025-02-16T01:00:00,REC0696,3317,218,"[{""product_id"": ""P417"", ""quantity"": 1}, {""product_id"": ""P766"", ""quantity"": 3}, {""product_id"": ""P479"", ""quantity"": 3}]",Failed,Retail,vip|reviewed|new_customer|urgent
+Sales,Karachi,UK,2025-04-22T20:00:00,REC0697,3922,321,"[{""product_id"": ""P152"", ""quantity"": 4}, {""product_id"": ""P218"", ""quantity"": 1}]",Completed,Retail,vip
+Marketing,Karachi,USA,2025-03-27T18:00:00,REC0698,476,447,"[{""product_id"": ""P956"", ""quantity"": 4}, {""product_id"": ""P974"", ""quantity"": 2}, {""product_id"": ""P514"", ""quantity"": 4}]",Completed,Retail,urgent|new_customer
+Support,Islamabad,USA,2025-03-14T19:00:00,REC0699,2833,112,"[{""product_id"": ""P535"", ""quantity"": 3}, {""product_id"": ""P364"", ""quantity"": 5}, {""product_id"": ""P214"", ""quantity"": 2}]",Failed,Online,new_customer
+Marketing,Lahore,Germany,2025-01-18T21:00:00,REC0700,2163,352,"[{""product_id"": ""P309"", ""quantity"": 4}, {""product_id"": ""P857"", ""quantity"": 5}]",Failed,Retail,high_value|reviewed|urgent
+Marketing,Lahore,Germany,2025-05-02T17:00:00,REC0701,4486,212,"[{""product_id"": ""P346"", ""quantity"": 2}, {""product_id"": ""P829"", ""quantity"": 3}, {""product_id"": ""P263"", ""quantity"": 4}]",Completed,Online,vip|urgent|new_customer
+Marketing,Lahore,USA,2025-04-08T07:00:00,REC0702,4800,400,"[{""product_id"": ""P349"", ""quantity"": 4}, {""product_id"": ""P896"", ""quantity"": 4}]",Completed,Online,reviewed|urgent
+Marketing,London,Pakistan,2025-02-19T04:00:00,REC0703,1543,482,"[{""product_id"": ""P919"", ""quantity"": 2}, {""product_id"": ""P496"", ""quantity"": 2}]",Failed,Retail,new_customer|reviewed|high_value
+Support,Lahore,Germany,2025-04-03T05:00:00,REC0704,3527,346,"[{""product_id"": ""P853"", ""quantity"": 4}, {""product_id"": ""P489"", ""quantity"": 3}, {""product_id"": ""P899"", ""quantity"": 2}]",Completed,,vip|new_customer
+Finance,Islamabad,USA,2025-01-13T04:00:00,REC0705,3461,140,"[{""product_id"": ""P579"", ""quantity"": 5}, {""product_id"": ""P623"", ""quantity"": 3}, {""product_id"": ""P569"", ""quantity"": 3}]",Failed,Retail,vip|high_value|urgent|new_customer
+Finance,Karachi,Pakistan,2025-04-24T23:00:00,REC0706,235,43,"[{""product_id"": ""P539"", ""quantity"": 2}, {""product_id"": ""P384"", ""quantity"": 2}, {""product_id"": ""P191"", ""quantity"": 2}]",Completed,Retail,vip|reviewed|high_value|urgent
+Sales,Lahore,UK,2025-01-09T00:00:00,REC0707,4239,497,"[{""product_id"": ""P705"", ""quantity"": 1}]",Completed,Enterprise,reviewed|urgent|high_value|new_customer
+Support,Islamabad,UK,2025-01-03T07:00:00,REC0708,1773,324,"[{""product_id"": ""P925"", ""quantity"": 2}, {""product_id"": ""P189"", ""quantity"": 5}]",Pending,Enterprise,high_value|reviewed|urgent
+Finance,Islamabad,USA,2025-05-05T01:00:00,REC0709,4417,377,"[{""product_id"": ""P357"", ""quantity"": 3}, {""product_id"": ""P578"", ""quantity"": 1}, {""product_id"": ""P238"", ""quantity"": 5}]",Failed,Online,high_value
+Marketing,,Pakistan,2025-01-21T19:00:00,REC0710,4224,307,"[{""product_id"": ""P152"", ""quantity"": 1}, {""product_id"": ""P643"", ""quantity"": 1}]",Failed,Retail,vip|urgent
+Support,Karachi,UK,2025-05-03T08:00:00,REC0711,2082,240,"[{""product_id"": ""P386"", ""quantity"": 2}]",Completed,Enterprise,urgent|new_customer|vip
+Sales,Berlin,Germany,2025-03-27T11:00:00,REC0712,2280,123,"[{""product_id"": ""P387"", ""quantity"": 5}]",Pending,Online,reviewed|new_customer
+Finance,Karachi,Germany,2025-02-21T08:00:00,REC0713,2546,279,"[{""product_id"": ""P799"", ""quantity"": 3}, {""product_id"": ""P483"", ""quantity"": 2}, {""product_id"": ""P934"", ""quantity"": 4}]",Pending,,urgent|reviewed
+Sales,Islamabad,Germany,2025-02-06T02:00:00,REC0714,723,390,"[{""product_id"": ""P803"", ""quantity"": 2}, {""product_id"": ""P350"", ""quantity"": 5}]",Failed,Online,vip|reviewed
+Support,Islamabad,UK,2025-03-07T05:00:00,REC0715,3919,26,"[{""product_id"": ""P888"", ""quantity"": 1}, {""product_id"": ""P261"", ""quantity"": 3}, {""product_id"": ""P886"", ""quantity"": 4}]",Pending,Retail,vip|high_value
+Finance,Karachi,Germany,2025-02-15T00:00:00,REC0716,4193,156,"[{""product_id"": ""P968"", ""quantity"": 2}, {""product_id"": ""P492"", ""quantity"": 5}, {""product_id"": ""P646"", ""quantity"": 3}]",Completed,Retail,high_value|urgent
+Finance,London,USA,2025-04-14T06:00:00,REC0717,1760,338,"[{""product_id"": ""P576"", ""quantity"": 2}]",Completed,Online,high_value
+Marketing,Lahore,USA,2025-03-12T18:00:00,REC0718,2016,172,"[{""product_id"": ""P191"", ""quantity"": 1}, {""product_id"": ""P849"", ""quantity"": 4}, {""product_id"": ""P852"", ""quantity"": 3}]",Pending,Retail,new_customer|vip|high_value|reviewed
+Finance,Lahore,USA,2025-01-27T11:00:00,REC0719,2590,365,"[{""product_id"": ""P939"", ""quantity"": 2}]",Pending,Enterprise,urgent
+Marketing,Lahore,Germany,2025-01-18T01:00:00,REC0720,1837,193,"[{""product_id"": ""P568"", ""quantity"": 4}]",Pending,Retail,new_customer|vip|high_value
+Support,London,UK,2025-02-06T04:00:00,REC0721,4176,77,"[{""product_id"": ""P999"", ""quantity"": 3}]",Completed,Enterprise,high_value|vip
+Marketing,Lahore,Germany,2025-02-13T11:00:00,REC0722,3305,181,"[{""product_id"": ""P136"", ""quantity"": 4}, {""product_id"": ""P935"", ""quantity"": 2}, {""product_id"": ""P940"", ""quantity"": 1}]",Failed,Enterprise,urgent|new_customer
+Support,Karachi,Germany,2025-04-20T15:00:00,REC0723,2495,67,"[{""product_id"": ""P269"", ""quantity"": 2}, {""product_id"": ""P822"", ""quantity"": 3}]",Failed,Online,new_customer|high_value
+Sales,Berlin,UK,2025-01-06T15:00:00,REC0724,478,213,"[{""product_id"": ""P982"", ""quantity"": 5}, {""product_id"": ""P982"", ""quantity"": 3}, {""product_id"": ""P874"", ""quantity"": 1}]",Failed,Online,high_value
+Finance,Karachi,Pakistan,2025-05-03T21:00:00,REC0725,4398,419,"[{""product_id"": ""P472"", ""quantity"": 5}, {""product_id"": ""P864"", ""quantity"": 5}, {""product_id"": ""P983"", ""quantity"": 3}]",Completed,,urgent|reviewed|new_customer
+Support,Islamabad,Pakistan,2025-01-15T18:00:00,REC0726,3328,45,"[{""product_id"": ""P877"", ""quantity"": 1}, {""product_id"": ""P538"", ""quantity"": 2}]",Pending,Retail,high_value|vip|reviewed|new_customer
+Support,Lahore,UK,2025-01-10T09:00:00,REC0727,4606,169,"[{""product_id"": ""P544"", ""quantity"": 2}]",Pending,Retail,vip|reviewed
+Finance,Karachi,UK,2025-01-06T20:00:00,REC0728,3480,335,"[{""product_id"": ""P980"", ""quantity"": 5}]",Completed,Retail,new_customer|high_value|urgent|vip
+Finance,Karachi,Germany,2025-02-28T11:00:00,REC0729,2395,438,"[{""product_id"": ""P147"", ""quantity"": 4}]",Failed,Retail,vip|urgent|high_value|new_customer
+Sales,Berlin,Germany,2025-03-12T09:00:00,REC0730,1126,489,"[{""product_id"": ""P670"", ""quantity"": 2}, {""product_id"": ""P910"", ""quantity"": 2}, {""product_id"": ""P443"", ""quantity"": 4}]",Completed,Online,urgent|new_customer
+Sales,Berlin,USA,2025-02-10T14:00:00,REC0731,3504,22,"[{""product_id"": ""P880"", ""quantity"": 1}, {""product_id"": ""P851"", ""quantity"": 4}]",Pending,Online,reviewed
+Support,Lahore,UK,2025-05-01T03:00:00,REC0732,1186,227,"[{""product_id"": ""P709"", ""quantity"": 3}]",Failed,Retail,reviewed|vip|new_customer
+Marketing,Berlin,UK,2025-01-16T21:00:00,REC0733,3946,62,"[{""product_id"": ""P910"", ""quantity"": 2}]",Completed,Retail,new_customer
+Finance,Karachi,UK,2025-02-19T03:00:00,REC0734,1079,476,"[{""product_id"": ""P425"", ""quantity"": 5}, {""product_id"": ""P339"", ""quantity"": 1}]",Pending,Enterprise,new_customer|vip|urgent|reviewed
+Finance,Karachi,USA,2025-03-22T01:00:00,REC0735,3756,484,"[{""product_id"": ""P678"", ""quantity"": 2}]",Completed,Enterprise,high_value
+Marketing,Islamabad,Pakistan,2025-03-24T02:00:00,REC0736,2245,406,"[{""product_id"": ""P906"", ""quantity"": 2}, {""product_id"": ""P559"", ""quantity"": 4}, {""product_id"": ""P714"", ""quantity"": 5}]",Completed,Online,new_customer|urgent
+Support,Islamabad,Pakistan,2025-02-24T18:00:00,REC0737,3677,395,"[{""product_id"": ""P105"", ""quantity"": 1}, {""product_id"": ""P485"", ""quantity"": 4}]",Failed,Enterprise,new_customer|vip|reviewed
+Marketing,Karachi,Germany,2025-02-25T15:00:00,REC0738,4683,63,"[{""product_id"": ""P708"", ""quantity"": 2}, {""product_id"": ""P158"", ""quantity"": 2}]",Completed,Retail,vip|reviewed|new_customer|high_value
+Support,London,USA,2025-04-06T20:00:00,REC0739,269,277,"[{""product_id"": ""P782"", ""quantity"": 2}]",Completed,Enterprise,high_value|urgent|new_customer|vip
+Marketing,London,Germany,2025-02-04T00:00:00,REC0740,2146,63,"[{""product_id"": ""P399"", ""quantity"": 4}]",Completed,Enterprise,vip
+Support,London,Pakistan,2025-04-10T08:00:00,REC0741,1023,280,"[{""product_id"": ""P656"", ""quantity"": 2}]",Pending,Online,high_value|urgent
+Marketing,Berlin,Germany,2025-01-13T11:00:00,REC0742,4984,375,"[{""product_id"": ""P720"", ""quantity"": 5}, {""product_id"": ""P264"", ""quantity"": 4}, {""product_id"": ""P490"", ""quantity"": 5}]",Failed,Retail,new_customer|urgent
+Sales,Berlin,Germany,2025-01-26T04:00:00,REC0743,2388,51,"[{""product_id"": ""P979"", ""quantity"": 4}, {""product_id"": ""P290"", ""quantity"": 4}, {""product_id"": ""P701"", ""quantity"": 1}]",Pending,Online,urgent|high_value|reviewed|vip
+Support,Lahore,USA,2025-03-27T09:00:00,REC0744,2963,243,"[{""product_id"": ""P349"", ""quantity"": 2}, {""product_id"": ""P231"", ""quantity"": 1}]",Completed,Retail,urgent
+Finance,London,UK,2025-02-02T10:00:00,REC0745,3177,434,"[{""product_id"": ""P349"", ""quantity"": 5}, {""product_id"": ""P957"", ""quantity"": 1}]",Pending,Enterprise,new_customer|high_value|reviewed
+Support,Berlin,Germany,2025-04-18T15:00:00,REC0746,1756,354,"[{""product_id"": ""P516"", ""quantity"": 4}, {""product_id"": ""P423"", ""quantity"": 2}]",Pending,Retail,new_customer|urgent|high_value|reviewed
+Marketing,London,Germany,2025-03-19T18:00:00,REC0747,2559,445,"[{""product_id"": ""P703"", ""quantity"": 2}, {""product_id"": ""P267"", ""quantity"": 1}, {""product_id"": ""P943"", ""quantity"": 5}]",Failed,Online,high_value
+Finance,Berlin,Pakistan,2025-04-05T00:00:00,REC0748,2245,163,"[{""product_id"": ""P361"", ""quantity"": 4}]",Completed,Online,vip|new_customer|reviewed|high_value
+Support,London,Germany,2025-04-12T13:00:00,REC0749,249,236,"[{""product_id"": ""P139"", ""quantity"": 3}]",Pending,Online,urgent|reviewed|vip|new_customer
+Sales,London,Germany,2025-01-10T12:00:00,REC0750,1904,251,"[{""product_id"": ""P186"", ""quantity"": 5}, {""product_id"": ""P407"", ""quantity"": 5}, {""product_id"": ""P180"", ""quantity"": 5}]",Completed,Online,urgent|new_customer
+Support,Islamabad,UK,2025-01-02T00:00:00,REC0751,1193,432,"[{""product_id"": ""P288"", ""quantity"": 5}]",Pending,Enterprise,urgent|reviewed|new_customer|high_value
+Marketing,Islamabad,UK,2025-01-17T19:00:00,REC0752,2316,257,"[{""product_id"": ""P618"", ""quantity"": 5}]",Completed,Retail,new_customer|high_value
+Sales,London,Germany,2025-02-26T15:00:00,REC0753,2314,242,"[{""product_id"": ""P761"", ""quantity"": 3}, {""product_id"": ""P506"", ""quantity"": 3}]",Failed,Online,reviewed|vip|urgent|new_customer
+Sales,Karachi,UK,2025-01-23T17:00:00,REC0754,1417,490,"[{""product_id"": ""P808"", ""quantity"": 3}, {""product_id"": ""P187"", ""quantity"": 5}]",Pending,Enterprise,urgent|vip
+Sales,,Germany,2025-03-05T19:00:00,REC0755,3887,448,"[{""product_id"": ""P434"", ""quantity"": 5}, {""product_id"": ""P825"", ""quantity"": 4}, {""product_id"": ""P788"", ""quantity"": 4}]",Completed,Online,reviewed
+Sales,Karachi,UK,2025-04-03T20:00:00,REC0756,1032,98,"[{""product_id"": ""P564"", ""quantity"": 4}, {""product_id"": ""P237"", ""quantity"": 3}]",Completed,Retail,reviewed
+Support,Lahore,Germany,2025-01-26T08:00:00,REC0757,1786,48,"[{""product_id"": ""P856"", ""quantity"": 1}, {""product_id"": ""P860"", ""quantity"": 5}, {""product_id"": ""P516"", ""quantity"": 1}]",Failed,Retail,high_value|new_customer
+Marketing,Lahore,Germany,2025-04-23T12:00:00,REC0758,1184,497,"[{""product_id"": ""P978"", ""quantity"": 3}, {""product_id"": ""P224"", ""quantity"": 4}]",Pending,Enterprise,vip
+Support,Lahore,USA,2025-04-07T17:00:00,REC0759,1852,299,"[{""product_id"": ""P773"", ""quantity"": 1}]",Pending,Retail,urgent
+Finance,,Germany,2025-04-14T08:00:00,REC0760,4198,137,"[{""product_id"": ""P172"", ""quantity"": 5}, {""product_id"": ""P297"", ""quantity"": 2}, {""product_id"": ""P683"", ""quantity"": 5}]",Pending,Enterprise,new_customer|high_value
+Finance,London,USA,2025-02-14T12:00:00,REC0761,902,105,"[{""product_id"": ""P693"", ""quantity"": 1}]",Failed,Online,new_customer|high_value|vip
+Finance,Lahore,USA,2025-03-28T03:00:00,REC0762,4179,372,"[{""product_id"": ""P688"", ""quantity"": 5}]",Completed,Online,urgent|high_value|reviewed
+Support,London,Pakistan,2025-03-13T12:00:00,REC0763,2225,404,"[{""product_id"": ""P529"", ""quantity"": 1}]",Pending,Retail,new_customer|urgent|vip|high_value
+Sales,Islamabad,Germany,2025-03-01T04:00:00,REC0764,4684,475,"[{""product_id"": ""P588"", ""quantity"": 1}]",Completed,Enterprise,new_customer|high_value
+Finance,,USA,2025-02-22T06:00:00,REC0765,3709,335,"[{""product_id"": ""P837"", ""quantity"": 3}]",Failed,Enterprise,vip
+Support,Lahore,Germany,2025-02-12T22:00:00,REC0766,3547,288,"[{""product_id"": ""P447"", ""quantity"": 4}, {""product_id"": ""P496"", ""quantity"": 2}]",Failed,Online,new_customer|vip|urgent|reviewed
+Sales,Islamabad,USA,2025-03-07T04:00:00,REC0767,4787,56,"[{""product_id"": ""P811"", ""quantity"": 5}]",Failed,Online,vip
+Marketing,Islamabad,USA,2025-05-05T03:00:00,REC0768,3912,64,"[{""product_id"": ""P276"", ""quantity"": 4}, {""product_id"": ""P622"", ""quantity"": 2}]",Completed,Online,reviewed|urgent
+Support,London,Pakistan,2025-03-08T19:00:00,REC0769,195,187,"[{""product_id"": ""P708"", ""quantity"": 5}]",Completed,Retail,urgent|high_value|reviewed|vip
+Finance,Islamabad,Germany,2025-01-22T15:00:00,REC0770,3670,184,"[{""product_id"": ""P703"", ""quantity"": 3}]",Failed,Retail,high_value|new_customer|reviewed|urgent
+Marketing,Islamabad,Germany,2025-05-05T02:00:00,REC0771,2510,442,"[{""product_id"": ""P172"", ""quantity"": 4}, {""product_id"": ""P621"", ""quantity"": 5}]",Failed,Retail,new_customer|vip|urgent|high_value
+Support,Islamabad,UK,2025-04-20T11:00:00,REC0772,4154,70,"[{""product_id"": ""P852"", ""quantity"": 5}, {""product_id"": ""P651"", ""quantity"": 4}, {""product_id"": ""P243"", ""quantity"": 1}]",Completed,Enterprise,high_value|new_customer
+Marketing,London,USA,2025-04-18T17:00:00,REC0773,3963,16,"[{""product_id"": ""P590"", ""quantity"": 5}, {""product_id"": ""P612"", ""quantity"": 5}, {""product_id"": ""P784"", ""quantity"": 1}]",Completed,Retail,urgent|new_customer
+Support,Islamabad,Germany,2025-03-15T07:00:00,REC0774,662,369,"[{""product_id"": ""P761"", ""quantity"": 1}, {""product_id"": ""P755"", ""quantity"": 2}, {""product_id"": ""P502"", ""quantity"": 1}]",Failed,Online,reviewed|new_customer|high_value
+Support,Lahore,UK,2025-03-25T19:00:00,REC0775,4657,28,"[{""product_id"": ""P583"", ""quantity"": 2}, {""product_id"": ""P289"", ""quantity"": 4}, {""product_id"": ""P524"", ""quantity"": 4}]",Failed,Retail,reviewed|urgent|vip
+Sales,Karachi,UK,2025-04-22T02:00:00,REC0776,2035,270,"[{""product_id"": ""P873"", ""quantity"": 4}, {""product_id"": ""P733"", ""quantity"": 2}, {""product_id"": ""P380"", ""quantity"": 3}]",Pending,Online,reviewed|urgent
+Sales,Islamabad,UK,2025-03-09T17:00:00,REC0777,3870,36,"[{""product_id"": ""P705"", ""quantity"": 1}]",Failed,Retail,high_value|reviewed|vip|new_customer
+Sales,Berlin,Germany,2025-02-02T03:00:00,REC0778,1996,403,"[{""product_id"": ""P278"", ""quantity"": 2}]",Pending,Retail,high_value|new_customer|reviewed
+Marketing,London,Germany,2025-04-15T10:00:00,REC0779,993,342,"[{""product_id"": ""P569"", ""quantity"": 4}]",Failed,Online,high_value|vip|urgent|reviewed
+Finance,Karachi,USA,2025-04-23T01:00:00,REC0780,2872,363,"[{""product_id"": ""P540"", ""quantity"": 3}]",Pending,Retail,urgent|reviewed|vip
+Finance,Karachi,UK,2025-03-16T17:00:00,REC0781,1905,135,"[{""product_id"": ""P577"", ""quantity"": 4}, {""product_id"": ""P634"", ""quantity"": 3}, {""product_id"": ""P349"", ""quantity"": 1}]",Completed,Enterprise,new_customer|high_value|vip
+Marketing,Karachi,UK,2025-04-15T09:00:00,REC0782,3822,367,"[{""product_id"": ""P837"", ""quantity"": 5}, {""product_id"": ""P121"", ""quantity"": 2}]",Completed,Online,high_value|urgent
+Marketing,Karachi,UK,2025-04-24T00:00:00,REC0783,3534,460,"[{""product_id"": ""P905"", ""quantity"": 3}]",Failed,Retail,reviewed|vip|new_customer
+Marketing,Islamabad,Germany,2025-03-02T21:00:00,REC0784,3511,361,"[{""product_id"": ""P519"", ""quantity"": 2}]",Completed,Enterprise,new_customer
+Support,Berlin,Germany,2025-02-08T02:00:00,REC0785,2368,143,"[{""product_id"": ""P327"", ""quantity"": 1}, {""product_id"": ""P791"", ""quantity"": 3}]",Pending,Retail,urgent
+Sales,London,Pakistan,2025-01-25T17:00:00,REC0786,4544,105,"[{""product_id"": ""P446"", ""quantity"": 1}]",Completed,Retail,vip|reviewed|high_value|new_customer
+Support,London,USA,2025-04-18T09:00:00,REC0787,2480,500,"[{""product_id"": ""P385"", ""quantity"": 4}, {""product_id"": ""P325"", ""quantity"": 4}, {""product_id"": ""P755"", ""quantity"": 1}]",Failed,Enterprise,reviewed
+Support,Berlin,Pakistan,2025-02-21T22:00:00,REC0788,2631,174,"[{""product_id"": ""P119"", ""quantity"": 1}, {""product_id"": ""P515"", ""quantity"": 1}, {""product_id"": ""P814"", ""quantity"": 1}]",Completed,Enterprise,new_customer
+Finance,London,UK,2025-03-11T22:00:00,REC0789,2551,409,"[{""product_id"": ""P462"", ""quantity"": 3}, {""product_id"": ""P735"", ""quantity"": 5}, {""product_id"": ""P971"", ""quantity"": 3}]",Completed,Enterprise,new_customer|reviewed|high_value
+Support,Karachi,USA,2025-02-19T15:00:00,REC0790,1333,477,"[{""product_id"": ""P389"", ""quantity"": 3}, {""product_id"": ""P144"", ""quantity"": 3}, {""product_id"": ""P574"", ""quantity"": 5}]",Completed,Retail,reviewed|high_value
+Support,Islamabad,USA,2025-02-21T09:00:00,REC0791,4205,29,"[{""product_id"": ""P863"", ""quantity"": 2}]",Failed,Enterprise,reviewed|high_value|vip|new_customer
+Marketing,Lahore,Pakistan,2025-01-05T10:00:00,REC0792,2157,116,"[{""product_id"": ""P397"", ""quantity"": 3}, {""product_id"": ""P811"", ""quantity"": 2}, {""product_id"": ""P578"", ""quantity"": 4}]",Failed,Enterprise,new_customer|reviewed|urgent
+Marketing,Lahore,Pakistan,2025-02-28T15:00:00,REC0793,4622,17,"[{""product_id"": ""P670"", ""quantity"": 5}, {""product_id"": ""P931"", ""quantity"": 1}]",Completed,Online,new_customer
+Marketing,Lahore,USA,2025-01-21T23:00:00,REC0794,2358,378,"[{""product_id"": ""P202"", ""quantity"": 4}]",Failed,Enterprise,urgent|high_value|new_customer|vip
+Marketing,Berlin,USA,2025-04-21T05:00:00,REC0795,3954,124,"[{""product_id"": ""P551"", ""quantity"": 2}]",Completed,Online,high_value|vip|new_customer|reviewed
+Sales,Karachi,USA,2025-01-23T17:00:00,REC0796,1001,267,"[{""product_id"": ""P114"", ""quantity"": 4}, {""product_id"": ""P461"", ""quantity"": 3}, {""product_id"": ""P661"", ""quantity"": 5}]",Failed,Retail,high_value|new_customer
+Finance,London,Pakistan,2025-03-21T12:00:00,REC0797,4128,102,"[{""product_id"": ""P924"", ""quantity"": 4}, {""product_id"": ""P648"", ""quantity"": 5}, {""product_id"": ""P181"", ""quantity"": 5}]",Completed,Online,vip
+Support,Karachi,USA,2025-03-29T23:00:00,REC0798,2279,332,"[{""product_id"": ""P354"", ""quantity"": 1}, {""product_id"": ""P831"", ""quantity"": 2}]",Pending,Online,high_value
+Finance,Lahore,USA,2025-01-18T06:00:00,REC0799,3855,417,"[{""product_id"": ""P103"", ""quantity"": 1}, {""product_id"": ""P813"", ""quantity"": 4}, {""product_id"": ""P525"", ""quantity"": 1}]",Pending,Retail,vip|urgent|reviewed|high_value
+Finance,Karachi,Germany,2025-02-12T19:00:00,REC0800,916,67,"[{""product_id"": ""P523"", ""quantity"": 5}]",Pending,Enterprise,new_customer|high_value|urgent
+Sales,London,USA,2025-04-19T12:00:00,REC0801,1245,172,"[{""product_id"": ""P155"", ""quantity"": 2}, {""product_id"": ""P242"", ""quantity"": 4}]",Failed,Enterprise,reviewed
+Finance,Karachi,UK,2025-03-30T09:00:00,REC0802,4491,23,"[{""product_id"": ""P859"", ""quantity"": 4}]",Completed,Enterprise,new_customer|urgent|reviewed|high_value
+Sales,London,USA,2025-04-15T01:00:00,REC0803,3805,458,"[{""product_id"": ""P323"", ""quantity"": 3}, {""product_id"": ""P597"", ""quantity"": 2}]",Completed,Online,reviewed|high_value
+Marketing,Berlin,USA,2025-03-03T19:00:00,REC0804,2168,76,"[{""product_id"": ""P373"", ""quantity"": 5}]",Failed,Enterprise,urgent|high_value|new_customer
+Sales,Berlin,Pakistan,2025-04-20T13:00:00,REC0805,4512,61,"[{""product_id"": ""P794"", ""quantity"": 1}, {""product_id"": ""P731"", ""quantity"": 2}]",Pending,Online,urgent
+Sales,Islamabad,USA,2025-01-25T00:00:00,REC0806,4545,456,"[{""product_id"": ""P521"", ""quantity"": 4}, {""product_id"": ""P789"", ""quantity"": 2}]",Completed,Online,high_value|new_customer
+Sales,,Pakistan,2025-05-03T19:00:00,REC0807,234,330,"[{""product_id"": ""P686"", ""quantity"": 1}, {""product_id"": ""P793"", ""quantity"": 5}, {""product_id"": ""P226"", ""quantity"": 2}]",Pending,Retail,reviewed
+Marketing,Karachi,USA,2025-01-04T21:00:00,REC0808,4089,78,"[{""product_id"": ""P219"", ""quantity"": 1}, {""product_id"": ""P922"", ""quantity"": 4}, {""product_id"": ""P897"", ""quantity"": 3}]",Pending,Retail,new_customer|reviewed
+Finance,Berlin,Germany,2025-03-17T06:00:00,REC0809,2987,293,"[{""product_id"": ""P303"", ""quantity"": 4}, {""product_id"": ""P768"", ""quantity"": 3}, {""product_id"": ""P449"", ""quantity"": 2}]",Failed,Online,new_customer|vip
+Sales,Islamabad,UK,2025-05-03T01:00:00,REC0810,2460,32,"[{""product_id"": ""P469"", ""quantity"": 2}]",Failed,Online,reviewed|urgent
+Finance,Karachi,UK,2025-04-25T03:00:00,REC0811,1547,469,"[{""product_id"": ""P755"", ""quantity"": 2}, {""product_id"": ""P484"", ""quantity"": 3}]",Pending,Enterprise,new_customer|vip|reviewed
+Sales,Lahore,Germany,2025-02-17T07:00:00,REC0812,710,167,"[{""product_id"": ""P250"", ""quantity"": 3}]",Failed,Enterprise,urgent|vip|reviewed|high_value
+Marketing,Berlin,UK,2025-02-12T00:00:00,REC0813,4090,210,"[{""product_id"": ""P260"", ""quantity"": 2}, {""product_id"": ""P537"", ""quantity"": 4}, {""product_id"": ""P137"", ""quantity"": 4}]",Completed,Enterprise,vip|high_value|urgent|reviewed
+Sales,Karachi,UK,2025-02-21T20:00:00,REC0814,585,97,"[{""product_id"": ""P129"", ""quantity"": 3}]",Completed,Enterprise,urgent|reviewed|vip
+Support,London,UK,2025-03-03T04:00:00,REC0815,163,346,"[{""product_id"": ""P639"", ""quantity"": 1}, {""product_id"": ""P660"", ""quantity"": 3}, {""product_id"": ""P967"", ""quantity"": 4}]",Failed,Retail,reviewed|new_customer
+Marketing,Islamabad,UK,2025-02-14T13:00:00,REC0816,3575,207,"[{""product_id"": ""P615"", ""quantity"": 1}]",Completed,Online,reviewed|vip|urgent|new_customer
+Marketing,Karachi,Germany,2025-01-04T01:00:00,REC0817,1354,177,"[{""product_id"": ""P412"", ""quantity"": 2}]",Pending,Online,high_value|urgent|new_customer
+Marketing,Berlin,Pakistan,2025-02-07T08:00:00,REC0818,2000,320,"[{""product_id"": ""P935"", ""quantity"": 4}]",Pending,Online,vip
+Sales,London,Germany,2025-02-23T20:00:00,REC0819,4032,122,"[{""product_id"": ""P173"", ""quantity"": 4}]",Pending,Online,urgent|reviewed
+Sales,Berlin,Germany,2025-03-22T23:00:00,REC0820,3595,394,"[{""product_id"": ""P209"", ""quantity"": 2}, {""product_id"": ""P530"", ""quantity"": 5}, {""product_id"": ""P827"", ""quantity"": 3}]",Pending,Online,reviewed|vip|high_value|urgent
+Finance,London,Germany,2025-04-06T02:00:00,REC0821,4437,449,"[{""product_id"": ""P726"", ""quantity"": 3}, {""product_id"": ""P447"", ""quantity"": 2}, {""product_id"": ""P765"", ""quantity"": 4}]",Completed,Retail,new_customer|urgent
+Marketing,Berlin,Pakistan,2025-02-17T17:00:00,REC0822,1254,10,"[{""product_id"": ""P219"", ""quantity"": 2}, {""product_id"": ""P468"", ""quantity"": 5}]",Pending,Enterprise,vip
+Support,London,Pakistan,2025-02-08T05:00:00,REC0823,3896,113,"[{""product_id"": ""P376"", ""quantity"": 4}]",Failed,Retail,vip
+Sales,Lahore,UK,2025-02-06T00:00:00,REC0824,1219,326,"[{""product_id"": ""P772"", ""quantity"": 5}]",Failed,Enterprise,vip
+Marketing,London,Germany,2025-04-27T07:00:00,REC0825,3796,343,"[{""product_id"": ""P817"", ""quantity"": 2}, {""product_id"": ""P361"", ""quantity"": 3}, {""product_id"": ""P945"", ""quantity"": 4}]",Failed,Online,vip|new_customer
+Support,London,UK,2025-04-28T01:00:00,REC0826,2133,100,"[{""product_id"": ""P842"", ""quantity"": 3}, {""product_id"": ""P586"", ""quantity"": 5}]",Completed,Retail,urgent|vip
+Marketing,Berlin,Germany,2025-01-02T20:00:00,REC0827,3781,226,"[{""product_id"": ""P330"", ""quantity"": 5}, {""product_id"": ""P558"", ""quantity"": 2}]",Failed,Enterprise,urgent
+Marketing,Karachi,UK,2025-03-24T18:00:00,REC0828,985,204,"[{""product_id"": ""P466"", ""quantity"": 4}, {""product_id"": ""P937"", ""quantity"": 2}]",Failed,Online,new_customer|high_value|reviewed|urgent
+Sales,London,UK,2025-03-19T19:00:00,REC0829,3263,172,"[{""product_id"": ""P345"", ""quantity"": 4}, {""product_id"": ""P121"", ""quantity"": 5}]",Completed,Retail,reviewed|vip|high_value
+Marketing,Lahore,UK,2025-02-06T05:00:00,REC0830,602,479,"[{""product_id"": ""P815"", ""quantity"": 1}, {""product_id"": ""P936"", ""quantity"": 2}, {""product_id"": ""P986"", ""quantity"": 2}]",Failed,Enterprise,urgent|reviewed
+Sales,,USA,2025-04-10T16:00:00,REC0831,2845,422,"[{""product_id"": ""P985"", ""quantity"": 2}, {""product_id"": ""P685"", ""quantity"": 1}]",Failed,Retail,urgent|high_value
+Support,London,USA,2025-02-11T12:00:00,REC0832,2780,107,"[{""product_id"": ""P439"", ""quantity"": 5}, {""product_id"": ""P970"", ""quantity"": 5}]",Pending,Enterprise,new_customer
+Sales,Karachi,USA,2025-01-28T04:00:00,REC0833,482,415,"[{""product_id"": ""P473"", ""quantity"": 4}, {""product_id"": ""P273"", ""quantity"": 5}, {""product_id"": ""P818"", ""quantity"": 2}]",Pending,Retail,urgent|high_value|new_customer|reviewed
+Marketing,Berlin,Pakistan,2025-03-08T22:00:00,REC0834,2505,174,"[{""product_id"": ""P595"", ""quantity"": 5}]",Pending,Online,new_customer|urgent|high_value
+Sales,Lahore,Pakistan,2025-01-22T11:00:00,REC0835,2051,109,"[{""product_id"": ""P530"", ""quantity"": 3}]",Pending,Retail,new_customer|urgent|reviewed|high_value
+Marketing,London,Germany,2025-02-14T21:00:00,REC0836,4056,475,"[{""product_id"": ""P863"", ""quantity"": 1}, {""product_id"": ""P888"", ""quantity"": 5}, {""product_id"": ""P663"", ""quantity"": 4}]",Pending,Enterprise,vip
+Finance,Karachi,USA,2025-01-04T11:00:00,REC0837,2887,209,"[{""product_id"": ""P359"", ""quantity"": 2}, {""product_id"": ""P758"", ""quantity"": 2}]",Pending,Retail,new_customer|reviewed
+Support,London,USA,2025-02-04T04:00:00,REC0838,595,353,"[{""product_id"": ""P686"", ""quantity"": 4}, {""product_id"": ""P333"", ""quantity"": 4}]",Completed,Retail,urgent|reviewed
+Finance,London,Germany,2025-02-01T13:00:00,REC0839,2774,54,"[{""product_id"": ""P552"", ""quantity"": 1}]",Completed,Enterprise,vip|new_customer
+Sales,Berlin,UK,2025-01-06T06:00:00,REC0840,2021,494,"[{""product_id"": ""P569"", ""quantity"": 3}]",Pending,Retail,vip|high_value|reviewed|new_customer
+Marketing,Karachi,Germany,2025-02-16T05:00:00,REC0841,3976,493,"[{""product_id"": ""P734"", ""quantity"": 4}, {""product_id"": ""P959"", ""quantity"": 5}, {""product_id"": ""P715"", ""quantity"": 5}]",Completed,Online,new_customer|high_value
+Finance,Islamabad,Germany,2025-01-19T06:00:00,REC0842,4933,422,"[{""product_id"": ""P279"", ""quantity"": 3}, {""product_id"": ""P446"", ""quantity"": 4}, {""product_id"": ""P434"", ""quantity"": 4}]",Pending,Retail,reviewed|vip|new_customer|urgent
+Marketing,Karachi,Germany,2025-01-19T03:00:00,REC0843,1832,24,"[{""product_id"": ""P375"", ""quantity"": 5}]",Failed,Retail,reviewed
+Finance,London,Pakistan,2025-02-25T03:00:00,REC0844,1306,314,"[{""product_id"": ""P160"", ""quantity"": 5}, {""product_id"": ""P678"", ""quantity"": 1}, {""product_id"": ""P725"", ""quantity"": 5}]",Failed,Retail,reviewed|high_value
+Finance,Islamabad,Pakistan,2025-01-23T08:00:00,REC0845,4109,104,"[{""product_id"": ""P455"", ""quantity"": 3}, {""product_id"": ""P450"", ""quantity"": 3}]",Completed,Enterprise,urgent|high_value
+Sales,London,Pakistan,2025-01-30T12:00:00,REC0846,2361,302,"[{""product_id"": ""P363"", ""quantity"": 2}, {""product_id"": ""P778"", ""quantity"": 3}, {""product_id"": ""P960"", ""quantity"": 3}]",Pending,Retail,reviewed|new_customer|high_value|urgent
+Finance,Islamabad,USA,2025-04-15T16:00:00,REC0847,135,100,"[{""product_id"": ""P111"", ""quantity"": 4}, {""product_id"": ""P866"", ""quantity"": 2}]",Completed,Enterprise,vip|high_value|reviewed|new_customer
+Support,London,Germany,2025-03-17T19:00:00,REC0848,295,329,"[{""product_id"": ""P287"", ""quantity"": 2}, {""product_id"": ""P349"", ""quantity"": 3}, {""product_id"": ""P398"", ""quantity"": 1}]",Pending,Online,reviewed|vip
+Marketing,Berlin,UK,2025-03-13T15:00:00,REC0849,720,229,"[{""product_id"": ""P546"", ""quantity"": 1}, {""product_id"": ""P919"", ""quantity"": 3}, {""product_id"": ""P873"", ""quantity"": 4}]",Failed,Retail,vip|reviewed
+Sales,London,Germany,2025-04-18T04:00:00,REC0850,2708,260,"[{""product_id"": ""P588"", ""quantity"": 1}]",Failed,Retail,reviewed
+Sales,Islamabad,Germany,2025-03-29T19:00:00,REC0851,4179,324,"[{""product_id"": ""P777"", ""quantity"": 3}]",Completed,Online,new_customer
+Finance,Karachi,UK,2025-02-01T23:00:00,REC0852,3642,24,"[{""product_id"": ""P889"", ""quantity"": 5}, {""product_id"": ""P704"", ""quantity"": 2}, {""product_id"": ""P259"", ""quantity"": 3}]",Completed,Enterprise,urgent|high_value|vip|reviewed
+Marketing,Islamabad,Germany,2025-01-15T04:00:00,REC0853,1714,483,"[{""product_id"": ""P822"", ""quantity"": 1}]",Completed,Enterprise,new_customer|urgent|reviewed|vip
+Marketing,Berlin,Pakistan,2025-04-11T09:00:00,REC0854,2158,262,"[{""product_id"": ""P743"", ""quantity"": 1}, {""product_id"": ""P421"", ""quantity"": 3}, {""product_id"": ""P892"", ""quantity"": 1}]",Pending,Enterprise,reviewed|high_value
+Marketing,Berlin,Germany,2025-03-27T00:00:00,REC0855,4831,130,"[{""product_id"": ""P720"", ""quantity"": 4}, {""product_id"": ""P625"", ""quantity"": 4}, {""product_id"": ""P248"", ""quantity"": 2}]",Failed,Online,reviewed|urgent|high_value|vip
+Sales,Islamabad,Pakistan,2025-02-07T03:00:00,REC0856,4873,151,"[{""product_id"": ""P388"", ""quantity"": 1}, {""product_id"": ""P128"", ""quantity"": 4}]",Pending,Enterprise,high_value|vip|new_customer|urgent
+Sales,Lahore,USA,2025-02-14T19:00:00,REC0857,928,119,"[{""product_id"": ""P250"", ""quantity"": 4}, {""product_id"": ""P280"", ""quantity"": 5}, {""product_id"": ""P259"", ""quantity"": 4}]",Completed,Retail,new_customer|vip|high_value
+Sales,Berlin,Pakistan,2025-01-07T02:00:00,REC0858,4508,357,"[{""product_id"": ""P241"", ""quantity"": 4}]",Pending,Online,vip
+Marketing,Lahore,Germany,2025-03-01T04:00:00,REC0859,3568,87,"[{""product_id"": ""P498"", ""quantity"": 4}, {""product_id"": ""P819"", ""quantity"": 4}]",Completed,Enterprise,reviewed|high_value|new_customer|urgent
+Marketing,London,USA,2025-05-02T14:00:00,REC0860,3772,385,"[{""product_id"": ""P905"", ""quantity"": 4}, {""product_id"": ""P466"", ""quantity"": 5}]",Failed,Online,reviewed|new_customer
+Marketing,Lahore,Pakistan,2025-02-04T00:00:00,REC0861,3009,207,"[{""product_id"": ""P139"", ""quantity"": 1}, {""product_id"": ""P268"", ""quantity"": 2}, {""product_id"": ""P808"", ""quantity"": 5}]",Completed,Enterprise,high_value|urgent
+Finance,London,Germany,2025-03-26T01:00:00,REC0862,891,297,"[{""product_id"": ""P452"", ""quantity"": 1}, {""product_id"": ""P590"", ""quantity"": 1}, {""product_id"": ""P893"", ""quantity"": 5}]",Failed,Online,new_customer|vip|urgent|high_value
+Marketing,Islamabad,UK,2025-03-20T12:00:00,REC0863,1019,416,"[{""product_id"": ""P165"", ""quantity"": 2}, {""product_id"": ""P351"", ""quantity"": 2}, {""product_id"": ""P948"", ""quantity"": 2}]",Completed,,high_value
+Finance,Islamabad,Germany,2025-02-19T05:00:00,REC0864,532,183,"[{""product_id"": ""P866"", ""quantity"": 2}, {""product_id"": ""P109"", ""quantity"": 4}]",Failed,Enterprise,urgent|vip
+Sales,Berlin,UK,2025-03-31T08:00:00,REC0865,414,157,"[{""product_id"": ""P234"", ""quantity"": 4}]",Pending,Retail,high_value
+Support,Berlin,UK,2025-01-06T12:00:00,REC0866,4301,162,"[{""product_id"": ""P552"", ""quantity"": 5}, {""product_id"": ""P127"", ""quantity"": 1}]",Pending,Retail,new_customer|vip
+Finance,London,UK,2025-04-15T18:00:00,REC0867,2639,142,"[{""product_id"": ""P525"", ""quantity"": 3}, {""product_id"": ""P946"", ""quantity"": 4}]",Pending,Retail,urgent|vip
+Finance,,Pakistan,2025-02-27T07:00:00,REC0868,761,277,"[{""product_id"": ""P218"", ""quantity"": 3}, {""product_id"": ""P710"", ""quantity"": 5}]",Completed,Enterprise,high_value|vip|urgent|reviewed
+Marketing,,Germany,2025-02-23T01:00:00,REC0869,1930,290,"[{""product_id"": ""P577"", ""quantity"": 1}]",Completed,Online,urgent|vip|reviewed|high_value
+Support,Karachi,Pakistan,2025-01-22T00:00:00,REC0870,884,243,"[{""product_id"": ""P508"", ""quantity"": 3}, {""product_id"": ""P651"", ""quantity"": 1}]",Completed,Enterprise,high_value|new_customer
+Finance,Lahore,USA,2025-02-24T14:00:00,REC0871,1328,224,"[{""product_id"": ""P916"", ""quantity"": 5}, {""product_id"": ""P245"", ""quantity"": 4}]",Failed,Online,urgent|vip
+Marketing,London,Germany,2025-01-08T17:00:00,REC0872,140,345,"[{""product_id"": ""P809"", ""quantity"": 4}, {""product_id"": ""P516"", ""quantity"": 1}]",Pending,Retail,vip
+Sales,,Pakistan,2025-03-17T23:00:00,REC0873,4411,174,"[{""product_id"": ""P178"", ""quantity"": 4}]",Pending,Enterprise,high_value
+Finance,Islamabad,USA,2025-03-18T18:00:00,REC0874,4908,242,"[{""product_id"": ""P344"", ""quantity"": 5}, {""product_id"": ""P248"", ""quantity"": 1}]",Failed,Retail,vip
+Sales,Berlin,Pakistan,2025-02-18T06:00:00,REC0875,1250,347,"[{""product_id"": ""P260"", ""quantity"": 3}]",Completed,Enterprise,high_value|new_customer|urgent
+Finance,Berlin,USA,2025-05-03T17:00:00,REC0876,502,407,"[{""product_id"": ""P968"", ""quantity"": 1}, {""product_id"": ""P630"", ""quantity"": 4}, {""product_id"": ""P245"", ""quantity"": 1}]",Failed,Online,new_customer|vip
+Marketing,Karachi,Germany,2025-02-26T16:00:00,REC0877,628,64,"[{""product_id"": ""P325"", ""quantity"": 4}, {""product_id"": ""P589"", ""quantity"": 3}]",Completed,Retail,urgent
+Support,Karachi,UK,2025-03-02T14:00:00,REC0878,2375,45,"[{""product_id"": ""P596"", ""quantity"": 2}]",Failed,Retail,high_value
+Finance,Islamabad,Pakistan,2025-01-04T17:00:00,REC0879,4529,389,"[{""product_id"": ""P993"", ""quantity"": 1}, {""product_id"": ""P646"", ""quantity"": 5}, {""product_id"": ""P149"", ""quantity"": 1}]",Pending,Enterprise,high_value
+Support,Berlin,Pakistan,2025-01-12T17:00:00,REC0880,2878,16,"[{""product_id"": ""P633"", ""quantity"": 5}, {""product_id"": ""P715"", ""quantity"": 4}, {""product_id"": ""P538"", ""quantity"": 2}]",Pending,Enterprise,vip|high_value
+Support,Lahore,Pakistan,2025-01-18T14:00:00,REC0881,2687,400,"[{""product_id"": ""P630"", ""quantity"": 1}, {""product_id"": ""P485"", ""quantity"": 2}, {""product_id"": ""P917"", ""quantity"": 4}]",Completed,Retail,reviewed|urgent
+Finance,Berlin,Pakistan,2025-02-14T08:00:00,REC0882,3563,472,"[{""product_id"": ""P605"", ""quantity"": 1}, {""product_id"": ""P477"", ""quantity"": 4}]",Pending,Online,new_customer
+Finance,London,USA,2025-03-12T09:00:00,REC0883,3696,47,"[{""product_id"": ""P202"", ""quantity"": 2}, {""product_id"": ""P907"", ""quantity"": 3}, {""product_id"": ""P250"", ""quantity"": 4}]",Failed,Online,high_value|reviewed
+Support,Berlin,USA,2025-04-24T22:00:00,REC0884,645,273,"[{""product_id"": ""P619"", ""quantity"": 3}, {""product_id"": ""P220"", ""quantity"": 2}, {""product_id"": ""P837"", ""quantity"": 2}]",Completed,Enterprise,vip
+Marketing,Karachi,UK,2025-02-28T14:00:00,REC0885,1155,410,"[{""product_id"": ""P481"", ""quantity"": 5}, {""product_id"": ""P883"", ""quantity"": 2}, {""product_id"": ""P312"", ""quantity"": 3}]",Failed,Online,urgent|reviewed|new_customer
+Finance,Lahore,USA,2025-02-08T03:00:00,REC0886,1108,156,"[{""product_id"": ""P302"", ""quantity"": 1}]",Failed,Enterprise,vip|reviewed|new_customer
+Support,Berlin,Pakistan,2025-01-24T04:00:00,REC0887,3700,290,"[{""product_id"": ""P623"", ""quantity"": 5}, {""product_id"": ""P185"", ""quantity"": 4}]",Pending,Retail,high_value|new_customer|reviewed
+Finance,Karachi,Germany,2025-03-26T11:00:00,REC0888,1569,170,"[{""product_id"": ""P683"", ""quantity"": 3}, {""product_id"": ""P122"", ""quantity"": 5}]",Pending,Retail,reviewed|new_customer|urgent|high_value
+Marketing,Lahore,UK,2025-04-18T04:00:00,REC0889,3650,422,"[{""product_id"": ""P757"", ""quantity"": 4}, {""product_id"": ""P553"", ""quantity"": 4}]",Pending,Online,reviewed|new_customer
+Marketing,Lahore,USA,2025-03-09T16:00:00,REC0890,4220,74,"[{""product_id"": ""P409"", ""quantity"": 4}, {""product_id"": ""P311"", ""quantity"": 1}, {""product_id"": ""P737"", ""quantity"": 2}]",Completed,Retail,high_value
+Sales,Islamabad,Pakistan,2025-02-06T11:00:00,REC0891,1713,398,"[{""product_id"": ""P156"", ""quantity"": 1}, {""product_id"": ""P390"", ""quantity"": 1}, {""product_id"": ""P950"", ""quantity"": 4}]",Failed,Online,new_customer|urgent|high_value
+Finance,Lahore,Pakistan,2025-02-27T05:00:00,REC0892,2959,333,"[{""product_id"": ""P839"", ""quantity"": 5}, {""product_id"": ""P269"", ""quantity"": 3}]",Pending,Retail,urgent|new_customer
+Sales,,UK,2025-04-10T18:00:00,REC0893,1026,406,"[{""product_id"": ""P220"", ""quantity"": 5}, {""product_id"": ""P595"", ""quantity"": 3}, {""product_id"": ""P199"", ""quantity"": 1}]",Pending,Enterprise,urgent
+Support,Berlin,UK,2025-02-24T00:00:00,REC0894,1338,401,"[{""product_id"": ""P868"", ""quantity"": 4}, {""product_id"": ""P999"", ""quantity"": 4}]",Pending,Retail,new_customer|reviewed|vip
+Support,Berlin,Germany,2025-04-26T12:00:00,REC0895,3469,418,"[{""product_id"": ""P526"", ""quantity"": 3}, {""product_id"": ""P151"", ""quantity"": 5}]",Failed,Online,new_customer
+Sales,Lahore,UK,2025-03-04T03:00:00,REC0896,1256,477,"[{""product_id"": ""P684"", ""quantity"": 2}, {""product_id"": ""P453"", ""quantity"": 1}]",Failed,Retail,reviewed|vip|high_value|urgent
+Finance,Karachi,Germany,2025-01-22T09:00:00,REC0897,3622,125,"[{""product_id"": ""P365"", ""quantity"": 3}]",Completed,Enterprise,urgent
+Sales,Islamabad,USA,2025-01-09T03:00:00,REC0898,2030,106,"[{""product_id"": ""P162"", ""quantity"": 3}]",Completed,Online,reviewed
+Sales,Islamabad,Germany,2025-01-17T13:00:00,REC0899,4510,82,"[{""product_id"": ""P614"", ""quantity"": 3}, {""product_id"": ""P319"", ""quantity"": 5}]",Pending,Enterprise,urgent|high_value|reviewed
+Finance,Lahore,Pakistan,2025-01-24T09:00:00,REC0900,1598,302,"[{""product_id"": ""P908"", ""quantity"": 2}, {""product_id"": ""P686"", ""quantity"": 2}]",Completed,Enterprise,high_value|new_customer|reviewed
+Marketing,Islamabad,USA,2025-02-16T19:00:00,REC0901,2745,14,"[{""product_id"": ""P656"", ""quantity"": 1}, {""product_id"": ""P143"", ""quantity"": 4}, {""product_id"": ""P271"", ""quantity"": 1}]",Pending,Retail,new_customer|urgent
+Marketing,Karachi,Pakistan,2025-01-19T09:00:00,REC0902,757,281,"[{""product_id"": ""P940"", ""quantity"": 4}, {""product_id"": ""P816"", ""quantity"": 4}, {""product_id"": ""P355"", ""quantity"": 4}]",Pending,Online,vip|urgent|new_customer
+Finance,Karachi,UK,2025-01-30T17:00:00,REC0903,1598,154,"[{""product_id"": ""P963"", ""quantity"": 3}, {""product_id"": ""P747"", ""quantity"": 3}, {""product_id"": ""P560"", ""quantity"": 3}]",Pending,Retail,vip|urgent
+Support,London,USA,2025-03-04T07:00:00,REC0904,1838,276,"[{""product_id"": ""P243"", ""quantity"": 4}, {""product_id"": ""P697"", ""quantity"": 2}]",Failed,,reviewed|new_customer|high_value
+Marketing,,USA,2025-01-21T19:00:00,REC0905,1597,326,"[{""product_id"": ""P962"", ""quantity"": 3}, {""product_id"": ""P318"", ""quantity"": 5}, {""product_id"": ""P891"", ""quantity"": 2}]",Completed,Retail,new_customer|vip
+Sales,London,UK,2025-01-10T01:00:00,REC0906,4319,167,"[{""product_id"": ""P227"", ""quantity"": 1}]",Completed,Enterprise,new_customer|vip|reviewed
+Marketing,Lahore,USA,2025-03-16T06:00:00,REC0907,4450,205,"[{""product_id"": ""P204"", ""quantity"": 4}, {""product_id"": ""P866"", ""quantity"": 2}]",Pending,Retail,urgent|reviewed
+Finance,Karachi,Germany,2025-04-02T00:00:00,REC0908,4581,159,"[{""product_id"": ""P384"", ""quantity"": 5}, {""product_id"": ""P908"", ""quantity"": 2}]",Failed,Retail,reviewed|urgent
+Marketing,Islamabad,Germany,2025-05-04T10:00:00,REC0909,3346,384,"[{""product_id"": ""P938"", ""quantity"": 2}, {""product_id"": ""P484"", ""quantity"": 4}, {""product_id"": ""P735"", ""quantity"": 2}]",Failed,Retail,vip|reviewed
+Support,Berlin,UK,2025-03-24T19:00:00,REC0910,1840,296,"[{""product_id"": ""P793"", ""quantity"": 2}]",Completed,Enterprise,vip|high_value|urgent|reviewed
+Marketing,Karachi,Germany,2025-02-03T15:00:00,REC0911,1826,178,"[{""product_id"": ""P406"", ""quantity"": 2}]",Pending,Enterprise,urgent
+Sales,Karachi,Pakistan,2025-02-28T02:00:00,REC0912,698,303,"[{""product_id"": ""P159"", ""quantity"": 2}]",Failed,Online,high_value|vip|reviewed
+Support,Karachi,Pakistan,2025-01-19T05:00:00,REC0913,1195,17,"[{""product_id"": ""P938"", ""quantity"": 2}, {""product_id"": ""P465"", ""quantity"": 5}, {""product_id"": ""P157"", ""quantity"": 3}]",Pending,Retail,reviewed|new_customer
+Marketing,Islamabad,USA,2025-01-21T11:00:00,REC0914,2694,274,"[{""product_id"": ""P523"", ""quantity"": 4}]",Failed,Retail,high_value|new_customer|vip
+Support,Islamabad,Germany,2025-01-25T08:00:00,REC0915,3889,403,"[{""product_id"": ""P615"", ""quantity"": 3}]",Failed,Online,reviewed|urgent
+Finance,Islamabad,Germany,2025-01-05T02:00:00,REC0916,1371,417,"[{""product_id"": ""P437"", ""quantity"": 4}, {""product_id"": ""P393"", ""quantity"": 5}, {""product_id"": ""P257"", ""quantity"": 1}]",Completed,Retail,reviewed
+Finance,Karachi,USA,2025-04-30T02:00:00,REC0917,4673,310,"[{""product_id"": ""P170"", ""quantity"": 3}]",Failed,Online,reviewed|vip
+Marketing,Islamabad,USA,2025-04-15T15:00:00,REC0918,3647,119,"[{""product_id"": ""P158"", ""quantity"": 2}, {""product_id"": ""P140"", ""quantity"": 4}, {""product_id"": ""P460"", ""quantity"": 2}]",Completed,Online,vip|urgent|reviewed
+Finance,Berlin,Germany,2025-01-25T04:00:00,REC0919,2890,99,"[{""product_id"": ""P425"", ""quantity"": 4}, {""product_id"": ""P221"", ""quantity"": 2}, {""product_id"": ""P396"", ""quantity"": 2}]",Completed,Online,high_value
+Sales,Islamabad,Pakistan,2025-03-29T22:00:00,REC0920,2927,432,"[{""product_id"": ""P709"", ""quantity"": 3}, {""product_id"": ""P198"", ""quantity"": 1}]",Completed,Retail,new_customer|high_value|urgent|reviewed
+Support,Islamabad,USA,2025-05-01T22:00:00,REC0921,4653,417,"[{""product_id"": ""P392"", ""quantity"": 5}, {""product_id"": ""P270"", ""quantity"": 5}]",Pending,,high_value|vip|new_customer
+Finance,Karachi,Pakistan,2025-02-21T19:00:00,REC0922,2717,217,"[{""product_id"": ""P921"", ""quantity"": 2}, {""product_id"": ""P644"", ""quantity"": 4}, {""product_id"": ""P105"", ""quantity"": 2}]",Completed,Online,new_customer|reviewed|high_value
+Sales,Karachi,UK,2025-03-19T23:00:00,REC0923,4423,459,"[{""product_id"": ""P387"", ""quantity"": 3}]",Pending,Online,new_customer|reviewed|high_value|vip
+Marketing,Berlin,Pakistan,2025-01-13T20:00:00,REC0924,399,425,"[{""product_id"": ""P940"", ""quantity"": 2}, {""product_id"": ""P617"", ""quantity"": 3}, {""product_id"": ""P270"", ""quantity"": 1}]",Failed,Retail,reviewed|new_customer|urgent
+Support,Karachi,UK,2025-04-03T02:00:00,REC0925,2797,105,"[{""product_id"": ""P752"", ""quantity"": 1}, {""product_id"": ""P722"", ""quantity"": 4}, {""product_id"": ""P793"", ""quantity"": 3}]",Failed,Online,new_customer|high_value|vip
+Marketing,London,UK,2025-03-09T08:00:00,REC0926,2921,295,"[{""product_id"": ""P966"", ""quantity"": 3}, {""product_id"": ""P537"", ""quantity"": 5}, {""product_id"": ""P307"", ""quantity"": 5}]",Completed,Retail,urgent|new_customer|reviewed|vip
+Support,Karachi,Pakistan,2025-02-15T19:00:00,REC0927,883,465,"[{""product_id"": ""P278"", ""quantity"": 1}]",Failed,Online,new_customer|reviewed
+Support,Islamabad,Pakistan,2025-02-04T01:00:00,REC0928,1731,115,"[{""product_id"": ""P232"", ""quantity"": 2}]",Pending,Enterprise,vip|reviewed
+Finance,Karachi,Germany,2025-04-03T04:00:00,REC0929,2217,475,"[{""product_id"": ""P886"", ""quantity"": 5}]",Pending,Enterprise,vip
+Support,Lahore,UK,2025-05-05T02:00:00,REC0930,1474,455,"[{""product_id"": ""P582"", ""quantity"": 1}, {""product_id"": ""P857"", ""quantity"": 5}]",Completed,Enterprise,high_value|urgent|new_customer
+Sales,Berlin,UK,2025-04-09T17:00:00,REC0931,1812,349,"[{""product_id"": ""P669"", ""quantity"": 3}, {""product_id"": ""P325"", ""quantity"": 1}, {""product_id"": ""P660"", ""quantity"": 3}]",Pending,Retail,new_customer|reviewed
+Support,London,USA,2025-03-02T17:00:00,REC0932,1150,224,"[{""product_id"": ""P143"", ""quantity"": 4}]",Pending,Online,new_customer|high_value|reviewed
+Marketing,Berlin,Germany,2025-03-06T11:00:00,REC0933,2943,44,"[{""product_id"": ""P953"", ""quantity"": 1}]",Completed,Retail,new_customer|vip|urgent|reviewed
+Support,Lahore,UK,2025-03-26T00:00:00,REC0934,3855,143,"[{""product_id"": ""P975"", ""quantity"": 4}, {""product_id"": ""P385"", ""quantity"": 3}]",Completed,Online,urgent|new_customer|high_value|reviewed
+Support,Lahore,USA,2025-01-22T17:00:00,REC0935,1995,103,"[{""product_id"": ""P137"", ""quantity"": 4}, {""product_id"": ""P317"", ""quantity"": 2}, {""product_id"": ""P625"", ""quantity"": 4}]",Completed,Online,reviewed|new_customer|vip|high_value
+Support,Lahore,Pakistan,2025-01-27T07:00:00,REC0936,1757,446,"[{""product_id"": ""P166"", ""quantity"": 2}]",Failed,Enterprise,high_value|new_customer|vip|reviewed
+Finance,Islamabad,UK,2025-04-07T00:00:00,REC0937,3143,469,"[{""product_id"": ""P673"", ""quantity"": 4}, {""product_id"": ""P587"", ""quantity"": 1}]",Pending,Retail,new_customer|urgent|high_value|vip
+Marketing,Berlin,UK,2025-04-05T10:00:00,REC0938,2867,267,"[{""product_id"": ""P421"", ""quantity"": 5}]",Pending,Retail,vip|urgent|high_value
+Finance,London,Pakistan,2025-02-15T04:00:00,REC0939,1762,463,"[{""product_id"": ""P435"", ""quantity"": 5}, {""product_id"": ""P408"", ""quantity"": 2}]",Completed,Retail,urgent|high_value
+Finance,Karachi,UK,2025-04-17T18:00:00,REC0940,271,290,"[{""product_id"": ""P582"", ""quantity"": 3}]",Failed,Enterprise,high_value|reviewed|new_customer
+Marketing,Karachi,Germany,2025-01-17T07:00:00,REC0941,4831,269,"[{""product_id"": ""P255"", ""quantity"": 2}, {""product_id"": ""P737"", ""quantity"": 5}]",Completed,Online,high_value|urgent|vip|reviewed
+Sales,London,USA,2025-01-09T08:00:00,REC0942,2134,236,"[{""product_id"": ""P523"", ""quantity"": 2}, {""product_id"": ""P156"", ""quantity"": 1}]",Failed,Online,vip|high_value|urgent
+Support,Islamabad,Germany,2025-04-08T12:00:00,REC0943,521,87,"[{""product_id"": ""P801"", ""quantity"": 1}, {""product_id"": ""P131"", ""quantity"": 4}]",Failed,Online,high_value|reviewed|vip
+Sales,Berlin,Pakistan,2025-04-18T21:00:00,REC0944,4383,398,"[{""product_id"": ""P586"", ""quantity"": 1}]",Pending,Retail,vip|urgent|high_value
+Support,Islamabad,Germany,2025-04-18T15:00:00,REC0945,2398,125,"[{""product_id"": ""P269"", ""quantity"": 4}]",Pending,Enterprise,new_customer
+Sales,Islamabad,USA,2025-04-15T20:00:00,REC0946,735,311,"[{""product_id"": ""P585"", ""quantity"": 3}]",Completed,Enterprise,vip
+Sales,Karachi,Pakistan,2025-04-12T14:00:00,REC0947,3102,91,"[{""product_id"": ""P401"", ""quantity"": 3}]",Pending,Online,new_customer
+Support,Lahore,Pakistan,2025-01-08T08:00:00,REC0948,142,133,"[{""product_id"": ""P400"", ""quantity"": 5}]",Completed,Enterprise,vip|new_customer|urgent|high_value
+Support,Islamabad,Germany,2025-04-04T01:00:00,REC0949,3671,300,"[{""product_id"": ""P149"", ""quantity"": 1}, {""product_id"": ""P202"", ""quantity"": 5}]",Completed,Retail,reviewed|vip
+Support,Lahore,Pakistan,2025-03-23T00:00:00,REC0950,4218,385,"[{""product_id"": ""P362"", ""quantity"": 3}, {""product_id"": ""P658"", ""quantity"": 1}, {""product_id"": ""P687"", ""quantity"": 5}]",Pending,Retail,vip|new_customer|high_value|urgent
+Marketing,Karachi,UK,2025-02-15T05:00:00,REC0951,2913,235,"[{""product_id"": ""P782"", ""quantity"": 4}, {""product_id"": ""P584"", ""quantity"": 1}, {""product_id"": ""P462"", ""quantity"": 2}]",Completed,Online,high_value|reviewed|new_customer
+Sales,Lahore,USA,2025-03-15T03:00:00,REC0952,1697,320,"[{""product_id"": ""P735"", ""quantity"": 5}, {""product_id"": ""P400"", ""quantity"": 4}, {""product_id"": ""P697"", ""quantity"": 2}]",Pending,Enterprise,vip|high_value|new_customer|reviewed
+Support,Karachi,Pakistan,2025-01-09T09:00:00,REC0953,2619,426,"[{""product_id"": ""P327"", ""quantity"": 5}, {""product_id"": ""P948"", ""quantity"": 1}]",Failed,Retail,reviewed|new_customer|urgent
+Sales,London,UK,2025-02-13T00:00:00,REC0954,1662,474,"[{""product_id"": ""P889"", ""quantity"": 1}, {""product_id"": ""P769"", ""quantity"": 4}]",Completed,Online,new_customer|reviewed|urgent|vip
+Finance,Lahore,UK,2025-01-18T20:00:00,REC0955,1690,227,"[{""product_id"": ""P690"", ""quantity"": 3}, {""product_id"": ""P116"", ""quantity"": 5}]",Completed,Retail,urgent|reviewed|vip
+Marketing,Islamabad,Germany,2025-03-02T05:00:00,REC0956,1812,319,"[{""product_id"": ""P141"", ""quantity"": 3}]",Completed,Enterprise,high_value|vip|reviewed|urgent
+Finance,Lahore,USA,2025-02-20T23:00:00,REC0957,3489,322,"[{""product_id"": ""P131"", ""quantity"": 4}, {""product_id"": ""P105"", ""quantity"": 1}]",Pending,Online,urgent|reviewed
+Sales,Berlin,UK,2025-03-01T01:00:00,REC0958,2737,271,"[{""product_id"": ""P344"", ""quantity"": 5}]",Completed,Online,reviewed|vip|new_customer|urgent
+Finance,Berlin,USA,2025-01-16T02:00:00,REC0959,4904,383,"[{""product_id"": ""P351"", ""quantity"": 1}, {""product_id"": ""P679"", ""quantity"": 1}, {""product_id"": ""P274"", ""quantity"": 5}]",Pending,Online,reviewed|high_value|vip|urgent
+Support,Islamabad,USA,2025-02-06T19:00:00,REC0960,1639,32,"[{""product_id"": ""P923"", ""quantity"": 2}, {""product_id"": ""P816"", ""quantity"": 2}]",Pending,Retail,new_customer
+Sales,Berlin,UK,2025-01-27T19:00:00,REC0961,583,259,"[{""product_id"": ""P683"", ""quantity"": 1}, {""product_id"": ""P664"", ""quantity"": 3}, {""product_id"": ""P604"", ""quantity"": 5}]",Failed,Retail,new_customer|urgent
+Support,,Pakistan,2025-04-29T10:00:00,REC0962,2062,470,"[{""product_id"": ""P563"", ""quantity"": 3}]",Failed,Enterprise,new_customer|urgent
+Marketing,,USA,2025-05-05T00:00:00,REC0963,863,412,"[{""product_id"": ""P623"", ""quantity"": 5}, {""product_id"": ""P524"", ""quantity"": 5}, {""product_id"": ""P623"", ""quantity"": 1}]",Completed,Enterprise,urgent
+Finance,Berlin,Pakistan,2025-04-28T16:00:00,REC0964,663,258,"[{""product_id"": ""P583"", ""quantity"": 5}]",Completed,Enterprise,vip|high_value
+Support,Berlin,USA,2025-03-01T19:00:00,REC0965,2769,389,"[{""product_id"": ""P612"", ""quantity"": 3}, {""product_id"": ""P349"", ""quantity"": 2}, {""product_id"": ""P997"", ""quantity"": 4}]",Pending,Online,high_value|new_customer|vip|reviewed
+Marketing,Islamabad,UK,2025-03-30T16:00:00,REC0966,1571,484,"[{""product_id"": ""P412"", ""quantity"": 2}, {""product_id"": ""P978"", ""quantity"": 5}]",Pending,Enterprise,reviewed|vip|new_customer|high_value
+Marketing,Karachi,Pakistan,2025-03-24T16:00:00,REC0967,2907,44,"[{""product_id"": ""P787"", ""quantity"": 5}, {""product_id"": ""P470"", ""quantity"": 4}, {""product_id"": ""P311"", ""quantity"": 2}]",Pending,Retail,new_customer
+Sales,Lahore,Pakistan,2025-04-19T01:00:00,REC0968,2585,152,"[{""product_id"": ""P792"", ""quantity"": 3}]",Failed,Retail,high_value
+Finance,London,USA,2025-04-18T13:00:00,REC0969,3344,344,"[{""product_id"": ""P138"", ""quantity"": 3}, {""product_id"": ""P751"", ""quantity"": 4}]",Completed,Retail,new_customer|reviewed
+Finance,Berlin,USA,2025-02-26T08:00:00,REC0970,3145,33,"[{""product_id"": ""P550"", ""quantity"": 3}, {""product_id"": ""P689"", ""quantity"": 4}]",Completed,Online,reviewed
+Sales,Lahore,UK,2025-04-23T17:00:00,REC0971,3176,418,"[{""product_id"": ""P692"", ""quantity"": 1}, {""product_id"": ""P719"", ""quantity"": 1}, {""product_id"": ""P933"", ""quantity"": 5}]",Pending,Retail,new_customer|reviewed|vip|urgent
+Finance,Karachi,UK,2025-01-14T11:00:00,REC0972,2097,36,"[{""product_id"": ""P843"", ""quantity"": 5}, {""product_id"": ""P946"", ""quantity"": 2}, {""product_id"": ""P671"", ""quantity"": 5}]",Pending,Retail,urgent|new_customer|reviewed
+Support,Berlin,Germany,2025-01-26T19:00:00,REC0973,2658,13,"[{""product_id"": ""P282"", ""quantity"": 2}, {""product_id"": ""P250"", ""quantity"": 5}]",Pending,Enterprise,urgent
+Sales,Berlin,Pakistan,2025-03-12T06:00:00,REC0974,211,340,"[{""product_id"": ""P461"", ""quantity"": 4}, {""product_id"": ""P719"", ""quantity"": 5}]",Completed,Online,high_value
+Finance,Lahore,UK,2025-01-02T01:00:00,REC0975,2000,214,"[{""product_id"": ""P488"", ""quantity"": 1}, {""product_id"": ""P335"", ""quantity"": 2}]",Pending,Enterprise,high_value|urgent|vip|reviewed
+Finance,Karachi,Pakistan,2025-03-17T20:00:00,REC0976,4820,36,"[{""product_id"": ""P161"", ""quantity"": 4}, {""product_id"": ""P452"", ""quantity"": 3}]",Completed,Enterprise,urgent|new_customer|high_value
+Sales,Berlin,USA,2025-04-14T03:00:00,REC0977,1483,189,"[{""product_id"": ""P130"", ""quantity"": 2}]",Failed,Retail,high_value|reviewed|new_customer|urgent
+Sales,Islamabad,Germany,2025-04-30T13:00:00,REC0978,2209,159,"[{""product_id"": ""P232"", ""quantity"": 2}, {""product_id"": ""P635"", ""quantity"": 3}]",Pending,Online,new_customer|vip|high_value|urgent
+Finance,London,Pakistan,2025-02-12T12:00:00,REC0979,2036,275,"[{""product_id"": ""P968"", ""quantity"": 3}]",Completed,Enterprise,high_value|new_customer|urgent
+Support,Islamabad,Germany,2025-03-02T14:00:00,REC0980,476,345,"[{""product_id"": ""P309"", ""quantity"": 2}, {""product_id"": ""P203"", ""quantity"": 1}]",Pending,Enterprise,new_customer
+Sales,Islamabad,USA,2025-02-24T08:00:00,REC0981,4516,200,"[{""product_id"": ""P831"", ""quantity"": 4}]",Failed,Enterprise,urgent
+Finance,London,UK,2025-01-06T13:00:00,REC0982,2007,231,"[{""product_id"": ""P165"", ""quantity"": 2}, {""product_id"": ""P895"", ""quantity"": 2}, {""product_id"": ""P470"", ""quantity"": 2}]",Pending,Enterprise,reviewed|vip|urgent
+Marketing,Karachi,Germany,2025-03-26T22:00:00,REC0983,828,411,"[{""product_id"": ""P557"", ""quantity"": 5}]",Pending,Online,reviewed|new_customer|vip
+Marketing,London,Germany,2025-01-14T04:00:00,REC0984,547,112,"[{""product_id"": ""P282"", ""quantity"": 3}, {""product_id"": ""P863"", ""quantity"": 4}]",Failed,Online,high_value|new_customer
+Support,Islamabad,UK,2025-02-11T04:00:00,REC0985,2470,369,"[{""product_id"": ""P709"", ""quantity"": 1}, {""product_id"": ""P342"", ""quantity"": 1}]",Pending,Enterprise,high_value|urgent
+Support,,Pakistan,2025-04-16T12:00:00,REC0986,598,227,"[{""product_id"": ""P265"", ""quantity"": 3}]",Pending,Online,high_value|vip|urgent|new_customer
+Support,Islamabad,USA,2025-04-24T09:00:00,REC0987,3733,371,"[{""product_id"": ""P346"", ""quantity"": 5}, {""product_id"": ""P878"", ""quantity"": 4}, {""product_id"": ""P887"", ""quantity"": 2}]",Failed,Enterprise,vip|new_customer|high_value
+Marketing,,Pakistan,2025-04-21T17:00:00,REC0988,2790,208,"[{""product_id"": ""P307"", ""quantity"": 2}, {""product_id"": ""P294"", ""quantity"": 4}]",Failed,Enterprise,high_value|vip
+Sales,Lahore,Germany,2025-03-01T08:00:00,REC0989,3061,49,"[{""product_id"": ""P752"", ""quantity"": 4}, {""product_id"": ""P499"", ""quantity"": 5}]",Completed,,urgent
+Marketing,Karachi,Germany,2025-02-21T19:00:00,REC0990,414,341,"[{""product_id"": ""P187"", ""quantity"": 2}, {""product_id"": ""P158"", ""quantity"": 2}]",Pending,Online,urgent|reviewed|high_value|vip
+Sales,London,UK,2025-02-11T03:00:00,REC0991,748,79,"[{""product_id"": ""P309"", ""quantity"": 5}]",Completed,Enterprise,reviewed
+Support,Berlin,Germany,2025-02-26T10:00:00,REC0992,4838,489,"[{""product_id"": ""P420"", ""quantity"": 4}, {""product_id"": ""P476"", ""quantity"": 2}]",Failed,Enterprise,vip|high_value|urgent
+Marketing,Karachi,Germany,2025-03-03T17:00:00,REC0993,1507,142,"[{""product_id"": ""P703"", ""quantity"": 1}]",Failed,,vip|new_customer|urgent|reviewed
+Support,Berlin,Germany,2025-03-15T20:00:00,REC0994,553,260,"[{""product_id"": ""P389"", ""quantity"": 1}, {""product_id"": ""P525"", ""quantity"": 4}]",Failed,Enterprise,urgent|vip|new_customer
+Support,Lahore,Pakistan,2025-02-20T16:00:00,REC0995,3245,155,"[{""product_id"": ""P738"", ""quantity"": 3}, {""product_id"": ""P693"", ""quantity"": 2}]",Pending,Online,vip|urgent|reviewed|new_customer
+Sales,London,Germany,2025-03-25T05:00:00,REC0996,643,279,"[{""product_id"": ""P930"", ""quantity"": 4}, {""product_id"": ""P308"", ""quantity"": 5}, {""product_id"": ""P464"", ""quantity"": 4}]",Completed,Online,high_value|new_customer|urgent
+Support,London,Germany,2025-02-10T05:00:00,REC0997,1175,162,"[{""product_id"": ""P136"", ""quantity"": 2}, {""product_id"": ""P366"", ""quantity"": 3}]",Failed,Online,urgent
+Sales,London,USA,2025-01-30T14:00:00,REC0998,4404,338,"[{""product_id"": ""P386"", ""quantity"": 2}, {""product_id"": ""P628"", ""quantity"": 1}, {""product_id"": ""P434"", ""quantity"": 2}]",Completed,Enterprise,reviewed|high_value|vip|new_customer
+Support,,Germany,2025-01-06T20:00:00,REC0999,4569,336,"[{""product_id"": ""P269"", ""quantity"": 1}]",Failed,Retail,urgent|reviewed|new_customer
+Marketing,Lahore,Pakistan,2025-03-18T07:00:00,REC1000,3819,380,"[{""product_id"": ""P124"", ""quantity"": 2}, {""product_id"": ""P552"", ""quantity"": 1}]",Failed,Retail,urgent|vip|reviewed
